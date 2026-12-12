@@ -213,7 +213,13 @@ section[id]{scroll-margin-top:6px}
 .steril-card .chain>div{margin:12px 0}
 @media print{.caseExpand .moreCase[hidden]{display:block!important}.caseToggle{display:none}}
 .quickCheck{background:#155951;border:none;border-radius:6px;color:white;font:inherit;margin-top:10px;cursor:pointer;padding:6px 13px}
-</style></head>
+</style><style>.flips .flip{height:auto;display:grid;grid-template-columns:minmax(0,1fr);padding:0;min-width:0;cursor:pointer;font:inherit}
+.flips .flip-in{display:grid;height:auto;min-height:245px;grid-template-columns:minmax(0,1fr);align-items:stretch}
+.flips .face{position:relative;grid-area:1 / 1;min-width:0;padding:21px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flips .face p{font-size:15px;line-height:1.8}.flips .face h3{font-size:18px;line-height:1.4}.flips .face .hint{font-size:13px}
+@media(max-width:880px){.flips{grid-template-columns:1fr}.flips .flip-in{min-height:210px}}
+@media(prefers-reduced-motion:reduce){.flips .flip-in{transition:none}}
+@media print{.flips .flip-in,.flips .face{transform:none!important;display:block}.flips .flip{break-inside:avoid}.flips .hint{display:none}}</style></head>
 <body>
 
 <div class="site-topbar" role="region" aria-label="全站导航">
@@ -248,7 +254,7 @@ section[id]{scroll-margin-top:6px}
   <a href="#t1"><span class="n">1</span>八问罗盘</a><a href="#t2"><span class="n">2</span>两把尺子</a><a href="#t3"><span class="n">3</span>三重境界</a>
   <a href="#t4"><span class="n">4</span>反直觉</a><a href="#t5"><span class="n">5</span>乘数模拟</a><a href="#t6"><span class="n">6</span>价量神探</a>
   <a href="#t7"><span class="n">7</span>破窗辩论</a><a href="#t8"><span class="n">8</span>思想史</a><a href="#t9"><span class="n">9</span>抽题器</a>
-  <a href="#reflection">课堂反思</a><a href="#practice">课后练习</a><a href="#guide">教师指南</a>
+  <a href="#reflection">课堂反思</a><a href="#practice">课后练习</a>
 </div></nav>
 
 <section id="overview"><div class="wrap">
@@ -293,14 +299,14 @@ section[id]{scroll-margin-top:6px}
 </div></section>
 
 <section id="t1"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">1</div><div><h2>八问罗盘 · 中国经济问题地图</h2><p>点击卡片，展开现象背后的追问和后续课程线索。</p><span class="tag">课堂用法：开场发问 / 分组认领 / 期末回顾</span></div></div>
-  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教学提示：</b>先让学生凭直觉回答“这些问题我能不能说清楚”，再逐张展开。此处不急着给结论，重点是把大问题转化为可分析的小问题。</div></div><div class="compass" id="compass"></div></div>
+  <div class="sec-head"><div class="sec-num">1</div><div><h2>八问罗盘 · 中国经济问题地图</h2><p>点击卡片，展开现象背后的追问和后续课程线索。</p><span class="tag">使用说明：开场发问 / 分组认领 / 期末回顾</span></div></div>
+  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>先让学生凭直觉回答“这些问题我能不能说清楚”，再逐张展开。此处不急着给结论，重点是把大问题转化为可分析的小问题。</div></div><div class="compass" id="compass"></div></div>
 </div></section>
 
 <section id="t2"><div class="wrap">
   <div class="sec-head"><div class="sec-num">2</div><div><h2>两把尺子量中国 · 总量与人均</h2><p>同一个经济体，市场汇率与购买力平价回答不同问题；总量与人均也不能混为一谈。</p><span class="tag">理论联系实际：跨国比较</span></div></div>
   <div class="tool">
-    <div class="tool-tip"><span class="ic">💡</span><div><b>教学提示：</b>先问“中国经济到底有多大？”，再切换比较口径。关键不是选出一把“更正确”的尺子，而是弄清每把尺子衡量什么。</div></div>
+    <div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>先问“中国经济到底有多大？”，再切换比较口径。关键不是选出一把“更正确”的尺子，而是弄清每把尺子衡量什么。</div></div>
     <div class="ruler-switch" role="group" aria-label="选择国际比较口径"><button class="rbtn active" type="button" data-r="fx" aria-pressed="true">📊 市场汇率尺</button><button class="rbtn" type="button" data-r="ppp" aria-pressed="false">🛒 购买力平价尺</button></div>
     <div class="rpanel active" id="r-fx" aria-live="polite"><div class="rgrid"><div class="bigstat"><div class="num">第 2</div><div class="cap">2023年GDP总量排名<br>按市场汇率折算</div></div><div class="stat-copy"><p>• 市场汇率口径更贴近国际市场交易和跨境金融价值。</p><p>• 2023年中国GDP总量按市场汇率折算位居世界第二。</p><p>• 总量反映经济规模，不等于居民平均生活水平。</p><p><strong style="color:var(--accent2)">判断发展水平，还要看人均GDP、收入分配和公共服务等指标。</strong></p></div></div></div>
     <div class="rpanel" id="r-ppp" aria-live="polite"><div class="rgrid"><div class="bigstat"><div class="num">≈18%</div><div class="cap">2023年中国占世界经济比重<br>按购买力平价估算，约数</div></div><div class="stat-copy"><p>• PPP通过调整各国价格水平差异，比较实际产出规模。</p><p>• 按PPP口径，中国GDP总量在2014年前后已超过美国；2023年继续位居世界第一。</p><p>• 历史估算显示，中国占世界经济比重曾在19世纪初处于较高水平，改革开放前降至较低水平，随后显著回升。</p><p><strong style="color:var(--teal)">PPP适合比较实际产出规模，但不能替代市场汇率或人均指标。</strong></p></div></div></div>
@@ -311,7 +317,7 @@ section[id]{scroll-margin-top:6px}
 
 <section id="t3"><div class="wrap">
   <div class="sec-head"><div class="sec-num">3</div><div><h2>三重境界 · 闯关游戏</h2><p>通过三个情境，理解宏观分析从机械类比、微观基础到主体间复杂反馈的递进。</p><span class="tag">趣味闯关：答错可重试，答对再进入下一关</span></div></div>
-  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教学提示：</b>不要把三重境界当成给学派或学者贴标签的简单排名。重点是比较不同分析框架各自看到了什么、忽略了什么。</div></div>
+  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>不要把三重境界当成给学派或学者贴标签的简单排名。重点是比较不同分析框架各自看到了什么、忽略了什么。</div></div>
     <div class="game"><div class="progress" aria-label="闯关进度"><span class="on"></span><span></span><span></span></div>
       <div class="level active" data-lv="0"><div class="lv-head"><span class="lv-badge">第1关</span><h3>把经济当作一台机器，认为人和水瓶一样受固定规律支配。</h3></div><p class="question">这最接近哪一种思维？</p><div class="opts"><button class="opt" type="button" data-correct="true">A. 第一重：把宏观经济机械化、物理化</button><button class="opt" type="button" data-correct="false">B. 第二重：宏观是微观主体的加总</button><button class="opt" type="button" data-correct="false">C. 第三重：主体间存在复杂反馈</button></div><div class="fb" aria-live="polite"></div></div>
       <div class="level" data-lv="1"><div class="lv-head"><span class="lv-badge">第2关</span><h3>分析宏观现象时，必须说明居民、企业等微观主体如何作出选择。</h3></div><p class="question">这是哪一重境界的核心主张？</p><div class="opts"><button class="opt" type="button" data-correct="false">A. 第一重：宏观像一台机器</button><button class="opt" type="button" data-correct="true">B. 第二重：宏观要有微观基础</button><button class="opt" type="button" data-correct="false">C. 第三重：主体间复杂反馈</button></div><div class="fb" aria-live="polite"></div></div>
@@ -323,18 +329,18 @@ section[id]{scroll-margin-top:6px}
 
 <section id="t4"><div class="wrap">
   <div class="sec-head"><div class="sec-num">4</div><div><h2>反直觉实验室 · 翻转卡</h2><p>从个体理性到整体结果，留意“局部正确”何时不能直接推出“整体正确”。</p><span class="tag">三个反直觉例子</span></div></div>
-  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教学提示：</b>先让学生判断，再翻面看机制。每张卡片都要追问适用条件，不要把反直觉结论变成新的绝对化教条。</div></div>
+  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>先让学生判断，再翻面看机制。每张卡片都要追问适用条件，不要把反直觉结论变成新的绝对化教条。</div></div>
     <div class="flips">
-      <button class="flip" type="button" aria-pressed="false"><span class="flip-in"><span class="face front"><span class="icn">💰</span><h3>储蓄悖论</h3><p>一个家庭增加储蓄有助于改善财务状况；如果所有家庭同时削减消费呢？</p><span class="hint">点击翻面看宏观反馈 ↻</span></span><span class="face back"><span class="icn">🪑</span><h3>个体节俭不等于总量节俭成功</h3><p>在需求不足、收入受消费支出影响时，普遍削减消费可能压低企业收入和居民收入，反而使全社会计划储蓄未必增加。这是合成谬误的一种表现。</p><span class="hint">关键：区分个体与整体、短期与长期</span></span></span></button>
-      <button class="flip" type="button" aria-pressed="false"><span class="flip-in"><span class="face front"><span class="icn">🏦</span><h3>可信的“不负责任”</h3><p>深陷通缩时，央行承诺未来容忍较高通胀，为什么可能有用？</p><span class="hint">点击翻面看预期机制 ↻</span></span><span class="face back"><span class="icn">🎯</span><h3>通过承诺改变预期</h3><p>如果承诺可信，公众可能调整对未来价格和利率的预期，实际利率下降，消费和投资意愿改善。它不是“无条件乱发钞票”，而是特定通缩情境下的预期管理思路。</p><span class="hint">关键：政策效果取决于预期与可信度</span></span></span></button>
-      <button class="flip" type="button" aria-pressed="false"><span class="flip-in"><span class="face front"><span class="icn">📉</span><h3>国家债务</h3><p>个人债务高要节流，国家债务高是否必然意味着马上发生危机？</p><span class="hint">点击翻面看资产负债表 ↻</span></span><span class="face back"><span class="icn">⚖️</span><h3>不能只看负债端</h3><p>还要看债务主体、币种、期限、利息负担、偿债能力、资产形成和债权人结构。国家与家庭的预算约束不同，但这不意味着政府债务没有约束。</p><span class="hint">关键：债务风险需要综合判断</span></span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="flip-in"><span class="face front" aria-hidden="false"><span class="icn">💰</span><h3>储蓄悖论</h3><p>一个家庭增加储蓄有助于改善财务状况；如果所有家庭同时削减消费呢？</p><span class="hint">点击翻面看宏观反馈 ↻</span></span><span class="face back" aria-hidden="true"><span class="icn">🪑</span><h3>个体节俭不等于总量节俭成功</h3><p>在需求不足、收入受消费支出影响时，普遍削减消费可能压低企业收入和居民收入，反而使全社会计划储蓄未必增加。这是合成谬误的一种表现。</p><span class="hint">关键：区分个体与整体、短期与长期</span></span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="flip-in"><span class="face front" aria-hidden="false"><span class="icn">🏦</span><h3>可信的“不负责任”</h3><p>深陷通缩时，央行承诺未来容忍较高通胀，为什么可能有用？</p><span class="hint">点击翻面看预期机制 ↻</span></span><span class="face back" aria-hidden="true"><span class="icn">🎯</span><h3>通过承诺改变预期</h3><p>如果承诺可信，公众可能调整对未来价格和利率的预期，实际利率下降，消费和投资意愿改善。它不是“无条件乱发钞票”，而是特定通缩情境下的预期管理思路。</p><span class="hint">关键：政策效果取决于预期与可信度</span></span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="flip-in"><span class="face front" aria-hidden="false"><span class="icn">📉</span><h3>国家债务</h3><p>个人债务高要节流，国家债务高是否必然意味着马上发生危机？</p><span class="hint">点击翻面看资产负债表 ↻</span></span><span class="face back" aria-hidden="true"><span class="icn">⚖️</span><h3>不能只看负债端</h3><p>还要看债务主体、币种、期限、利息负担、偿债能力、资产形成和债权人结构。国家与家庭的预算约束不同，但这不意味着政府债务没有约束。</p><span class="hint">关键：债务风险需要综合判断</span></span></span></button>
     </div>
   </div>
 </div></section>
 
 <section id="t5"><div class="wrap">
   <div class="sec-head"><div class="sec-num">5</div><div><h2>乘数效应模拟器 · 看支出如何传递</h2><p>拖动边际消费倾向，观察初始支出如何通过收入与消费的连续传递形成乘数效应。</p><span class="tag">理论联系实际：凯恩斯乘数</span></div></div>
-  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教学提示：</b>初始政府支出设为100元。若边际消费倾向为0.8，第一轮再支出80元，第二轮64元……简化模型下总收入增量为500元。这是模型示意，不是对现实政策效果的精确预测。</div></div>
+  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>初始政府支出设为100元。若边际消费倾向为0.8，第一轮再支出80元，第二轮64元……简化模型下总收入增量为500元。这是模型示意，不是对现实政策效果的精确预测。</div></div>
     <div class="sim">
       <div class="ctrl"><label for="mpc">边际消费倾向 c = <span class="mpcval" id="mpcv">0.80</span></label><input type="range" id="mpc" min="0.30" max="0.95" step="0.05" value="0.80"><div class="range-ends"><span>0.30</span><span>0.95</span></div><p style="font-size:12.5px;color:var(--muted);margin-top:8px">初始自主支出：<strong style="color:var(--ink)">100元</strong></p><div class="rounds" id="rounds" aria-live="polite"></div></div>
       <div class="result"><div class="tot" id="total">500</div><div class="lab">元 · 简化模型中的总收入增量</div><div class="formula" id="formula">ΔY = 100 ÷ (1 − 0.80) = 500元</div><div class="sim-summary"><div><b id="visibleSum">416.1元</b><span>图示轮次累计</span></div><div><b id="tailSum">83.9元</b><span>后续轮次理论贡献</span></div></div><p style="font-size:11.5px;color:var(--muted);margin-top:12px">简化假设：价格水平不变、没有税收和进口漏出、没有挤出效应，且存在闲置资源。现实乘数会受多种因素影响。</p></div>
@@ -344,7 +350,7 @@ section[id]{scroll-margin-top:6px}
 
 <section id="t6"><div class="wrap">
   <div class="sec-head"><div class="sec-num">6</div><div><h2>价量神探 · 判断冲击来源</h2><p>观察价格与交易量的变化方向，初步判断市场波动来自需求侧还是供给侧。</p><span class="tag">最具迁移价值的分析工具</span></div></div>
-  <div class="tool"><details class="boundaryQ"><summary>辨析　只观察到价格和数量同时上涨，能否断定需求增加？</summary><p>把供给曲线固定，沿曲线移动才有这个推论。若供给与需求同时变化，需要引入成本、订单或库存证据。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>教学提示：</b>先让学生独立判断，再要求说出依据和可能的反例。价量关系是初步诊断工具，不是严格的因果识别方法。</div></div>
+  <div class="tool"><details class="boundaryQ"><summary>辨析　只观察到价格和数量同时上涨，能否断定需求增加？</summary><p>把供给曲线固定，沿曲线移动才有这个推论。若供给与需求同时变化，需要引入成本、订单或库存证据。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>先让学生独立判断，再要求说出依据和可能的反例。价量关系是初步诊断工具，不是严格的因果识别方法。</div></div>
     <div class="rulebox"><div class="rb dem"><b>📈 需求冲击 → 价量通常同向</b>需求扩张：价格上涨、交易量增加；需求收缩：价格下降、交易量减少。均衡点沿供给曲线移动。</div><div class="rb sup"><b>📉 供给冲击 → 价量通常反向</b>供给扩张：价格下降、交易量增加；供给收缩：价格上涨、交易量减少。均衡点沿需求曲线移动。</div></div>
     <div class="detect"><div class="case-list" id="caseList" aria-label="选择市场案例"></div><div class="verdict"><div class="q" id="vq" aria-live="polite">← 点击左侧案例开始分析</div><div class="vbtns" id="vbtns" hidden><button class="vbtn" type="button" data-ans="需求">需求冲击</button><button class="vbtn" type="button" data-ans="供给">供给冲击</button><button class="vbtn" type="button" data-ans="信息不足">信息不足</button></div><div class="vexp" id="vexp" aria-live="polite"></div><button class="small-btn secondary" id="caseReset" type="button" style="margin-top:12px;align-self:center">重置案例</button></div></div>
     <div class="apple-box"><h3>概念辨析 · 苹果悖论</h3><p>“需求增加”和“需求量减少”不是同一条曲线上的相反变化。判断时要说清楚：是需求曲线移动，还是沿着既定需求曲线移动？</p>
@@ -357,7 +363,7 @@ section[id]{scroll-margin-top:6px}
 
 <section id="t7"><div class="wrap">
   <div class="sec-head"><div class="sec-num">7</div><div><h2>破窗辩论台 · 同一支出，不同宏观结果</h2><p>切换总需求状态，观察闲置资源、就业和机会成本如何改变财政支出的宏观效果。</p><span class="tag">政策评价原则：看环境、看反事实、看净收益</span></div></div>
-  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教学提示：</b>凯恩斯式需求分析不是在赞美破坏。修窗支出在需求不足时可能带来短期产出和就业增量，但破窗本身仍然毁损财富；有实际社会回报的公共项目通常优于无效破坏。</div></div>
+  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>凯恩斯式需求分析不是在赞美破坏。修窗支出在需求不足时可能带来短期产出和就业增量，但破窗本身仍然毁损财富；有实际社会回报的公共项目通常优于无效破坏。</div></div>
     <div class="scene-switch" role="group" aria-label="选择宏观环境"><button class="ssbtn active" type="button" data-s="lack" aria-pressed="true">😟 需求不足、存在闲置资源</button><button class="ssbtn" type="button" data-s="full" aria-pressed="false">🙂 需求充足、资源接近充分利用</button></div>
     <div class="scene active" id="s-lack"><div class="flow"><div class="node hi">新增修窗支出</div><span class="arw">→</span><div class="node hi">闲置工人获得收入</div><span class="arw">→</span><div class="node">收入转化为消费</div><span class="arw">→</span><div class="node hi">短期产出和就业可能增加</div></div><div class="concl good">可能激活闲置资源、缓解需求不足；但破坏造成的资产损失仍然存在。</div></div>
     <div class="scene" id="s-full"><div class="flow"><div class="node">修窗需要工人和材料</div><span class="arw">→</span><div class="node">这些资源原本有其他用途</div><span class="arw">→</span><div class="node">其他产品或服务被挤出</div><span class="arw">→</span><div class="node hi">净产出未必增加，资产仍受损</div></div><div class="concl bad">资源接近充分利用时，修窗支出主要改变资源用途，不能凭空增加真实供给。</div></div>
@@ -367,7 +373,7 @@ section[id]{scroll-margin-top:6px}
 
 <section id="t8"><div class="wrap">
   <div class="sec-head"><div class="sec-num">8</div><div><h2>有效需求思想史 · 交互时间轴</h2><p>从马尔萨斯、马克思到凯恩斯，再到理性预期革命，理解有效需求问题如何被提出、发展和争论。</p><span class="tag">点击节点展开核心观点</span></div></div>
-  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教学提示：</b>思想史不是简单背诵人物和年份。重点是比较每位学者提出了什么问题、提供了什么机制，以及后来的理论如何回应。</div></div>
+  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>思想史不是简单背诵人物和年份。重点是比较每位学者提出了什么问题、提供了什么机制，以及后来的理论如何回应。</div></div>
     <div class="tl">
       <div class="tli"><button class="timeline-toggle" type="button" aria-expanded="false"><span class="yr">19世纪初</span><strong>马尔萨斯 · 有效需求问题</strong><span class="chev">＋</span></button><div class="body" hidden>马尔萨斯强调，生产出来的商品并不必然自动转化为有效购买。购买力与购买愿望需要结合：有支付能力的人未必愿意购买，愿意购买的人也未必拥有足够支付能力。这里不宜把“有效需求”写成严格的乘法公式，而应理解为购买力与购买愿望共同作用的结果。</div></div>
       <div class="tli"><button class="timeline-toggle" type="button" aria-expanded="false"><span class="yr">19世纪中后期</span><strong>马克思 · 生产过剩与分配结构</strong><span class="chev">＋</span></button><div class="body" hidden>马克思把生产过剩危机放在资本积累、收入分配和资本主义基本矛盾中分析，强调生产社会化与生产资料私人占有之间的矛盾。有效需求不足不仅是个体消费意愿问题，也与制度结构和收入分配关系有关。</div></div>
@@ -380,7 +386,7 @@ section[id]{scroll-margin-top:6px}
 
 <section id="t9"><div class="wrap">
   <div class="sec-head"><div class="sec-num">9</div><div><h2>讨论题抽题器 · 随堂思辨</h2><p>随机抽取讲义中的10道讨论题，每轮不重复，适合分组研讨、课堂汇报或课后作业。</p><span class="tag">三段式作答：机制 → 判断 → 可证伪的证据</span></div></div>
-  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教学提示：</b>讨论题不要当作简答题。先说清题目在问什么机制，再提出判断，最后说明什么证据可能推翻自己的判断。第三步最能区分“表态”与“分析”。</div></div>
+  <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>讨论题不要当作简答题。先说清题目在问什么机制，再提出判断，最后说明什么证据可能推翻自己的判断。第三步最能区分“表态”与“分析”。</div></div>
     <div class="drawer"><button class="drawbtn" id="drawBtn" type="button">🎲 抽一道讨论题</button><button class="small-btn secondary" id="reshuffleBtn" type="button" style="margin-left:7px">重新洗牌</button>
       <div class="pick" id="pick" aria-live="polite"><div class="pn" id="pno"></div><div class="pq" id="pq"></div><div class="hint" id="phint"></div><div class="answer-steps">作答提醒：①这题在问什么机制？②我的判断是什么？③什么证据能够推翻或修正我的判断？</div></div>
       <p id="drawStatus" class="feedback" aria-live="polite">本轮共10题，抽过的题目不会重复。</p>
@@ -402,36 +408,10 @@ section[id]{scroll-margin-top:6px}
  <details><summary>课堂追问 · 若商店从县外进货，本地下一轮收入会怎样变化？</summary><p>追踪本地增加值。县外采购会使部分需求流向外地，本地乘数通常更小。</p></details><p>查证线索　国家统计局《国民经济核算》相关指标解释；区分政府购买和转移支付。</p>
  <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
  <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section>
-<section id="guide"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">✓</div><div><h2>教师使用指南 · 课堂嵌入建议</h2><p>工具箱不是必须从头到尾全部操作。根据课堂节奏选择模块，避免互动挤占必要的理论讲解。</p></div></div>
-  <div class="tool"><h3 style="font-size:16px;margin-bottom:10px">建议教学流程（完整体验约85—90分钟）</h3><div class="table-wrap"><table class="gtable"><thead><tr><th>环节</th><th>对应内容</th><th>建议用时</th><th>组织方式</th></tr></thead><tbody>
-    <tr><td>方法热身</td><td>经济学科学性、实证与规范、微观与宏观</td><td>8—10分钟</td><td>学生先判断，教师再解释概念边界</td></tr>
-    <tr><td>1 八问罗盘</td><td>中国经济关键问题与课程地图</td><td>6—8分钟</td><td>分组认领追问，不急于公布答案</td></tr>
-    <tr><td>2 两把尺子</td><td>市场汇率、PPP、总量与人均</td><td>5分钟</td><td>切换口径，要求学生说清各自用途</td></tr>
-    <tr><td>3 三重境界</td><td>机械类比、微观基础、复杂反馈</td><td>6—8分钟</td><td>全班闯关，错题允许重试</td></tr>
-    <tr><td>4 反直觉实验室</td><td>储蓄悖论、预期、国家债务</td><td>6—7分钟</td><td>先判断，再解释适用条件</td></tr>
-    <tr><td>5 乘数模拟器</td><td>挖坑理论、支出传递与乘数</td><td>7—8分钟</td><td>学生操作滑杆，口头解释每一轮</td></tr>
-    <tr><td>6 价量神探</td><td>供需冲击、苹果悖论、识别边界</td><td>12—15分钟</td><td>两人一组判断，必须说明证据和边界</td></tr>
-    <tr><td>7 破窗辩论台</td><td>需求不足、闲置资源与机会成本</td><td>6—7分钟</td><td>正反方辩论，区分短期需求效应与净财富</td></tr>
-    <tr><td>8 思想史时间轴</td><td>马尔萨斯、马克思、凯恩斯及理性预期</td><td>7—8分钟</td><td>分组认领人物，比较问题与机制</td></tr>
-    <tr><td>9 讨论题抽题器</td><td>讲义10道综合讨论题</td><td>8—10分钟</td><td>抽题后按“机制—判断—证据”作答</td></tr>
-    <tr><td>课堂反思</td><td>四重教学目标与个人认识变化</td><td>4—5分钟</td><td>学生独立填写三句话</td></tr>
-  </tbody></table></div>
-  <div class="note"><strong>压缩使用：</strong>若课堂时间有限，可采用“方法热身—两把尺子—三重境界—乘数模拟—价量神探—课堂反思”的核心路线，其余模块作为讨论或课后拓展。</div>
-  <h3 style="font-size:15px;margin:20px 0 9px">与第1讲PPT的对应关系</h3><div class="source-map">
-    <div><b>课件第5—27页</b>经济学态度、科学性、实证与规范分析、微观与宏观 → 方法热身、三重境界。</div>
-    <div><b>课件第29—47页</b>中国经济增长、波动、结构、债务、货币和金融市场问题 → 八问罗盘、两把尺子。</div>
-    <div><b>课件第49—57页</b>供需分析、价量关系、房地产与猪肉案例 → 价量神探。</div>
-    <div><b>课件第59—60页</b>苹果悖论与需求曲线移动 → 价量神探中的概念辨析。</div>
-    <div><b>课件第61—62页</b>经济理论与中国特色、课程三条线索 → 方法热身中的中国经济分析框架。</div>
-    <div><b>课件第64—67页</b>教学四重目标、经济学大师的能力与情怀 → 课堂反思。</div>
-  </div>
-  <details class="teacher-note"><summary>教师备课提醒（展开查看）</summary><p style="margin-top:8px">原PPT第69页与配套讲义关于成绩构成的表述不一致：PPT为期末考试70%、考勤和作业30%；讲义为期末考试80%、作业15%、课堂参与及讲义勘误5%。本工具箱有意不展示成绩比例，建议正式授课前统一口径，并以最终教学通知为准。</p><p style="margin-top:6px">此外，PPT中的宏观指标多为特定年份的历史数据。用于课堂时应补充年份、来源和统计口径，不宜将历史数字直接表述为当前经济状况。</p></details>
-  </div>
-</div></section>
+
 
 <button class="backtop" id="backTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
-<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="#reflection">课堂反思</a><a href="lecture-02.html">下一讲 →</a></div><footer>西藏大学《宏观经济学：中国视角》｜第1讲互动教学工具箱 v2.0｜单文件离线运行</footer>
+<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="#reflection">课堂反思</a><a href="lecture-02.html">下一讲 →</a></div><footer><div class="wrap">西藏大学《宏观经济学：中国视角》 · 第1讲</div></footer>
 
 <script>
 'use strict';
@@ -563,6 +543,8 @@ nextLevelBtn.addEventListener('click', () => {
 $$('.flip').forEach(card => card.addEventListener('click', () => {
   const pressed = card.getAttribute('aria-pressed') === 'true';
   card.setAttribute('aria-pressed', String(!pressed));
+  card.querySelector('.front').setAttribute('aria-hidden',String(!pressed));
+  card.querySelector('.back').setAttribute('aria-hidden',String(pressed));
 }));
 
 /* Tool 5: multiplier simulator */

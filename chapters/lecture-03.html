@@ -91,6 +91,18 @@ section[id]{scroll-margin-top:6px}
 .steril-card .chain>div{margin:12px 0}
 @media print{.caseExpand .moreCase[hidden]{display:block!important}.caseToggle{display:none}}
 .quickCheck{background:#155951;border:none;border-radius:6px;color:white;font:inherit;margin-top:10px;cursor:pointer;padding:6px 13px}
+</style><style>.econGrid{display:grid;grid-template-columns:1.32fr 1fr;gap:22px;align-items:center;margin:22px 0}
+.econGrid>div{min-width:0}.econPlot{display:block;width:100%;height:auto;font:16px system-ui;overflow:visible}
+.econPanel{background:#f3f6fb;border-radius:13px;padding:20px;line-height:1.8;font-size:15px}
+.econPanel p{margin-top:13px}.legendX{color:#2356b7;display:flex;justify-content:center;gap:14px;flex-wrap:wrap;font-weight:bold;font-size:14px}
+.isoActions{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:12px 0}
+.isoActions button{padding:9px 3px;background:white;border:1px solid #bbcde2;border-radius:8px;color:#19395d;font:inherit;cursor:pointer;font-size:14px}
+.isoActions [aria-pressed=true]{background:#1c519f;color:white}
+#isoNote,#pathVerdict{color:#105c56;font-weight:600}
+.econGrid .econTable{width:100%;min-width:0;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-top:12px}
+.econTable td,.econTable th{padding:8px 2px;border-bottom:1px solid #d2dbe8;text-align:right;font-size:14px;white-space:normal}
+.econTable td:first-child,.econTable th:first-child{text-align:left}
+@media(max-width:880px){.econGrid{grid-template-columns:1fr}.econPanel{padding:12px}.legendX{font-size:13px;gap:7px}.econPlot{font-size:19px}}
 </style></head>
 <body>
 
@@ -118,7 +130,7 @@ section[id]{scroll-margin-top:6px}
   <div class="meta"><span>🎯 <b>三大教学板块</b></span><span>🎮 <b>12个互动工具</b></span><span>📦 <b>技术残差拆黑箱</b></span><span>🚗 <b>新能源汽车案例</b></span></div>
 </div></header>
 <nav class="nav" aria-label="页面导航"><div class="wrap">
-<a href="#overview"><span class="n">◎</span>总览</a><a href="#t1"><span class="n">1</span>均衡vs非理性</a><a href="#t2"><span class="n">2</span>碗中小球</a><a href="#t3"><span class="n">3</span>残差黑箱</a><a href="#t4"><span class="n">4</span>两类技术</a><a href="#t5"><span class="n">5</span>等产量线</a><a href="#t6"><span class="n">6</span>多样化锥</a><a href="#t7"><span class="n">7</span>发展战略</a><a href="#t8"><span class="n">8</span>计划体制链</a><a href="#t9"><span class="n">9</span>大跃进账</a><a href="#t10"><span class="n">10</span>PPF与残差</a><a href="#t11"><span class="n">11</span>产业政策</a><a href="#t12"><span class="n">12</span>中国模式</a><a href="#questions">讨论题</a><a href="#reflection">课堂反思</a><a href="#practice">课后练习</a><a href="#guide">教师指南</a>
+<a href="#overview"><span class="n">◎</span>总览</a><a href="#t1"><span class="n">1</span>均衡vs非理性</a><a href="#t2"><span class="n">2</span>碗中小球</a><a href="#t3"><span class="n">3</span>残差黑箱</a><a href="#t4"><span class="n">4</span>两类技术</a><a href="#t5"><span class="n">5</span>等产量线</a><a href="#t6"><span class="n">6</span>多样化锥</a><a href="#t7"><span class="n">7</span>发展战略</a><a href="#t8"><span class="n">8</span>计划体制链</a><a href="#t9"><span class="n">9</span>大跃进账</a><a href="#t10"><span class="n">10</span>PPF与残差</a><a href="#t11"><span class="n">11</span>产业政策</a><a href="#t12"><span class="n">12</span>中国模式</a><a href="#questions">讨论题</a><a href="#reflection">课堂反思</a><a href="#practice">课后练习</a>
 </div></nav>
 
 <section id="overview"><div class="wrap">
@@ -132,8 +144,8 @@ section[id]{scroll-margin-top:6px}
  <div class="note warn"><b>数据口径提醒：</b>工具中的增长分解（改革开放前约6.5%、后约9.0%，技术残差约2.3→4.6）、1961年GDP约−27.3%、粗钢与食糖产量、钢产量10亿吨约占全球54%、新能源汽车出口与渗透率等，均为课件与讲义引用的历史数据（数据源含Wind、林毅夫《中国的奇迹》等）。请在授课时标明年份，勿作为当前实时数据引用。</div>
 </div></section>
 
-<section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>均衡与非理性辨析台 · 为何均衡分析仍是主流？</h2><p>对应讲义第一部分：行为经济学的偏差发现，为什么没有取代均衡分析。</p><span class="tag">课堂用法：先判断，再看能不能举出反例</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>关键是一个不对称——最优只有一个，非最优有无穷多种。研究“人为什么最优”只需一套假设；研究“为什么不最优”，得给每种偏离配一套解释。</div></div>
+<section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>均衡与非理性辨析台 · 为何均衡分析仍是主流？</h2><p>对应讲义第一部分：行为经济学的偏差发现，为什么没有取代均衡分析。</p><span class="tag">使用说明：先判断，再看能不能举出反例</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>关键是一个不对称——最优只有一个，非最优有无穷多种。研究“人为什么最优”只需一套假设；研究“为什么不最优”，得给每种偏离配一套解释。</div></div>
  <div class="t1-split">
   <div class="verdict-card"><h3>① 均衡经济学仍是主流</h3><span class="pill">讲义立场</span><p>建立在理性人假设上的均衡经济学是当前主流；行为/演化经济学只能作为补充。偏差一旦被写进教材、做成套利策略，往往会被市场磨平。</p></div>
   <div class="verdict-card"><h3>② 非理性研究为何难以取代</h3><span class="pill">三条理由</span><p>最优唯一而非最优无穷；研究偏差须引入武断且未必长期成立的约束假设；偏差被普遍知晓后可能消失。</p></div>
@@ -143,7 +155,7 @@ section[id]{scroll-margin-top:6px}
 </div></div></section>
 
 <section id="t2"><div class="wrap"><div class="sec-head"><div class="sec-num">2</div><div><h2>碗中小球实验室 · 静态分析与动态分析的分界</h2><p>对应讲义：均衡分析对应物理学静力学；人的自由意志使“非均衡行为”难成稳定规律。</p><span class="tag">核心辨析：经济学能回答“停在哪”，难回答“怎么晃”</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>问经济学家小球在哪，答“碗底”——只有那里没有离开的倾向；问物理学家，还能告诉你小球怎么晃、晃多久会停。差别在于：物体有 F=ma，人的非均衡行为没有对应的“第二定律”。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>问经济学家小球在哪，答“碗底”——只有那里没有离开的倾向；问物理学家，还能告诉你小球怎么晃、晃多久会停。差别在于：物体有 F=ma，人的非均衡行为没有对应的“第二定律”。</div></div>
  <div class="bowl-stage">
   <div class="bowl-card"><svg viewBox="0 0 300 150" role="img" aria-label="碗中小球停在碗底的示意图"><path d="M40 30 Q150 190 260 30" fill="none" stroke="#2f5fd0" stroke-width="4"/><circle cx="150" cy="118" r="13" fill="#e8663c"/><text x="150" y="22" text-anchor="middle" font-size="13" fill="#33436a">均衡点：碗底</text><text x="150" y="145" text-anchor="middle" font-size="11" fill="#6b7894">“没有偏离当前位置的倾向”</text></svg><div class="cap">均衡经济学家：回答“停在哪”</div></div>
   <div class="bowl-card"><svg viewBox="0 0 300 150" role="img" aria-label="小球在碗中晃动的动态示意"><path d="M40 30 Q150 190 260 30" fill="none" stroke="#9bb3eb" stroke-width="4"/><path d="M95 60 Q120 120 150 118 Q185 120 205 62" fill="none" stroke="#e8663c" stroke-width="2.5" stroke-dasharray="5 4"/><circle cx="205" cy="62" r="11" fill="#e8663c"/><text x="150" y="22" text-anchor="middle" font-size="13" fill="#33436a">动态过程：怎么晃、多久停</text><text x="150" y="145" text-anchor="middle" font-size="11" fill="#6b7894">“缺少 F=ma 那样的规律”</text></svg><div class="cap">物理学家：还能回答“怎么晃”</div></div>
@@ -153,7 +165,7 @@ section[id]{scroll-margin-top:6px}
 </div></div></section>
 
 <section id="t3"><div class="wrap"><div class="sec-head"><div class="sec-num">3</div><div><h2>技术残差拆黑箱 · 加速究竟来自哪里？</h2><p>对应讲义第二部分起点：上一讲的3.7个百分点减速记在技术残差名下，本讲要打开它。</p><span class="tag">讲义数据：改革开放前后增长分解</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>改革开放前平均增速约6.5%，改革开放后约9.0%。劳动贡献不升反降，资本贡献约2.6→3.6，技术残差约2.3→4.6——增加约2.3个百分点，解释了加速的绝大部分。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>改革开放前平均增速约6.5%，改革开放后约9.0%。劳动贡献不升反降，资本贡献约2.6→3.6，技术残差约2.3→4.6——增加约2.3个百分点，解释了加速的绝大部分。</div></div>
  <div class="stat-grid">
   <div class="stat"><div class="v">6.5→9.0%</div><div class="l">平均增速（改革前→后）</div></div>
   <div class="stat"><div class="v">2.6→3.6</div><div class="l">资本贡献（百分点）</div></div>
@@ -173,7 +185,7 @@ section[id]{scroll-margin-top:6px}
 </div></div></section>
 
 <section id="t4"><div class="wrap"><div class="sec-head"><div class="sec-num">4</div><div><h2>两类技术分类器 · 越高越好，还是越合适越好？</h2><p>对应讲义：索洛残差A（越高越好）vs 资本密集度α（未必越高越好）。</p><span class="tag">生产函数 Y = A·K^α·L^(1−α)</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>A像考试分数，越高越好，没有上限；α像鞋子尺码，合脚才好。扫地例子：人多经费少买扫帚（劳动密集），人少经费多买机器人（资本密集）。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>A像考试分数，越高越好，没有上限；α像鞋子尺码，合脚才好。扫地例子：人多经费少买扫帚（劳动密集），人少经费多买机器人（资本密集）。</div></div>
  <div class="formula">Y = A · K<sup>α</sup> · L<sup>(1−α)</sup></div>
  <p class="small muted" style="margin-bottom:10px">点击每个例子，判断它对应 A（越先进越好）还是 α（资本/劳动密集度的选择）：</p>
  <div class="tech-grid" id="techGrid">
@@ -188,16 +200,18 @@ section[id]{scroll-margin-top:6px}
  <div class="note">注意最后一例“人少经费多买机器人”：若强调“由少数人操控、效率提升”，讲的是A；若强调“因为人少钱多才划算”，讲的是α。讲义用这两个扫地场景共同说明：关键在要素禀赋是否匹配。</div>
 </div></div></section>
 
-<section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>等产量线与要素替代 · 为什么曲线凸向原点？</h2><p>对应PPT第7—9页：资本与劳动可相互替代，且替代率边际递减。</p><span class="tag">切换观察：同一产出下的不同要素组合</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>等产量线上每一点产出相同。沿着曲线向右下移动，用更多资本替代更少劳动；越往右，替代同样一单位劳动所需的资本越多——这就是边际技术替代率递减。</div></div>
- <div class="tabs"><button class="tab active" type="button" data-iso="both" aria-selected="true">两条等产量线</button><button class="tab" type="button" data-iso="cap" aria-selected="false">资本密集组合</button><button class="tab" type="button" data-iso="lab" aria-selected="false">劳动密集组合</button></div>
- <div class="svgbox"><svg viewBox="0 0 620 300" role="img" aria-label="凸向原点的等产量线，展示资本与劳动的替代关系"><line x1="70" y1="250" x2="560" y2="250" stroke="#9aa8bf" stroke-width="2"/><line x1="70" y1="250" x2="70" y2="30" stroke="#9aa8bf" stroke-width="2"/><path d="M95 55 C220 70 360 140 520 245" fill="none" stroke="#12877a" stroke-width="4"/><path d="M95 130 C215 140 340 195 470 245" fill="none" stroke="#2f5fd0" stroke-width="4"/><circle id="isoCap" cx="430" cy="150" r="8" fill="#e8663c" stroke="#fff" stroke-width="2"/><circle id="isoLab" cx="180" cy="72" r="8" fill="#6a4bb5" stroke="#fff" stroke-width="2"/><text x="560" y="272" text-anchor="end" font-size="12" fill="#6b7894">劳动 L →</text><text x="24" y="34" font-size="12" fill="#6b7894">资本 K ↑</text><text x="300" y="40" font-size="12" fill="#12877a">较高产出等产量线</text><text x="300" y="120" font-size="12" fill="#2f5fd0">较低产出等产量线</text><text id="isoLabel" x="300" y="292" text-anchor="middle" font-size="12" fill="#6b7894">沿曲线右移：用资本替代劳动，替代越来越“贵”</text></svg></div>
- <div class="note" id="isoNote">同一条等产量线上，产出相同。资本相对稀缺、劳动相对富裕时，经济偏向线的左上方（劳动密集）；资本相对富裕时，偏向右下方（资本密集）。</div>
- <div class="note warn"><b>模型边界：</b>等产量线是生产函数的几何表达，用于理解要素替代的“方向”与“边际递减”；现实生产涉及多种要素、技术异质性与数据测量，图形仅为概念示意。</div>
-</div></div></section>
+<section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>等产量线与要素替代 · 为什么曲线凸向原点？</h2><p>保持产量不变，多投入一单位劳动，能节省多少资本？</p></div></div>
+<div class="tool"><div class="tool-tip"><div><b>使用引导：</b>横轴是劳动 L，纵轴是资本 K。沿蓝线从 A 到 B 再到 C，劳动增加、资本减少。越往右，每多投入一单位劳动，能节省的资本越少。</div></div>
+<div class="econGrid"><div><div class="legendX"><span>● Q = 4</span><span style="color:#087662">● Q = 6</span></div>
+<svg class="econPlot" id="isoPlot" viewBox="0 0 490 375" role="img" aria-label="蓝线与绿线都向右下方递减，凸向原点。A、B、C 位于蓝线，绿线对应更高产量。"></svg></div>
+<div class="econPanel"><b>生产函数　Q = √(L × K)</b><p>固定产量后，K = Q² / L。蓝线上 L × K = 16，绿线上 L × K = 36。</p>
+<div class="isoActions"><button data-iso="both">全部组合</button><button data-iso="cap">A 资本密集</button><button data-iso="mid">B 中间组合</button><button data-iso="lab">C 劳动密集</button></div>
+<p id="isoNote" aria-live="polite"></p><p><b>比较两段平均替代率</b><br>A → B　增加 2 单位劳动，节省 4 单位资本，平均为 2。<br>B → C　增加 4 单位劳动，节省 2 单位资本，平均为 0.5。</p></div></div>
+<div class="note"><b>思辨：</b>在本例中，边际技术替代率 |dK/dL| = K/L，随劳动增加而下降，因此曲线逐渐变平。若两种投入完全替代，等产量线可以是直线。选择成本最低的组合还需知道工资与资本租金。</div></div></div></section>
+
 
 <section id="t6"><div class="wrap"><div class="sec-head"><div class="sec-num">6</div><div><h2>多样化锥 · 经济发展为何从劳动密集走向资本密集？</h2><p>对应PPT第10—12、21页及讲义：按比较优势选择技术，得到最快增长。</p><span class="tag">林毅夫命名：比较优势发展战略</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>资本稀缺、劳动富裕时，劳动密集型产出更高；资本富裕后，资本密集型更划算。两条等产量线相切的扇形区域叫“多样化锥”，用哪种方式取决于禀赋。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>资本稀缺、劳动富裕时，劳动密集型产出更高；资本富裕后，资本密集型更划算。两条等产量线相切的扇形区域叫“多样化锥”，用哪种方式取决于禀赋。</div></div>
  <div class="cone-opts">
   <div class="cone-card active" type="button" data-cone="scarce"><div class="em">资本稀缺 · 劳动富裕</div><h3 style="font-size:15px;margin:5px 0">应选：劳动密集型技术</h3><p style="font-size:12.5px;color:var(--muted)">像年轻时体力好、本钱少，干体力活最划算。重工业（钢铁、飞机）天然资本密集，此时硬上代价高。</p></div>
   <div class="cone-card" type="button" data-cone="abundant"><div class="em">资本富裕 · 劳动稀缺</div><h3 style="font-size:15px;margin:5px 0">应选：资本密集型技术</h3><p style="font-size:12.5px;color:var(--muted)">像中年后本钱多、体力下降，该买设备、做管理。轻工业（衣服、锅碗瓢盆）天然劳动密集。</p></div>
@@ -206,17 +220,18 @@ section[id]{scroll-margin-top:6px}
  <div class="note good">按林毅夫的命名，每一期都按比较优势选择最优生产方式，得到当期最大产出与最快积累——这就是“比较优势发展战略”。它不是“保守”，而是最快的赶超方式。</div>
 </div></div></section>
 
-<section id="t7"><div class="wrap"><div class="sec-head"><div class="sec-num">7</div><div><h2>发展战略模拟器 · 赶超为何可能拖慢增长？</h2><p>对应讲义：数值模拟显示，最优是“先劳动密集、后资本密集”，违背禀赋的赶超起点产出低。</p><span class="tag">互动：拖动资本禀赋，比较三条增长路径</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>资本稀缺时只用资本密集型技术，起点产出很低；只用劳动密集型，起点高但后期被超；最优是先劳动密集、后资本密集。赶超出于良好愿望，却会拖慢发展。</div></div>
- <div class="path-stage">
-  <div><div class="range-row"><label for="endow">经济体的资本禀赋（示意）</label><output id="endowOut">低</output><input id="endow" type="range" min="0" max="100" step="1" value="20"></div><p class="small muted">拖动滑杆看不同禀赋下三种战略的“起点产出”与“长期潜力”：</p><div class="stat-grid"><div class="stat"><div class="v" id="pathCatch">—</div><div class="l">赶超战略·起点产出</div></div><div class="stat"><div class="v" id="pathComp">—</div><div class="l">比较优势·起点产出</div></div><div class="stat"><div class="v" id="pathVerdict">—</div><div class="l">当前更优战略</div></div></div></div>
-  <div class="path-visual"><div class="svgbox"><svg viewBox="0 0 460 230" role="img" aria-label="赶超战略与比较优势战略的产出路径对比"><line x1="45" y1="195" x2="440" y2="195" stroke="#9aa8bf" stroke-width="2"/><line x1="45" y1="195" x2="45" y2="20" stroke="#9aa8bf" stroke-width="2"/><path d="M50 175 C170 150 300 60 435 30" fill="none" stroke="#e8663c" stroke-width="3.5"/><path d="M50 90 C170 80 300 85 435 95" fill="none" stroke="#12877a" stroke-width="3.5"/><path d="M50 90 C170 75 300 45 435 25" fill="none" stroke="#2f5fd0" stroke-width="3" stroke-dasharray="6 4"/><text x="440" y="215" text-anchor="end" font-size="11" fill="#6b7894">时间 / 资本积累 →</text><text x="18" y="26" font-size="11" fill="#6b7894">产出</text><text x="300" y="30" font-size="11" fill="#e8663c">赶超：先资本密集</text><text x="300" y="82" font-size="11" fill="#12877a">只用劳动密集</text><text x="300" y="115" font-size="11" fill="#2f5fd0">最优：先劳动后资本</text></svg></div><p class="small muted" style="margin-top:8px">数值模拟是讲义用于说明机制的课堂示意，非真实GDP预测。</p></div>
- </div>
- <div class="note warn"><b>现实对照：</b>“两亿条裤子换一架飞机”的争论、“腾笼换鸟”式行政性产业升级，本质是同一问题：能否用行政力量跳过要素禀赋阶段。讲义的判断是——能跳一步，但跳不过整个楼梯。</div>
+<section id="t7"><div class="wrap"><div class="sec-head"><div class="sec-num">7</div><div><h2>发展战略模拟器 · 赶超为何可能拖慢增长？</h2><p>比较同一起点下的三条产出路径，观察技术选择如何影响下一期可用资本。</p></div></div>
+<div class="tool"><div class="tool-tip"><div><b>使用引导：</b>把初始资本从 1 调到 4，再调到 8。比较三种策略的起点、交叉位置与第 10 期产出。曲线重合表示两种策略在相应时期采用了相同技术并拥有相同资本。</div></div>
+<div class="range-row"><label for="endow">初始人均资本 K₀</label><output id="endowOut" for="endow"></output><input id="endow" type="range" min="1" max="10" step="0.5" value="1"></div>
+<div class="econGrid"><div><div class="legendX"><span style="color:#b34418">━ 固定资本密集</span><span style="color:#087662">━ 固定劳动密集</span><span>┄ 逐期择优</span></div>
+<svg class="econPlot" id="pathPlot" viewBox="0 0 490 375" role="img" aria-label="人均产出随期数变化，右侧或下方表格列示起点和终点"></svg></div>
+<div class="econPanel" aria-live="polite"><b>人均产出对照（模型单位）</b><table class="econTable"><thead><tr><th>策略</th><th>第 0 期</th><th>第 10 期</th></tr></thead><tbody id="pathTable"></tbody></table><p id="pathVerdict"></p><p>当期产出越低，可用于下一期的新增投资就越少。初期技术与禀赋不匹配，可能持续影响资本积累。</p></div></div>
+<details class="boundaryQ"><summary>查看公式和假设</summary><p>固定劳动密集技术的产出为 4K⁰·²⁵，固定资本密集技术为 2K⁰·⁷⁵。K = 4 时二者相等。逐期择优策略每期取两者中较高值。每条路径独立积累资本，下一期资本等于本期资本加本期产出的 18%。假定劳动不变、无折旧、无切换成本。纵轴随数据范围调整。</p><p>参数为本页教学示例，用来说明机制。现实中的学习效应、技术外溢和转型成本可能改变结果，不能据此预测实际 GDP。</p></details>
 </div></div></section>
 
+
 <section id="t8"><div class="wrap"><div class="sec-head"><div class="sec-num">8</div><div><h2>计划经济内生逻辑链 · 一连串“不得不”的结果</h2><p>对应讲义与PPT：依林毅夫框架，从要素禀赋到整套计划经济体制的因果链（配套讨论题第7题）。</p><span class="tag">点击每一步，看“如果不这样做会发生什么”</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>计划经济不是谁拍脑袋设计的。抓住“要素禀赋与发展战略的核心矛盾”，后面那一整套制度安排都能理解，不需要逐条背。这像给一台设计错方向的机器打补丁：齿轮咬不上加过渡轮，过渡轮带偏了再加限位器。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>计划经济不是谁拍脑袋设计的。抓住“要素禀赋与发展战略的核心矛盾”，后面那一整套制度安排都能理解，不需要逐条背。这像给一台设计错方向的机器打补丁：齿轮咬不上加过渡轮，过渡轮带偏了再加限位器。</div></div>
  <div class="chain" id="logicChain">
   <div class="chain-step"><div class="top"><span class="no">1</span>资本稀缺的小农经济<span class="toggle">展开 ▾</span></div><div class="why">1952年农业就业占比超过80%，资本极度稀缺——这是整个链条的起点禀赋。</div></div>
   <div class="chain-step"><div class="top"><span class="no">2</span>重工业优先的赶超战略<span class="toggle">展开 ▾</span></div><div class="why">外部安全压力与独立自主目标，催生“超英赶美”、以钢产量为目标的战略。如果不这样做，讲者认为在当时的安全环境下难以“站起来”。</div></div>
@@ -230,7 +245,7 @@ section[id]{scroll-margin-top:6px}
 </div></div></section>
 
 <section id="t9"><div class="wrap"><div class="sec-head"><div class="sec-num">9</div><div><h2>大跃进历史辩证账 · 成就与代价用两套账看</h2><p>对应PPT第15—20页与讲义：赶超战略的历史背景与代价，讲者强调辩证看待。</p><span class="tag">历史数据：均来自课件与讲义的历史引用</span></div></div>
-<div class="tool"><div class="boundaryQ"><b>能用“一五”时期的全部工业建设成果评价随后大跃进的成效吗？</b><br><button class="quickCheck" type="button" aria-expanded="false">查看解析 ＋</button><p hidden>不能。必须划清时间区间，区分此前建设、后续产出和同期民生代价。</p></div><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>评价历史不能只用一套账。既要看到重工业对民生的挤出，也要看到完整工业体系与集中力量办大事的能力。</div></div>
+<div class="tool"><div class="boundaryQ"><b>能用“一五”时期的全部工业建设成果评价随后大跃进的成效吗？</b><br><button class="quickCheck" type="button" aria-expanded="false">查看解析 ＋</button><p hidden>不能。必须划清时间区间，区分此前建设、后续产出和同期民生代价。</p></div><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>评价历史不能只用一套账。既要看到重工业对民生的挤出，也要看到完整工业体系与集中力量办大事的能力。</div></div>
  <div class="history-card">
   <div class="stat-grid">
    <div class="stat"><div class="v">&gt;80%</div><div class="l">1952年农业就业占比</div></div>
@@ -245,7 +260,7 @@ section[id]{scroll-margin-top:6px}
 </div></div></section>
 
 <section id="t10"><div class="wrap"><div class="sec-head"><div class="sec-num">10</div><div><h2>PPF与残差来源 · 生产总值“跳到边界”为何记成技术进步？</h2><p>对应讲义：生产方式选择、需求变化都会混入技术残差（讨论题第8、9题）。</p><span class="tag">切换三种情形，看生产点如何移动</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>PPF本身不可观测，能看到的只是实际产出点。资本和劳动没变，生产点却移向了更高效的位置——增长计量只能把这部分上升归入技术残差。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>PPF本身不可观测，能看到的只是实际产出点。资本和劳动没变，生产点却移向了更高效的位置——增长计量只能把这部分上升归入技术残差。</div></div>
  <div class="tabs"><button class="tab active" type="button" data-ppf="catchup">赶超战略：偏重工业的点</button><button class="tab" type="button" data-ppf="advantage">转向比较优势：移向最优点</button><button class="tab" type="button" data-ppf="demand">需求不足：跳上PPF边界</button></div>
  <div class="ppf-stage">
   <div class="svgbox"><svg viewBox="0 0 460 260" role="img" aria-label="生产可能性边界与不同情形下生产点的移动"><line x1="55" y1="215" x2="440" y2="215" stroke="#9aa8bf" stroke-width="2"/><line x1="55" y1="215" x2="55" y2="25" stroke="#9aa8bf" stroke-width="2"/><path d="M60 40 C150 55 250 120 430 210" fill="none" stroke="#2f5fd0" stroke-width="4"/><path d="M70 120 L430 200" fill="none" stroke="#c8912a" stroke-width="2" stroke-dasharray="6 4"/><circle id="ppfPoint" cx="360" cy="80" r="9" fill="#e8663c" stroke="#fff" stroke-width="2"/><text x="440" y="238" text-anchor="end" font-size="11" fill="#6b7894">重工业品 →</text><text x="20" y="32" font-size="11" fill="#6b7894">轻工业品 ↑</text><text x="150" y="35" font-size="12" fill="#2f5fd0">PPF（产出边界）</text><text id="ppfPointLabel" x="300" y="70" font-size="11" fill="#c65a36">偏重工业的点</text></svg></div>
@@ -254,7 +269,7 @@ section[id]{scroll-margin-top:6px}
 </div></div></section>
 
 <section id="t11"><div class="wrap"><div class="sec-head"><div class="sec-num">11</div><div><h2>产业政策辩论台 · 什么时候该用，什么时候会做错？</h2><p>对应讲义第四部分：新贸易理论依据、新能源汽车案例、政府与市场边界。</p><span class="tag">不给立场，给条件</span></div></div>
-<div class="tool"><details class="boundaryQ"><summary>辨析　获得产业支持的企业增长更快，能说明政策有效吗？</summary><p>要排除原本就有竞争优势的企业更易获得支持的可能。可比较政策门槛附近企业的变化，并检查是否存在其他同步政策。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>产业政策有用、也应该用，但不能乱用——必须与要素禀赋结构匹配。林毅夫“有效市场与有为政府结合”的核心：先识别与禀赋匹配的产业，再克服市场失灵。</div></div>
+<div class="tool"><details class="boundaryQ"><summary>辨析　获得产业支持的企业增长更快，能说明政策有效吗？</summary><p>要排除原本就有竞争优势的企业更易获得支持的可能。可比较政策门槛附近企业的变化，并检查是否存在其他同步政策。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>产业政策有用、也应该用，但不能乱用——必须与要素禀赋结构匹配。林毅夫“有效市场与有为政府结合”的核心：先识别与禀赋匹配的产业，再克服市场失灵。</div></div>
  <div class="tabs"><button class="tab active" type="button" data-policy="theory">① 理论依据</button><button class="tab" type="button" data-policy="case">② 新能源汽车案例</button><button class="tab" type="button" data-policy="boundary">③ 政府与市场边界</button></div>
  <div class="tab-panel active" id="policy-theory"><div class="debate-stage"><div class="debate-card"><span class="pill">古典贸易理论</span><h3>绝对优势 / 比较优势 / 要素禀赋（H-O）</h3><p>预言贸易主要发生在禀赋不同的发达国家与发展中国家之间。比较优势发展战略的名称正来源于此。</p></div><div class="debate-card"><span class="pill">新贸易理论</span><h3>规模经济 + 战略性贸易理论</h3><p>产业内细分市场存在规模经济，谁先形成规模谁占先机；政府可扶持本国产业抢先形成规模——这为产业政策提供依据。</p></div></div><div class="note">奶茶店比喻：一条街只能养活一家奶茶店，谁先开谁占住位置。政府扶持就是帮本国企业在“谁先开”这一局里抢到先手。</div></div>
  <div class="tab-panel" id="policy-case"><div class="stat-grid"><div class="stat"><div class="v">&lt;10→约50万</div><div class="l">汽车月度出口（辆，2020起）</div></div><div class="stat"><div class="v">世界第一</div><div class="l">2023年成为最大汽车出口国</div></div><div class="stat"><div class="v">≈2倍</div><div class="l">自主品牌销量／合资品牌</div></div><div class="stat"><div class="v">5%→≈50%</div><div class="l">新能源车占乘用车产量</div></div></div><div class="note">政策清单（讲义列举）：2012规划累计产销500万辆；2014起免征购置税；2015按续航补贴3.5/4.5/5.5万元并提出建1.2万个充换电站、480万个充电桩；2017双积分政策；此后持续十余年。讲者评价：可写入产业经济学教科书的成功案例。</div><div class="note">有趣的“意外”：出口大头仍是传统能源车，油车出口也翻数倍——新能源转型带动整条产业链升级（电池、电机、电控、品牌与配套），传统车跟着受益。政策打的是一个点，起作用的是一整条链。</div></div>
@@ -263,7 +278,7 @@ section[id]{scroll-margin-top:6px}
 </div></div></section>
 
 <section id="t12"><div class="wrap"><div class="sec-head"><div class="sec-num">12</div><div><h2>中国模式思辨角 · 是优势、泡沫，还是讲者立场？</h2><p>对应讲义第三部分：讲者认为存在中国模式且有普世价值——这是讲者立场，不是学界共识。</p><span class="tag">同一个机制，两种读法</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>讲者明确这是其立场，不是普遍共识。中国模式本质是对“中国做对了什么”的总结——既承认成功经验，也承认失败教训。分析必须放在具体宏观背景中，不能一概而论。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>讲者明确这是其立场，不是普遍共识。中国模式本质是对“中国做对了什么”的总结——既承认成功经验，也承认失败教训。分析必须放在具体宏观背景中，不能一概而论。</div></div>
  <div class="grid2"><div class="panel"><h3>地方政府经营城市</h3><p>融资平台搞基建→推高地价房价→卖地变现→再搞基建，同时收获基建社会效益。讲者认为这是建立在土地公有制上的独特优势，是“基建狂魔”的法宝。</p></div><div class="panel"><h3>另一种读法</h3><p>同一机制也可能被读成庞氏骗局或地产泡沫，并埋下债务隐患。判断它是“优势”还是“泡沫”，关键看哪几个条件？</p></div></div>
  <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">课堂追问：判断“经营城市”是优势还是泡沫，最该看什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-china="label">看口号：叫“模式”就是优势</button><button class="choice" type="button" data-china="condition">看条件：收益能否覆盖债务、是否形成真实资产</button></div><div class="feedback" id="chinaFeedback" aria-live="polite"></div></div>
  <div class="reveal" id="chinaReveal">判断机制好坏，要落到可检验的条件上：基建是否形成能产生现金流的真实资产、土地财政的周期位置、债务期限与偿债来源、人口与产业支撑等。贴“模式”或“泡沫”标签都不构成分析。</div>
@@ -271,13 +286,13 @@ section[id]{scroll-margin-top:6px}
 </div></div></section>
 
 <section id="questions"><div class="wrap"><div class="sec-head"><div class="sec-num">?</div><div><h2>课堂讨论题抽题器 · 从知识点走向机制解释</h2><p>依据讲义配套12道讨论题，一轮不重复，按“方法论—发展战略—产业政策”分层。</p><span class="tag">建议：回答须包含“机制＋证据”</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>抽题后先给1分钟独立思考，再按“观点—机制—证据—边界”四步回答。第7题最适合画图。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>抽题后先给1分钟独立思考，再按“观点—机制—证据—边界”四步回答。第7题最适合画图。</div></div>
  <div class="question-box"><div class="qno" id="questionNo">本轮尚未抽题</div><div class="qtext" id="questionText">点击下方按钮，抽取一道第3讲讨论题。</div><div class="hint" id="questionHint">抽题后将显示思考线索，不直接给出标准答案。</div></div>
  <div class="choice-row" style="margin-top:14px"><button class="btn" type="button" id="drawQuestion">🎲 抽一道题</button><button class="btn secondary" type="button" id="shuffleQuestions">重新洗牌</button></div><div class="feedback" id="questionStatus" aria-live="polite">本轮共12题，抽过的题目不会重复。</div>
 </div></div></section>
 
 <section id="reflection"><div class="wrap"><div class="sec-head"><div class="sec-num">✍</div><div><h2>课堂反思 · 从供给面走向需求面</h2><p>对应讲义结论：把东西生产出来（供给面）与把东西用掉、转化为福利（需求面），是两个环节。</p><span class="tag">三句话完成学习闭环</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>需求不是头脑中的欲望，而是有购买力支撑的有效需求。总产出等于总收入，购买力总量够，但若分配结构让“有欲望者没钱、有钱者没欲望”，有效需求就不足——归根结底是收入分配问题。下一讲正式进入需求面。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>需求不是头脑中的欲望，而是有购买力支撑的有效需求。总产出等于总收入，购买力总量够，但若分配结构让“有欲望者没钱、有钱者没欲望”，有效需求就不足——归根结底是收入分配问题。下一讲正式进入需求面。</div></div>
  <div class="reflect-grid"><div><label for="beforeText">1. 我原来认为……</label><textarea id="beforeText" placeholder="写下课前对“技术残差”“产业政策”的直觉判断"></textarea></div><div><label for="afterText">2. 今天我发现……</label><textarea id="afterText" placeholder="写下被修正的认识或新学到的机制"></textarea></div><div><label for="evidenceText">3. 我还需要什么证据？</label><textarea id="evidenceText" placeholder="写下需要的数据、比较或反例"></textarea></div></div><div class="choice-row" style="margin-top:12px"><button class="btn" type="button" id="makeReflection">生成反思摘要</button><button id="copyReflection" type="button">复制摘要</button><button id="saveNotes" type="button">下载摘要</button><button class="btn ghost" type="button" id="clearReflection">清空</button></div><span id="copyMsg" role="status"></span><div class="output" id="reflectionOutput" aria-live="polite"></div>
 </div></div></section>
 
@@ -289,17 +304,8 @@ section[id]{scroll-margin-top:6px}
  <details><summary>课堂追问 · 如何判断新能源汽车产业园新增产出是否来自技术改进？</summary><p>比较同类厂的投入、良品率与开工率，检查补贴前趋势和订单变化。</p></details><p>查证线索　国家统计局工业产能利用率数据与固定资产投资指标解释，投资流量不能直接替代资本存量。</p>
  <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
  <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section>
-<section id="guide"><div class="wrap"><div class="sec-head"><div class="sec-num">教</div><div><h2>教师使用指南 · PPT对应关系与授课提醒</h2><p>工具箱不替代讲义和PPT，而是把关键概念转化为可操作的课堂任务。</p></div></div>
-<div class="tool"><div class="guide-grid">
- <div class="guide-card"><h3>建议课堂使用顺序</h3><ul><li>科学性补充：均衡vs非理性、碗中小球。</li><li>发展战略：残差黑箱、两类技术、等产量线与多样化锥、发展战略模拟。</li><li>历史与体制：计划经济内生链、大跃进辩证账。</li><li>残差来源：PPF三种情形切换。</li><li>模式与政策：产业政策辩论、中国模式思辨。</li><li>收尾：抽题器与三句话反思，引出需求面。</li></ul></div>
- <div class="guide-card"><h3>PPT页码对应（共22页）</h3><ul><li>第2—3页：技术残差主导波动（数据来源Wind）。</li><li>第4页：研究宏观的三个层次；第5—6页：两类技术与生产函数。</li><li>第7—12页：等产量线、多样化锥、比较优势发展战略。</li><li>第13—20页：农业份额、80%劳动力、赶超与大跃进、156项、大炼钢铁、三年困难、原子弹。</li><li>第21页：不同资本密集度生产技术（据林毅夫《中国的奇迹》图2.2）。</li><li>第22页：为何重温改革开放前的经济历史。</li></ul></div>
- <div class="guide-card"><h3>主要来自讲义的扩展内容</h3><ul><li>均衡为何主流、静态分析、碗中小球、主动投资是艺术。</li><li>技术残差拆黑箱的具体数字、扫地例子、多样化锥命名。</li><li>计划经济体制内生逻辑、赶超战略代价的辩证评价。</li><li>中国模式（讲者立场）、新贸易理论、新能源汽车案例、政府与市场边界。</li></ul><p style="margin-top:7px">当前PPT没有为上述每个主题提供独立页面，建议用互动模块辅助口头讲授。</p></div>
- <div class="guide-card"><h3>授课前须注意的材料差异</h3><ul><li>课件封面写“第6讲”，讲义与文件名写“第3讲”，本工具按课程序列称第3讲；内容一致。</li><li>课件标题“发展战略与经济绩效”，讲义标题“中国经济供给面的进一步分析”，为同一讲。</li><li>增长分解、1961年−27.3%、钢产量、新能源汽车数据均为历史引用，标明年份。</li><li>“中国模式有普世价值”“竞争对手质疑反证政策有效”等为讲者观点，课堂宜呈现立场与反驳。</li></ul></div>
-</div>
-<div class="note warn"><b>数据使用原则：</b>工具箱保留原始材料中的历史数据与作者估算，不擅自把不同年份、不同口径的数据拼接。若用于公开课件、论文或政策报告，应回到Wind、林毅夫《中国的奇迹》、国家统计局等原始来源复核。</div>
-<div class="note"><b>运行说明：</b>本工具箱为单文件HTML，无需联网、无需安装插件。下载后用Chrome、Edge等现代浏览器打开即可。刷新页面可恢复初始状态；模拟器与课堂输入均在当前页面内运行，不会上传或保存学生输入。</div>
-</div></div></section>
-<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="lecture-02.html">← 上一讲</a><a href="#reflection">课堂反思</a><a href="lecture-04.html">下一讲 →</a></div><footer><div class="wrap">西藏大学《宏观经济学：中国视角》· 第3讲互动教学工具箱｜教学辅助材料，概念和数据以正式课件、讲义及可核验来源为准</div></footer>
+
+<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="lecture-02.html">← 上一讲</a><a href="#reflection">课堂反思</a><a href="lecture-04.html">下一讲 →</a></div><footer><div class="wrap">西藏大学《宏观经济学：中国视角》 · 第3讲</div></footer>
 <button id="backTop" type="button" aria-label="返回顶部">↑</button>
 
 <script>
@@ -333,15 +339,6 @@ $$('[data-tech]').forEach(btn=>btn.addEventListener('click',()=>{
   setText('techFeedback',(isA?'归类：A（越高越好）——':'归类：α（越合适越好）——')+btn.dataset.why);
 }));
 
-/* Tool 5: isoquant lines */
-const isoText={both:'沿曲线右移：用资本替代劳动，替代越来越“贵”',cap:'资本密集组合：线偏右下，用较多资本替代较少劳动',lab:'劳动密集组合：线偏左上，用较多劳动替代较少资本'};
-$$('[data-iso]').forEach(btn=>btn.addEventListener('click',()=>{
-  $$('[data-iso]').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-selected','false')});
-  btn.classList.add('active');btn.setAttribute('aria-selected','true');
-  const k=btn.dataset.iso;setText('isoLabel',isoText[k]);
-  $('#isoCap').style.opacity=(k==='lab')?'0.25':'1';$('#isoLab').style.opacity=(k==='cap')?'0.25':'1';
-}));
-
 /* Tool 6: diversification cone */
 $$('[data-cone]').forEach(card=>card.addEventListener('click',()=>{
   $$('[data-cone]').forEach(c=>c.classList.remove('active'));card.classList.add('active');
@@ -349,9 +346,7 @@ $$('[data-cone]').forEach(card=>card.addEventListener('click',()=>{
 }));
 
 /* Tool 7: development strategy simulator */
-const endow=$('#endow');
-function updatePath(){const e=Number(endow.value);setText('endowOut',e<35?'低':e<70?'中':'高');const catchUp=Math.round(20+e*0.75),comp=Math.round(85-e*0.05);setText('pathCatch',catchUp);setText('pathComp',comp);setText('pathVerdict',e<50?'比较优势':'接近切换')}
-endow.addEventListener('input',updatePath);updatePath();
+
 
 /* Tool 8: logic chain steps */
 $$('#logicChain .chain-step').forEach(step=>{
@@ -391,8 +386,8 @@ const questions=[
  {q:'为什么非理性经济学只能作为均衡经济学的补充，而不能取代主流？',h:'抓住“最优唯一、非最优无穷”；偏差假设的武断性与偏差可被市场磨平。'},
  {q:'为什么说均衡分析本质上是静态分析？碗中小球例子说明了什么？',h:'均衡对应静力学；缺 F=ma 那样描述非均衡行为的规律，主动投资更接近艺术。'},
  {q:'增长计量中的“技术残差”与日常所说的“技术”有什么不同？',h:'残差=资本劳动解释不了的部分，是“对无知的度量”；日常技术指工艺水平提高。'},
- {q:'扫地例子如何说明“最合适的技术”不是“越先进越好”？',h:'人多经费少买扫帚、人少经费多买机器人；取决于要素禀赋， akin 鞋码合脚。'},
- {q:'什么是多样化锥？为什么经济发展会经历从劳动密集型到资本密集型的切换？',h:'资本积累快于劳动增长，轨迹穿过多样化锥；每期按比较优势选技术增长最快。'},
+ {q:'扫地例子如何说明“最合适的技术”不是“越先进越好”？',h:'人多经费少买扫帚、人少经费多买机器人；取决于要素禀赋，就像选鞋要看尺码。'},
+ {q:'什么是多样化锥？为什么经济发展会经历从劳动密集型到资本密集型的切换？',h:'资本积累快于劳动增长，轨迹穿过多样化锥；在本例的固定投资比例和零切换成本条件下，逐期择优可以加快积累。'},
  {q:'赶超战略的动机是什么？为什么它可能拖慢而不是加快经济发展？',h:'外部安全压力与“站起来”；违背禀赋使起点产出低；能跳一步跳不过整个楼梯。'},
  {q:'请用“要素禀赋—发展战略—价格扭曲—计划配置—微观激励”的链条解释计划经济体制的形成。',h:'用工具8的箭头链作答，每步旁写“如果不这样做会发生什么”。'},
  {q:'生产方式选择的变化为什么会被增长计量误认为技术进步？',h:'资本和劳动没变，生产点沿PPF移向最优点，产值上升被记入残差。'},
@@ -516,5 +511,64 @@ document.querySelectorAll('.quickCheck').forEach(el=>el.addEventListener('click'
  el.textContent=p.hidden?'查看解析 ＋':'收起解析 −'
  el.setAttribute('aria-expanded',!p.hidden)
 }))
+</script><script>
+;(()=>{
+const by=id=>document.getElementById(id),blue='#2356b7',green='#087662',orange='#bb461b',ink='#314966'
+const X=x=>56+40*x
+const line=(x,y,r,t,c='#dce4ee',extra='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+r+'" y2="'+t+'" stroke="'+c+'" '+extra+'/>'
+const label=(x,y,t,a='middle',c=ink)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" fill="'+c+'">'+t+'</text>'
+function axes(top,yLabel,xLabel){
+ let s=label(6,21,yLabel,'start')+label(456,370,xLabel,'end')
+ for(let j=0;j<=5;j++){
+  const x=X(j*2),y=320-56*j
+  s+=line(x,40,x,320)+line(56,y,456,y)+label(x,344,j*2)+label(45,y+6,top*j/5,'end')
+ }
+ return s+line(56,40,56,320,ink)+line(56,320,456,320,ink)
+}
+function curve(points,color,width=4,dash=''){
+ return '<polyline fill="none" stroke="'+color+'" stroke-width="'+width+'" stroke-linejoin="round" stroke-dasharray="'+dash+'" points="'+points.map(([x,y])=>x.toFixed(3)+','+y.toFixed(3)).join(' ')+'"/>'
+}
+function iso(key){
+ let s=axes(10,'资本 K','劳动 L')
+ for(const q of [4,6]){
+  let pts=[]
+  for(let j=q*q*10;j<=1000;j++){const l=j/100;pts.push([X(l),320-28*q*q/l])}
+  s+=curve(pts,q===4?blue:green)
+ }
+ for(const [k,t,l] of [['cap','A',2],['mid','B',4],['lab','C',8]]){
+  let x=X(l),y=320-28*16/l,hot=key===k
+  if(hot)s+=line(56,y,x,y,orange,'stroke-dasharray="5 4"')+line(x,y,x,320,orange,'stroke-dasharray="5 4"')
+  s+='<circle cx="'+x+'" cy="'+y+'" r="'+(hot?10:7)+'" stroke="white" stroke-width="2" fill="'+(hot?orange:blue)+'"/>'+label(x+13,y-11,t+' ('+l+', '+16/l+')','start',hot?orange:blue)
+ }
+ by('isoPlot').innerHTML=s
+ by('isoNote').textContent={both:'坐标顺序为（劳动，资本）。A、B、C 产量均为 4，左上方 A 的资本劳动比最高，右下方 C 最低。',cap:'A 点投入 2 单位劳动和 8 单位资本，资本劳动比为 4，边际技术替代率为 4。',mid:'B 点投入 4 单位劳动和 4 单位资本，资本劳动比和边际技术替代率均为 1。',lab:'C 点投入 8 单位劳动和 2 单位资本，资本劳动比和边际技术替代率均为 0.25。'}[key]
+ for(let b of document.querySelectorAll('[data-iso]'))b.setAttribute('aria-pressed',b.dataset.iso===key)
+}
+for(let b of document.querySelectorAll('[data-iso]'))b.addEventListener('click',()=>iso(b.dataset.iso))
+iso('both')
+function draw(){
+ const start=Number(by('endow').value)
+ by('endowOut').textContent=start
+ const rows=[[],[],[]],names=['固定资本密集','固定劳动密集','逐期择优']
+ let change=null
+ rows.forEach((row,i)=>{
+  let k=start
+  for(let j=0;j<=10;j++){
+   const a=2*k**.75,b=4*k**.25
+   const y=[a,b,Math.max(a,b)][i]
+   if(i===2&&k>=4&&change===null)change=j
+   row.push(y);k+=.18*y
+  }
+ })
+ const top=Math.ceil(Math.max(...rows.flat())/5)*5
+ let s=axes(top,'人均产出','期数')
+ rows.forEach((row,i)=>{s+=curve(row.map((v,j)=>[X(j),320-280*v/top]),[orange,green,blue][i],i===2?3:6,i===2?'9 6':'')})
+ by('pathPlot').innerHTML=s
+ by('pathTable').innerHTML=rows.map((row,i)=>'<tr><td>'+names[i]+'</td><td>'+row[0].toFixed(2)+'</td><td>'+row[10].toFixed(2)+'</td></tr>').join('')
+ by('pathVerdict').textContent=start>=4?(start===4?'起点两种技术产出相同，随后资本密集技术占优。':'初始资本高于 4，资本密集技术从起点就占优。')+'蓝色虚线与橙线重合。':'逐期择优策略先采用劳动密集技术，第 '+change+' 期起采用资本密集技术。第 10 期比始终采用资本密集技术多产出 '+(rows[2][10]-rows[0][10]).toFixed(2)+' 单位。'
+}
+by('endow').addEventListener('input',draw);draw()
+})()
+
 </script></body>
 </html>

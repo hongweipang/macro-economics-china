@@ -113,7 +113,7 @@ section[id]{scroll-margin-top:6px}
   <div class="meta"><span>🎯 <b>三大教学板块</b></span><span>🎮 <b>12个互动工具</b></span><span>🌐 <b>BOP恒等式推演</b></span><span>⚠️ <b>国际收支危机</b></span></div>
 </div></header>
 <nav class="nav" aria-label="页面导航"><div class="wrap">
-<a href="#overview"><span class="n">◎</span>总览</a><a href="#t1"><span class="n">1</span>BOP记账</a><a href="#t2"><span class="n">2</span>流量与存量</a><a href="#t3"><span class="n">3</span>三大恒等式</a><a href="#t4"><span class="n">4</span>中国顺差</a><a href="#t5"><span class="n">5</span>美国逆差</a><a href="#t6"><span class="n">6</span>资本链条</a><a href="#t7"><span class="n">7</span>储蓄过剩</a><a href="#t8"><span class="n">8</span>中国的贡献</a><a href="#t9"><span class="n">9</span>θ模拟器</a><a href="#t10"><span class="n">10</span>危机机制</a><a href="#t11"><span class="n">11</span>三大危机</a><a href="#t12"><span class="n">12</span>拉美与中国</a><a href="#questions">讨论题</a><a href="#reflection">课堂反思</a><a href="#practice">课后练习</a><a href="#guide">教师指南</a>
+<a href="#overview"><span class="n">◎</span>总览</a><a href="#t1"><span class="n">1</span>BOP记账</a><a href="#t2"><span class="n">2</span>流量与存量</a><a href="#t3"><span class="n">3</span>三大恒等式</a><a href="#t4"><span class="n">4</span>中国顺差</a><a href="#t5"><span class="n">5</span>美国逆差</a><a href="#t6"><span class="n">6</span>资本链条</a><a href="#t7"><span class="n">7</span>储蓄过剩</a><a href="#t8"><span class="n">8</span>中国的贡献</a><a href="#t9"><span class="n">9</span>θ模拟器</a><a href="#t10"><span class="n">10</span>危机机制</a><a href="#t11"><span class="n">11</span>三大危机</a><a href="#t12"><span class="n">12</span>拉美与中国</a><a href="#questions">讨论题</a><a href="#reflection">课堂反思</a><a href="#practice">课后练习</a>
 </div></nav>
 
 <section id="overview"><div class="wrap">
@@ -128,42 +128,42 @@ section[id]{scroll-margin-top:6px}
 </div></section>
 
 <section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>BOP复式记账 · 有借必有贷</h2><p>对应课件第3页：贷方使本国资产减少（或负债增加），借方使本国资产增加（或负债减少）。</p><span class="tag">判断题：每笔交易记借方还是贷方</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>国际收支平衡表采用复式记账，每笔交易同时记借贷两方、金额相等。差额 = 贷方 − 借方。三大账户：经常账户、资本账户、金融账户（含储备资产），另有净误差与遗漏。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>国际收支平衡表采用复式记账，每笔交易同时记借贷两方、金额相等。差额 = 贷方 − 借方。三大账户：经常账户、资本账户、金融账户（含储备资产），另有净误差与遗漏。</div></div>
  <div class="bop-row"><div class="bop-col"><h3>📤 贷方（资源流出本国）</h3><div class="entry"><span>商品出口</span><b>贷方 +</b></div><div class="entry"><span>本国居民收到海外收入</span><b>贷方 +</b></div><div class="entry"><span>外国人来本国投资（负债增加）</span><b>贷方 +</b></div><div class="entry" style="color:var(--muted)"><span>效果</span><span>本国资产减少 / 负债增加</span></div></div><div class="bop-col"><h3>📥 借方（资源流入本国）</h3><div class="entry"><span>商品进口</span><b>借方 −</b></div><div class="entry"><span>本国居民海外花钱</span><b>借方 −</b></div><div class="entry"><span>本国对外贷款/投资（资产增加）</span><b>借方 −</b></div><div class="entry" style="color:var(--muted)"><span>效果</span><span>本国资产增加 / 负债减少</span></div></div></div>
  <div class="hypothesis" style="margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：中国向美国出口一批商品，在BOP中如何记录？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-bop="credit">记入贷方（经常账户）</button><button class="choice" type="button" data-bop="debit">记入借方（经常账户）</button></div><div class="feedback" id="bopFeedback" aria-live="polite"></div></div>
  <div class="note">账户结构：经常账户（贸易、收入、转移）＋资本账户（非金融资本流动，如不动产）＋金融账户（非储备金融交易＋储备资产净获得：外汇储备、黄金、IMF储备头寸、SDR）＋净误差与遗漏。</div>
 </div></div></section>
 
 <section id="t2"><div class="wrap"><div class="sec-head"><div class="sec-num">2</div><div><h2>流量与存量 · BOP 与 IIP 有什么区别？</h2><p>对应课件第2、4页与讲义：BOP记一段时间流量，IIP记某一时点存量。</p><span class="tag">易错：只看负债不看资产，账永远是歪的</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>国际收支平衡表（BOP）记录一段时间内对外经贸往来（流量）；国际投资头寸表（IIP）记录某一时点的对外资产与负债（存量）。讨论中国债务时，别忘了中国同时也借了钱给外国。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>国际收支平衡表（BOP）记录一段时间内对外经贸往来（流量）；国际投资头寸表（IIP）记录某一时点的对外资产与负债（存量）。讨论中国债务时，别忘了中国同时也借了钱给外国。</div></div>
  <div class="tabs"><button class="tab active" type="button" data-acc="bop">BOP · 流量（2018/2023）</button><button class="tab" type="button" data-acc="iip">IIP · 存量（2023年底）</button></div>
  <div class="tab-panel active" id="acc-bop"><div class="stat-grid"><div class="stat"><div class="v">≈5939亿</div><div class="l">2023货物贸易顺差（美元）</div></div><div class="stat"><div class="v">≈−2078亿</div><div class="l">2023服务贸易逆差（美元）</div></div><div class="stat"><div class="v">≈1.4%</div><div class="l">2023经常账户顺差占GDP</div></div><div class="stat"><div class="v">流量</div><div class="l">BOP记录一段时间</div></div></div><p class="small muted" style="margin-top:10px">课件第2页为2018年BOP表（源：Wind）；以上为讲义引用的2023年数据，两者年份不同。</p></div>
  <div class="tab-panel" id="acc-iip"><div class="stat-grid"><div class="stat"><div class="v">≈9.58万亿</div><div class="l">2023年底对外资产（美元）</div></div><div class="stat"><div class="v">≈6.67万亿</div><div class="l">对外负债（其中直接投资约3.5万亿）</div></div><div class="stat"><div class="v">≈3.44万亿</div><div class="l">储备资产（美元）</div></div><div class="stat"><div class="v">≈2.9万亿</div><div class="l">净头寸（约占GDP 16.2%）</div></div></div><div class="note good">中国不仅是债务国，也是债权国：对外资产大于对外负债，净头寸为正。只看“负债6.67万亿”会得出完全错误的印象。</div></div>
 </div></div></section>
 
 <section id="t3"><div class="wrap"><div class="sec-head"><div class="sec-num">3</div><div><h2>三大恒等式推演 · 顺差＝储蓄减投资</h2><p>对应课件第5页与讲义：Y=C+I+CA，Y−C−I=CA，S−I=CA。</p><span class="tag">拖动滑杆，亲手把内部失衡“推”成外部失衡</span></div></div>
-<div class="tool"><details class="boundaryQ"><summary>辨析　何时可以把净出口直接写成经常账户余额？</summary><p>还需假设来自国外的初次收入、二次收入净额之和为零。查国际收支表时，应同时核对收入项目及金融账户的符号规则。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>三个式子说的是同一件事：顺差意味着国内产出超过内需，也意味着国内储蓄超过国内投资，富余部分以顺差形式借给外国。GDP=消费+投资+经常账户。</div></div>
+<div class="tool"><details class="boundaryQ"><summary>辨析　何时可以把净出口直接写成经常账户余额？</summary><p>还需假设来自国外的初次收入、二次收入净额之和为零。查国际收支表时，应同时核对收入项目及金融账户的符号规则。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>三个式子说的是同一件事：顺差意味着国内产出超过内需，也意味着国内储蓄超过国内投资，富余部分以顺差形式借给外国。GDP=消费+投资+经常账户。</div></div>
  <div class="identity-box"><div class="eq">Y = C + I + CA　→　S − I = CA</div><div class="sub">改写：CA = Y − C − I = 总产出 − 内需 = 储蓄 − 投资</div></div>
  <div class="globe-stage" style="margin-top:16px"><div><div class="range-row"><label for="saving">储蓄率 S（占GDP）</label><output id="savingOut">45</output><input id="saving" type="range" min="20" max="60" step="1" value="45"></div><div class="range-row"><label for="invest">投资率 I（占GDP）</label><output id="investOut">40</output><input id="invest" type="range" min="15" max="60" step="1" value="40"></div></div><div class="globe-vis"><div class="stat-grid"><div class="stat"><div class="v" id="caVal">—</div><div class="l">经常账户 CA（S−I）</div></div><div class="stat"><div class="v" id="caType">—</div><div class="l">顺差 / 逆差</div></div></div><div class="note good" id="caNote">拖动滑杆：储蓄超过投资 → 顺差（富余储蓄借给外国）。</div></div></div>
  <div class="note warn"><b>关键辨析：</b>顺差与出口竞争力没有必然联系。出口竞争力强但内需更旺，可以是逆差国；出口竞争力弱但内需更弱，也可以是顺差国。把顺差当成“贸易战赢了”，是把会计恒等式当成绩单。</div>
 </div></div></section>
 
 <section id="t4"><div class="wrap"><div class="sec-head"><div class="sec-num">4</div><div><h2>中国的顺差 · 富余储蓄去了哪里？</h2><p>对应课件第6—7页：中国国内储蓄长期多于国内投资，富余储蓄变成经常账户顺差。</p><span class="tag">判断：顺差是不是“赢了”</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>中国富余储蓄的走势与经常账户顺差走势基本吻合（数据源不同、误差较大但趋势一致）。顺差意味着国内产出超过内需、储蓄超过投资。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>中国富余储蓄的走势与经常账户顺差走势基本吻合（数据源不同、误差较大但趋势一致）。顺差意味着国内产出超过内需、储蓄超过投资。</div></div>
  <div class="flow"><span>国内高储蓄</span><b>→</b><span>储蓄 &gt; 投资</span><b>→</b><span>富余储蓄</span><b>→</b><span>经常账户顺差</span><b>→</b><span>借给外国</span></div>
  <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">一个家庭年收入20万、花15万，剩下5万借给邻居。这家人“打赢邻居”了吗？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-win="yes">赢了，借给邻居是实力</button><button class="choice" type="button" data-win="no">没有，只是储蓄率高、消费少</button></div><div class="feedback" id="winFeedback" aria-live="polite"></div></div>
  <div class="note">课件图示：中国国内储蓄长期高于投资（第6页，源IMF），富余储蓄转为经常账户顺差（第7页，源CEIC）。这是同一恒等式的两面。</div>
 </div></div></section>
 
 <section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>美国的逆差 · 储蓄缺口如何弥补？</h2><p>对应课件第8—9页：美国国内储蓄长期少于投资，缺口由经常账户逆差弥补。</p><span class="tag">镜像关系：顺差国与逆差国互为条件</span></div></div>
-<div class="tool"><div class="boundaryQ"><b>投资率为24%，国民储蓄率为19%，经常账户余额占GDP多少？</b><br><button class="quickCheck" type="button" aria-expanded="false">查看解析 ＋</button><p hidden>−5%。这是全球口径，不能据此推算某一双边货物贸易逆差。</p></div><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>美国正好相反：国内投资大于国内储蓄，富余储蓄为负，对应经常账户逆差，体现为使用国外储蓄。地球是封闭经济，全球顺差与逆差大体相等。</div></div>
+<div class="tool"><div class="boundaryQ"><b>投资率为24%，国民储蓄率为19%，经常账户余额占GDP多少？</b><br><button class="quickCheck" type="button" aria-expanded="false">查看解析 ＋</button><p hidden>−5%。这是全球口径，不能据此推算某一双边货物贸易逆差。</p></div><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>美国正好相反：国内投资大于国内储蓄，富余储蓄为负，对应经常账户逆差，体现为使用国外储蓄。地球是封闭经济，全球顺差与逆差大体相等。</div></div>
  <div class="grid2"><div class="panel"><h3>🇨🇳 顺差国（中国）</h3><p>储蓄 &gt; 投资 → CA为正 → 内需不足、储蓄过剩 → 资本净流出。</p></div><div class="panel"><h3>🇺🇸 逆差国（美国）</h3><p>投资 &gt; 储蓄 → CA为负 → 内需过剩、储蓄不足 → 资本净流入。</p></div></div>
  <div class="flow"><span>中国富余储蓄</span><b>⇄</b><span>美国储蓄缺口</span><b>＝</b><span>全球失衡的两面</span></div>
  <div class="note good">结论：中国等顺差国的内需不足、储蓄过剩，需要美国等逆差国的内需过剩、储蓄不足来平衡。两边的失衡是互为条件的，不是单方面的“错误”。</div>
 </div></div></section>
 
 <section id="t6"><div class="wrap"><div class="sec-head"><div class="sec-num">6</div><div><h2>全球资本流动链条 · 顺差国的钱流向了谁？</h2><p>对应课件第11页与讲义：顺差国储蓄流向逆差国（主要是美国）。</p><span class="tag">点击追踪资本的流向</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>中国的经常账户顺差大部分变成了对美国金融资产的增持；美国的经常账户逆差对应其国内杠杆率的上升。资本从顺差国流向逆差国，是全球失衡的资金面。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>中国的经常账户顺差大部分变成了对美国金融资产的增持；美国的经常账户逆差对应其国内杠杆率的上升。资本从顺差国流向逆差国，是全球失衡的资金面。</div></div>
  <div class="flow"><span>中国出口赚取美元</span><b>→</b><span>经常账户顺差</span><b>→</b><span>增持美国金融资产</span><b>→</b><span>美国杠杆率上升</span><b>→</b><span>美国逆差得以维持</span></div>
  <div style="text-align:center;margin-top:14px"><button class="btn secondary" type="button" id="revealChain">为什么美国能一直当逆差国？</button></div>
  <div class="reveal" id="chainReveal">因为只有美国能用本币借外债、用印钞能力偿还。其他国家逆差积累多了、外债还不上，就会爆发国际收支危机。这个差别，是理解后面所有危机的钥匙——凯恩斯二战后设计国际货币体系时就已想到这一点。美国借的是自己印的票子，还的时候再印一批，这就是“嚣张的特权”（exorbitant privilege）。</div>
@@ -171,55 +171,55 @@ section[id]{scroll-margin-top:6px}
 </div></div></section>
 
 <section id="t7"><div class="wrap"><div class="sec-head"><div class="sec-num">7</div><div><h2>全球储蓄过剩 · 伯南克的 saving glut</h2><p>对应课件第12—13页：全球储蓄供给显著增加，压低长期利率、扩大美国赤字。</p><span class="tag">判断：危机后回报率下降，储蓄率却仍高</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>伯南克2005年指出：几种力量合起来造成全球储蓄供给显著增加，可解释美国经常账户赤字增大与全球较低长期利率；原先流向新兴市场的信贷发生逆转，这些国家从借款人变成净借出者。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>伯南克2005年指出：几种力量合起来造成全球储蓄供给显著增加，可解释美国经常账户赤字增大与全球较低长期利率；原先流向新兴市场的信贷发生逆转，这些国家从借款人变成净借出者。</div></div>
  <div class="panel"><h3>伯南克（2005）</h3><p style="font-style:italic">“全球储蓄过剩……可以解释美国经常账户赤字的增大，以及全球较低的长期利率水平……让这些国家从之前的国际资本市场的借款人变成了净借出者。”</p></div>
  <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：次贷危机后全球资本回报率大不如前，但全球储蓄率仍处高位——这说明什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-glut="yes">储蓄过剩仍在，资金找不到高回报去处</button><button class="choice" type="button" data-glut="no">危机后储蓄率必然大幅下降</button></div><div class="feedback" id="glutFeedback" aria-live="polite"></div></div>
  <div class="note">课件第13页图示：次贷危机后全球资本回报率下降、全球储蓄率仍高——全球储蓄过剩（源IMF）。</div>
 </div></div></section>
 
 <section id="t8"><div class="wrap"><div class="sec-head"><div class="sec-num">8</div><div><h2>中国的贡献 · 中国的储蓄过剩＝全球的储蓄过剩</h2><p>对应课件第14—15页：全球储蓄过剩主要原因在于中国的高储蓄。</p><span class="tag">判断：中国储蓄超过美欧日意味着什么</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>课件指出全球储蓄过剩的主要原因在于中国高储蓄；中国的储蓄超过了美国、欧盟和日本，因此“中国的储蓄过剩就是全球的储蓄过剩”。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>课件指出全球储蓄过剩的主要原因在于中国高储蓄；中国的储蓄超过了美国、欧盟和日本，因此“中国的储蓄过剩就是全球的储蓄过剩”。</div></div>
  <div class="grid3"><div class="panel"><h3>中国</h3><p>储蓄规模超过美国、欧盟、日本，成为全球储蓄过剩的主要来源。</p></div><div class="panel"><h3>传导</h3><p>富余储蓄通过经常账户顺差流向海外，压低全球长期利率。</p></div><div class="panel"><h3>结果</h3><p>全球资本回报率下行，资金涌向美国金融资产。</p></div></div>
  <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">按课件的逻辑，中国高储蓄与全球低利率是什么关系？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-global="cause">中国富余储蓄供给全球，压低长期利率</button><button class="choice" type="button" data-global="none">两者无关</button></div><div class="feedback" id="globalFeedback" aria-live="polite"></div></div>
  <div class="note warn"><b>观点标注：</b>“全球储蓄过剩主要原因在于中国高储蓄”“中国储蓄过剩就是全球储蓄过剩”是课件（及伯南克传统）的论点，是一种归因视角；课堂可讨论是否还有其他来源与解释。</div>
 </div></div></section>
 
 <section id="t9"><div class="wrap"><div class="sec-head"><div class="sec-num">9</div><div><h2>θ 数值模拟 · 居民拥有资本份额越少会怎样？</h2><p>对应课件第16—19页：θ越大（居民拥有资本份额越少），本国消费越低、回报率越低、本国福利越低、外国福利越高。</p><span class="tag">拖动θ，看四个结论如何同时变化</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>课件用数值模拟说明：本国居民拥有的资本份额越少（θ越大），本国消费越低、外国消费越高、本国借出资本越多、全球资本回报率越低、本国居民福利越低而外国居民福利越高。这把前几讲的企业所有权问题接到了国际失衡上。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>课件用数值模拟说明：本国居民拥有的资本份额越少（θ越大），本国消费越低、外国消费越高、本国借出资本越多、全球资本回报率越低、本国居民福利越低而外国居民福利越高。这把前几讲的企业所有权问题接到了国际失衡上。</div></div>
  <div class="sim-stage"><div><div class="range-row"><label for="theta">θ（居民拥有资本份额越少 → 越大）</label><output id="thetaOut">0.5</output><input id="theta" type="range" min="0" max="100" step="5" value="50"></div><p class="small muted">拖动观察四个方向（示意，非精确数值）：</p><div class="sim-metrics"><div class="sim-metric"><span>本国消费</span><b id="simCons">—</b></div><div class="sim-metric"><span>外国消费</span><b id="simForeign">—</b></div><div class="sim-metric"><span>全球资本回报率</span><b id="simReturn">—</b></div><div class="sim-metric"><span>本国 / 外国福利</span><b id="simWelfare">—</b></div></div></div>
  <div class="panel"><h3>机制链</h3><p>居民拥有的资本份额少 → 本国消费低、储蓄多 → 资本借给外国 → 全球资金供给多、回报率降 → 外国受益、本国福利受损。</p><div class="note good" style="margin-top:8px">这解释了为什么“企业面纱”戳不穿不只是国内问题，还会通过资本流动放大为全球失衡。</div></div></div>
  <div class="note warn"><b>模型边界：</b>θ模拟为课件“作者估算”，只呈现机制方向，横轴与数值为课堂示意，不是对中国或任何国家的实证预测。请勿把示意值当作真实数据引用。</div>
 </div></div></section>
 
 <section id="t10"><div class="wrap"><div class="sec-head"><div class="sec-num">10</div><div><h2>国际收支危机的机制 · 外债欠太多，还不起</h2><p>对应讲义第三部分：外债不能用本币偿还，债主催债时本币贬值、需求萎缩。</p><span class="tag">本币债 vs 外币债：为什么美国例外</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>危机机制一句话：外债欠太多、还不起。外债不能用本币偿还，国家必须把本币换成美元等硬通货，本币因此贬值；为还债，国内不能消费、不能投资，需求大幅萎缩。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>危机机制一句话：外债欠太多、还不起。外债不能用本币偿还，国家必须把本币换成美元等硬通货，本币因此贬值；为还债，国内不能消费、不能投资，需求大幅萎缩。</div></div>
  <div class="flow"><span>外债积累（美元计价）</span><b>→</b><span>债主催债</span><b>→</b><span>本币换美元、本币贬值</span><b>→</b><span>压缩消费投资</span><b>→</b><span>经济重创</span></div>
  <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：为什么美国能长期逆差而不爆发国际收支危机？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-crisis="size">因为美国经济规模大</button><button class="choice" type="button" data-crisis="currency">因为美国用本币借外债、可印钞偿还</button></div><div class="feedback" id="crisisFeedback" aria-live="polite"></div></div>
  <div class="note">借美元债像借别人的粮票：你自己印的票子人家不认；美国借的是自己印的票子，还的时候再印一批。这是唯一不会发生国际收支危机的逆差国。</div>
 </div></div></section>
 
 <section id="t11"><div class="wrap"><div class="sec-head"><div class="sec-num">11</div><div><h2>三大危机案例 · 泰国、欧洲、拉美</h2><p>对应讲义：1997亚洲金融危机、2010欧债危机、巴西阿根廷的反复摔倒。</p><span class="tag">点击案例，比较外债结构与融资条件</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>三个案例表面不同（货币危机、主权债务危机、中等收入陷阱），本质都指向国内失衡：投资长期高于储蓄、经常账户大额逆差、外债累积。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>三个案例表面不同（货币危机、主权债务危机、中等收入陷阱），本质都指向国内失衡：投资长期高于储蓄、经常账户大额逆差、外债累积。</div></div>
  <div class="crisis-grid"><div class="crisis-card"><div class="yr">1997 · 泰国</div><h3>亚洲金融危机</h3><p>7月2日放弃固定汇率，泰铢从约25跌到约55兑1美元。危机前投资持续高于储蓄、长期逆差积累外债；危机后投资率从GDP 40%多降到约20%。</p></div><div class="crisis-card"><div class="yr">2010 · 欧洲</div><h3>欧债危机</h3><p>表面是主权债务危机，本质是国际收支危机。边缘国家逆差、核心国家顺差急剧扩大；西班牙国债占GDP低于德国，问题在逆差与外债而非政府债务数字。</p></div><div class="crisis-card"><div class="yr">长期 · 巴西阿根廷</div><h3>中等收入陷阱</h3><p>国内储蓄低、撑不起高投资率，投资一高就输入储蓄形成逆差，逆差久了爆发危机、打回原样。净出口占比与投资占比明显负相关。</p></div></div>
  <div class="note warn"><b>欧元区的根本问题：</b>它是“没有财政联盟的货币联盟”——各房间共用一个钱包却没有共同账本，花超了又不能印钱。正常国家内部（如中国省际）可靠财政转移支付平衡差异，欧元区财政权难集中。讲者判断：要么解体，要么形成财政联盟走向“欧洲国”。</div>
  <div class="note"><b>外债 vs 内债：</b>外债是硬约束，内债不同——只要通胀没起来、国际收支健康，国家增加内债问题不大。1997年中国承诺人民币不贬值、香港靠货币局制度守住港币，重要后盾是中国大陆危机前有较大经常账户盈余。</div>
 </div></div></section>
 
 <section id="t12"><div class="wrap"><div class="sec-head"><div class="sec-num">12</div><div><h2>巴西阿根廷 vs 中国 · 为什么中国不会以同样方式落入陷阱？</h2><p>对应讲义：中国的净出口与投资正相关，与巴西阿根廷的负相关相反。</p><span class="tag">理论边界：连逻辑也要追问前提</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>巴西阿根廷：储蓄给定，投资高则逆差、投资低则顺差（净出口与投资负相关）。中国相反：净出口与投资正相关，越投资顺差越大——因为中国很大一块储蓄是企业储蓄，随投资增长而增加，国民总储蓄成了投资的函数。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>巴西阿根廷：储蓄给定，投资高则逆差、投资低则顺差（净出口与投资负相关）。中国相反：净出口与投资正相关，越投资顺差越大——因为中国很大一块储蓄是企业储蓄，随投资增长而增加，国民总储蓄成了投资的函数。</div></div>
  <div class="grid2"><div class="panel"><h3>🇧🇷🇦🇷 巴西、阿根廷</h3><p>净出口占比与投资占比<b>负相关</b>；国内储蓄是发展硬约束；危机反复打断增长。</p></div><div class="panel"><h3>🇨🇳 中国</h3><p>净出口与投资<b>正相关</b>；企业储蓄随投资增长，国民总储蓄成投资的函数。</p></div></div>
  <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">“中国不会以巴西阿根廷方式落入中等收入陷阱”——这意味着中国不会落入陷阱吗？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-bound="yes">是，风险已排除</button><button class="choice" type="button" data-bound="no">不，只排除了一个路径</button></div><div class="feedback" id="boundFeedback" aria-live="polite"></div></div>
  <div class="note warn"><b>理论边界（讲义第四部分）：</b>整套分析从“经济发展以提升消费者福利为目标”出发，这个前提并非无可辩驳（改革开放前目标是独立自主与国家安全）。跟随任何理论都要追问四件事：出发点是什么？核心假设是什么？假设是否必须接受？边界在哪里？连贯的逻辑有说服力，但说服力不等于前提正确。</div>
 </div></div></section>
 
 <section id="questions"><div class="wrap"><div class="sec-head"><div class="sec-num">?</div><div><h2>课堂讨论题抽题器 · 用恒等式算一遍</h2><p>依据讲义配套讨论题（国际收支恒等式与危机机制部分）改编，一轮不重复。</p><span class="tag">第7、8题最值得动手算</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>抽题后给1分钟独立思考，按“观点—机制—证据—边界”四步回答。第7题建议拿储蓄率、投资率、经常账户差额三个数验证恒等式，算一遍比读十遍定义管用。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>抽题后给1分钟独立思考，按“观点—机制—证据—边界”四步回答。第7题建议拿储蓄率、投资率、经常账户差额三个数验证恒等式，算一遍比读十遍定义管用。</div></div>
  <div class="question-box"><div class="qno" id="questionNo">本轮尚未抽题</div><div class="qtext" id="questionText">点击下方按钮，抽取一道第6讲讨论题。</div><div class="hint" id="questionHint">抽题后将显示思考线索，不直接给出标准答案。</div></div>
  <div class="choice-row" style="margin-top:14px"><button class="btn" type="button" id="drawQuestion">🎲 抽一道题</button><button class="btn secondary" type="button" id="shuffleQuestions">重新洗牌</button></div><div class="feedback" id="questionStatus" aria-live="polite">本轮共12题，抽过的题目不会重复。</div>
 </div></div></section>
 
 <section id="reflection"><div class="wrap"><div class="sec-head"><div class="sec-num">✍</div><div><h2>课堂反思 · 账本改变了哪个判断？</h2><p>对应讲义理论边界：说服力不等于前提正确，要追问理论的出发点与边界。</p><span class="tag">三句话完成学习闭环</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>本讲最值得反思的两个点——“顺差不是赢了，而是把储蓄借给别人”“外债是硬约束、内债不同”。把恒等式算一遍，很多看似政治化的争论会还原成会计关系。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>本讲最值得反思的两个点——“顺差不是赢了，而是把储蓄借给别人”“外债是硬约束、内债不同”。把恒等式算一遍，很多看似政治化的争论会还原成会计关系。</div></div>
  <div class="reflect-grid"><div><label for="beforeText">1. 我原来认为……</label><textarea id="beforeText" placeholder="写下课前对“顺差”“贸易战”的直觉"></textarea></div><div><label for="afterText">2. 今天我发现……</label><textarea id="afterText" placeholder="写下被修正的认识或新学到的机制"></textarea></div><div><label for="evidenceText">3. 我还要追问的前提是……</label><textarea id="evidenceText" placeholder="写下理论出发点、假设或边界的疑问"></textarea></div></div><div class="choice-row" style="margin-top:12px"><button class="btn" type="button" id="makeReflection">生成反思摘要</button><button id="copyReflection" type="button">复制摘要</button><button id="saveNotes" type="button">下载摘要</button><button class="btn ghost" type="button" id="clearReflection">清空</button></div><span id="copyMsg" role="status"></span><div class="output" id="reflectionOutput" aria-live="polite"></div>
 </div></div></section>
 
@@ -231,17 +231,8 @@ section[id]{scroll-margin-top:6px}
  <details><summary>课堂追问 · 若货物顺差扩大，经常账户顺差却缩小，去哪里查原因？</summary><p>逐项检查服务差额、初次收入与二次收入，保持同一币种和时期。</p></details><p>查证线索　国家外汇管理局《中国国际收支平衡表》，查货物、服务、初次收入和二次收入。</p>
  <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
  <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section>
-<section id="guide"><div class="wrap"><div class="sec-head"><div class="sec-num">教</div><div><h2>教师使用指南 · PPT对应关系与授课提醒</h2><p>工具箱不替代讲义和PPT，而是把关键概念转化为可操作的课堂任务。</p></div></div>
-<div class="tool"><div class="guide-grid">
- <div class="guide-card"><h3>建议课堂使用顺序</h3><ul><li>读懂账本：BOP记账、流量与存量。</li><li>核心工具：三大恒等式推演，务必让学生动手算。</li><li>失衡：中国顺差、美国逆差、资本链条。</li><li>储蓄过剩：伯南克、中国贡献、θ模拟。</li><li>危机：机制、三大案例、拉美与中国、理论边界。</li><li>收尾：抽题器与三句话反思。</li></ul></div>
- <div class="guide-card"><h3>PPT页码对应（共19页）</h3><ul><li>第2—4页：2018年BOP表、记账说明、2018年IIP表。</li><li>第5页：国民收入恒等式；第6—9页：中美储蓄—投资与经常账户。</li><li>第10—11页：全球失衡与资本流动链条。</li><li>第12—15页：全球储蓄过剩（伯南克引文、中国高储蓄）。</li><li>第16—19页：四个θ数值模拟（消费、回报率、本国福利、外国福利）。</li></ul></div>
- <div class="guide-card"><h3>主要来自讲义的内容</h3><ul><li>BOP三大账户细则、复式记账方向与差额定义。</li><li>2023年BOP/IIP具体数字、三个恒等式的文字推导。</li><li>国际收支危机机制、为什么只有美国能长期逆差。</li><li>1997亚洲金融危机、2010欧债危机、巴西阿根廷对比。</li><li>理论边界四问、外债与内债的区别。</li></ul></div>
- <div class="guide-card"><h3>授课前须注意</h3><ul><li>BOP数据课件用2018年、讲义用2023年，IIP用2023年底，分别标明年份。</li><li>θ数值模拟为作者估算、横轴为课堂示意，不是实证预测。</li><li>“中国储蓄过剩就是全球过剩”“中国不会以拉美方式落入陷阱”为课件/讲者论点，呈现理由与反驳。</li><li>欧债危机“本质是国际收支危机”、“欧元区要么解体要么财政联盟”为讲者判断。</li></ul></div>
-</div>
-<div class="note warn"><b>数据使用原则：</b>工具箱保留原始材料中的历史数据与作者估算，不擅自把不同年份、不同口径的数据拼接。若用于公开课件、论文或政策报告，应回到Wind（万得）、IMF、CEIC等原始来源复核。</div>
-<div class="note"><b>运行说明：</b>本工具箱为单文件HTML，无需联网、无需安装插件。下载后用Chrome、Edge等现代浏览器打开即可。刷新页面可恢复初始状态；模拟器与课堂输入均在当前页面内运行，不会上传或保存学生输入。</div>
-</div></div></section>
-<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="lecture-05.html">← 上一讲</a><a href="#reflection">课堂反思</a><a href="lecture-07.html">下一讲 →</a></div><footer><div class="wrap">西藏大学《宏观经济学：中国视角》· 第6讲互动教学工具箱｜教学辅助材料，概念和数据以正式课件、讲义及可核验来源为准</div></footer>
+
+<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="lecture-05.html">← 上一讲</a><a href="#reflection">课堂反思</a><a href="lecture-07.html">下一讲 →</a></div><footer><div class="wrap">西藏大学《宏观经济学：中国视角》 · 第6讲</div></footer>
 <button id="backTop" type="button" aria-label="返回顶部">↑</button>
 
 <script>
