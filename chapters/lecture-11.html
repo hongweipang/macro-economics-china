@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1d376c">
+<title>宏观经济学：中国视角｜第11讲互动教学工具箱 · 西藏大学课程网站</title>
+<style>
+:root{--ink:#1a2744;--ink2:#33436a;--muted:#6b7894;--line:#e3e8f2;--bg:#f4f6fb;--card:#fff;--accent:#2f5fd0;--accent2:#e8663c;--gold:#c8912a;--teal:#12877a;--purple:#6a4bb5;--red:#c9372c;--green:#1f8a4c;--shadow:0 6px 22px rgba(26,39,68,.09);--shadow2:0 12px 34px rgba(26,39,68,.14);--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:78px}body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}button,input,textarea{font:inherit}[hidden]{display:none!important}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid rgba(47,95,208,.35);outline-offset:2px}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#16264c 0%,#274a8e 55%,#2f5fd0 100%);color:#fff;padding:56px 0 86px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-140px;top:-160px;background:radial-gradient(circle,rgba(232,102,60,.35),transparent 68%)}.hero:before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;left:-120px;bottom:-180px;background:radial-gradient(circle,rgba(200,145,42,.25),transparent 68%)}.hero .wrap{position:relative;z-index:1}.badge{display:inline-block;font-size:13px;letter-spacing:1px;padding:6px 15px;border:1px solid rgba(255,255,255,.4);border-radius:30px;margin-bottom:18px;background:rgba(255,255,255,.08)}.hero h1{font-size:clamp(29px,5vw,45px);font-weight:800;letter-spacing:1px;line-height:1.25}.hero h1 .hl{color:#ffd98a}.hero .sub{font-size:16px;opacity:.93;margin-top:14px;max-width:900px}.hero .meta{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:24px;font-size:13.5px;opacity:.95}.hero .meta b{color:#ffd98a}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.nav .wrap{display:flex;gap:5px;overflow-x:auto;padding:9px 20px;scrollbar-width:thin}.nav a{flex:0 0 auto;font-size:13px;font-weight:650;color:var(--ink2);text-decoration:none;padding:7px 11px;border-radius:20px;white-space:nowrap;transition:.2s}.nav a:hover,.nav a:focus-visible{background:#eaf0ff;color:var(--accent)}.nav a .n{color:var(--accent2);margin-right:3px}
+section{padding:44px 0 5px}.sec-head{display:flex;align-items:flex-start;gap:15px;margin-bottom:22px}.sec-num{flex:0 0 auto;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#5b86e5);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800;box-shadow:var(--shadow)}.sec-head h2{font-size:clamp(20px,3vw,25px);line-height:1.35}.sec-head p{color:var(--muted);font-size:14px;margin-top:4px}.sec-head .tag{display:inline-block;font-size:12px;color:var(--accent2);background:#fff1ea;border-radius:12px;padding:2px 10px;margin-top:8px;font-weight:650}
+.ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:8px}.ov .c{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);border-top:4px solid var(--accent)}.ov .c:nth-child(2){border-color:var(--accent2)}.ov .c:nth-child(3){border-color:var(--teal)}.ov .c h3{font-size:16px;margin-bottom:7px}.ov .c p{font-size:13px;color:var(--muted)}.ov .c .k{font-size:11.5px;color:var(--accent);font-weight:750;margin-bottom:5px}
+.tool{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:24px;margin-bottom:18px;overflow:hidden}.tool-tip{display:flex;gap:10px;align-items:flex-start;background:#f0f5ff;border-left:4px solid var(--accent);border-radius:8px;padding:11px 14px;font-size:13px;color:var(--ink2);margin-bottom:18px}.tool-tip .ic{flex:0 0 auto;font-size:16px}.tool-tip b{color:var(--accent)}.note{font-size:12.5px;color:var(--muted);background:#f8f9fc;border:1px solid var(--line);border-radius:9px;padding:10px 12px;margin-top:14px}.warn{background:#fff7e9;border-color:#f1d9a7;color:#805b16}.good{background:#effaf4;border-color:#c9ead5;color:#21633c}.muted{color:var(--muted)}.small{font-size:12px}.strong{font-weight:800;color:var(--accent)}
+.btn,.small-btn{border:0;border-radius:9px;padding:9px 14px;background:var(--accent);color:#fff;font-size:13px;font-weight:700;transition:.18s}.btn:hover,.small-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}.btn.secondary,.small-btn.secondary{background:#edf2ff;color:var(--accent);border:1px solid #d5e0ff}.btn.ghost{background:#fff;color:var(--ink2);border:1px solid var(--line)}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}.choice-row{display:flex;gap:8px;flex-wrap:wrap}.choice{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;padding:8px 11px;font-size:12.5px;font-weight:650}.choice:hover{border-color:var(--accent)}.choice.correct{border-color:var(--green);background:#eafaf0;color:#176b3a}.choice.incorrect{border-color:var(--red);background:#fdeeed;color:#a3281f}.feedback{min-height:22px;font-size:12.5px;color:var(--muted);margin-top:8px}.reveal{display:none;margin-top:12px;padding:12px;background:#f5f8ff;border-radius:9px;font-size:13px;color:var(--ink2)}.reveal.show{display:block;animation:fade .25s}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.panel{border:1px solid var(--line);border-radius:13px;padding:16px;background:linear-gradient(160deg,#fff,#f8faff)}.panel h3{font-size:15px;margin-bottom:7px}.panel p{font-size:13px;color:var(--muted)}.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}.stat{background:#f7f9fd;border:1px solid var(--line);border-radius:11px;padding:13px}.stat .v{font-size:21px;font-weight:850;color:var(--accent);line-height:1.2}.stat .l{font-size:11.5px;color:var(--muted);margin-top:5px}.range-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;margin:12px 0}.range-row label{font-size:13px;font-weight:650}.range-row output{font-size:13px;color:var(--accent);font-weight:800;min-width:64px;text-align:right}.range-row input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--accent)}.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0}.flow span{border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:#fff;font-size:12.5px;font-weight:650}.flow b{color:var(--accent2)}.formula{font-family:Georgia,"Times New Roman",serif;font-size:19px;color:var(--accent);font-weight:700;margin:8px 0}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 10px}.tab{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:9px;padding:8px 12px;font-size:12.5px;font-weight:700}.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}.tab-panel{display:none}.tab-panel.active{display:block;animation:fade .25s}.svgbox{background:#fafbfe;border:1px solid var(--line);border-radius:12px;padding:8px}.svgbox svg{width:100%;height:auto;display:block}
+/* tool-specific */
+.as-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}.as-visual .stat-grid{margin-top:10px}
+.shock-stage{display:grid;grid-template-columns:1fr 1fr;gap:14px}.shock-card{border:1px solid var(--line);border-radius:12px;padding:15px}.shock-card.active{border-color:var(--accent2);background:#fff6f1}
+.spiral-stage{display:grid;grid-template-columns:1fr 1fr;gap:15px;align-items:center}
+.gap-chain{display:grid;gap:8px}.gap-step{border:1px solid var(--line);border-radius:11px;background:#fbfcff;padding:12px 14px;font-size:12.5px}
+.trilemma{position:relative;height:300px;margin:14px auto;max-width:420px}.tri-vertex{position:absolute;width:130px;text-align:center}.tri-vertex .circle{width:70px;height:70px;border-radius:50%;margin:0 auto 6px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#fff;transition:.3s;cursor:pointer}.tri-vertex .circle.on{background:var(--accent2)!important}.tri-vertex .circle.off{background:#cbd5e6!important;color:#6b7894}.tri-vertex b{font-size:12px}.tri-vertex .cap{font-size:10.5px;color:var(--muted)}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.quote-card{border:1px solid var(--line);border-radius:11px;padding:13px}.quote-card .m{font-size:15px;font-weight:800;color:var(--accent)}.quote-card p{font-size:11.5px;color:var(--muted);margin-top:3px}
+.parity-box{background:linear-gradient(145deg,#f0f5ff,#e3ecff);border-radius:14px;padding:18px}.parity-box .eq{font-family:Georgia,serif;font-size:19px;color:var(--accent);font-weight:700;text-align:center}
+.steril-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.steril-card{border:1px solid var(--line);border-radius:12px;padding:15px}.steril-card .chain{font-size:12px;color:var(--ink2);line-height:1.9}
+.timeline{position:relative;padding-left:26px;margin-top:8px}.timeline:before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--accent2))}.tl-item{position:relative;margin-bottom:14px}.tl-item:before{content:"";position:absolute;left:-22px;top:6px;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid var(--accent)}.tl-item .yr{font-size:11.5px;color:var(--accent2);font-weight:800}.tl-item h3{font-size:13.5px;margin:2px 0}.tl-item p{font-size:11.5px;color:var(--muted)}
+.question-box{background:linear-gradient(145deg,#1c2e58,#315aa7);color:#fff;border-radius:14px;padding:22px}.question-box .qno{font-size:12px;color:#ffd98a;font-weight:750}.question-box .qtext{font-size:18px;font-weight:750;line-height:1.5;margin:9px 0}.question-box .hint{font-size:13px;color:rgba(255,255,255,.82);border-top:1px solid rgba(255,255,255,.2);padding-top:11px}.question-box .btn{background:#ffd98a;color:#24365e}.reflect-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.reflect-grid label{display:block;font-size:12px;font-weight:750;margin-bottom:6px}.reflect-grid textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;resize:vertical;color:var(--ink)}.output{white-space:pre-wrap;background:#f7f9fd;border:1px solid var(--line);border-radius:10px;padding:13px;margin-top:12px;font-size:13px;display:none}.output.show{display:block}
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.guide-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fff}.guide-card h3{font-size:14px;margin-bottom:7px}.guide-card p,.guide-card li{font-size:12px;color:var(--muted)}.guide-card ul{padding-left:18px}.guide-card li+li{margin-top:4px}footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 42px}#backTop{position:fixed;right:20px;bottom:22px;z-index:60;width:44px;height:44px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:20px;box-shadow:var(--shadow2);display:none}#backTop.show{display:block;animation:fade .2s}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){.grid3,.quote-grid,.reflect-grid{grid-template-columns:1fr 1fr}.guide-grid{grid-template-columns:1fr}.as-grid,.shock-stage,.spiral-stage,.steril-grid{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{padding:0 14px}.hero{padding:42px 0 68px}.hero .sub{font-size:14px}.tool{padding:17px}.grid2,.grid3,.as-grid,.shock-stage,.spiral-stage,.steril-grid,.quote-grid,.reflect-grid{grid-template-columns:1fr}.sec-head{gap:10px}.sec-num{width:40px;height:40px;font-size:16px}.nav .wrap{padding-left:14px;padding-right:14px}.question-box .qtext{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<style>
+/* ===== 全站统一顶栏（由 build_chapters.py 注入，不改动原有工具样式） ===== */
+.site-topbar{background:#0f1d3d;color:#fff;position:relative;z-index:60;border-bottom:3px solid #e8663c}
+.site-topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.site-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.site-logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#e8663c,#c8912a);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:0 0 auto;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.site-brand-txt{display:flex;flex-direction:column;line-height:1.25}
+.site-brand-txt b{font-size:14px;letter-spacing:.3px}
+.site-brand-txt small{font-size:11px;color:#9fb3d9}
+.site-topnav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.site-topnav a{font-size:12.5px;color:#d4e0f7;text-decoration:none;padding:6px 10px;border-radius:7px;transition:.18s;white-space:nowrap}
+.site-topnav a:hover{background:rgba(255,255,255,.13);color:#fff}
+.site-sep{width:1px;height:18px;background:rgba(255,255,255,.22);margin:0 4px}
+.site-lecture{font-size:12px;color:#ffd98a;font-weight:700;padding:5px 9px;background:rgba(255,217,138,.12);border-radius:7px;white-space:nowrap}
+.site-topnav a.disabled{opacity:.32;pointer-events:none}
+@media(max-width:680px){.site-brand-txt b{font-size:12.5px}.site-topnav{gap:3px}.site-topnav a{font-size:11.5px;padding:5px 7px}.site-sep{display:none}}
+</style>
+
+<style>:focus-visible{outline:3px solid #ce6816!important;outline-offset:3px}
+html{scroll-padding-top:74px;overflow-wrap:anywhere}
+section[id]{scroll-margin-top:6px}
+.site-topbar .wrap{padding-block:12px}
+.site-topnav a{font-size:14px}
+.site-topnav a:last-child{background:#ffffff20}
+#practice .tool{line-height:1.85}
+#practice p{margin:.8em 0}
+#practice h3{font-size:19px;color:#173663}
+.labColumns{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.labBox{background:#edf5f7;border-radius:14px;padding:20px;min-width:0}
+.labBox label{display:block;font-weight:bold}
+.labBox output{float:right;color:#075b58}
+.labBox input{width:100%;margin:13px 0 20px;accent-color:#096965}
+#outCase{font-size:32px;color:#075b58}
+.caseQ{border-top:1px solid #cbd6e1;padding:14px 0}
+.caseQ button,#labResetAll,#lessonDone,#saveNotes,#copyReflection,.endLinks a{font:inherit;font-weight:600;font-size:14px;border:1px solid #c1d0de;background:#fff;color:#163964;padding:9px 14px;border-radius:9px;cursor:pointer;margin:4px 5px 4px 0;white-space:normal}
+.caseQ button[aria-pressed=true],#lessonDone,.endLinks a:last-child{background:#105451;color:white}
+.answerCase,#copyMsg,#lessonMsg{color:#095956}
+#practice summary{cursor:pointer;font-weight:bold;color:#135998}
+.endLinks{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-block:26px}
+.endLinks a{text-decoration:none}
+#copyMsg{display:block;flex-basis:100%}
+#reflectionOutput{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:740px){.labColumns{grid-template-columns:1fr}.site-topnav a{padding:6px 5px;font-size:13px}.site-topnav{gap:5px}.site-topbar .wrap{gap:6px}.site-sep{display:none}.site-brand-txt small{display:none}.tool,.panel,.sec-head>div{min-width:0}.nav .wrap{scrollbar-width:thin}}
+@media print{.endLinks,#labResetAll,#copyReflection,#saveNotes,.site-topbar,nav.nav{display:none}}
+.boundaryQ{border-left:3px solid #0e776e;padding:12px 15px;margin-bottom:16px;background:#eef7f6;color:#154c50;font-size:15px;line-height:1.8}
+.boundaryQ summary{font-weight:650;cursor:pointer}
+.boundaryQ p{margin-top:8px}
+.evidence-card:not([data-window]){cursor:default}
+.caseExpand{cursor:pointer;min-width:0}
+.caseExpand:hover{box-shadow:inset 0 0 0 2px #25847b}
+.caseExpand .moreCase[hidden]{display:none!important}
+.caseExpand[aria-expanded=true]{height:auto;max-height:none}
+.caseToggle{font-size:13px;display:block;width:fit-content;margin:8px 0 4px;padding:3px 9px;color:#14544e;background:#e3f1ef;border-radius:6px;line-height:1.55}
+.moreCase{font-weight:400;line-height:1.85;font-size:15px;margin-top:8px}
+.road-step.caseExpand{flex-wrap:wrap}.road-step.caseExpand>div:nth-child(2){flex:1;min-width:120px}
+.steril-card .chain>div{margin:12px 0}
+@media print{.caseExpand .moreCase[hidden]{display:block!important}.caseToggle{display:none}}
+.quickCheck{background:#155951;border:none;border-radius:6px;color:white;font:inherit;margin-top:10px;cursor:pointer;padding:6px 13px}
+</style></head>
+<body>
+
+<div class="site-topbar" role="region" aria-label="全站导航">
+  <div class="wrap">
+    <a class="site-brand" href="../index.html" title="返回课程首页">
+      <span class="site-logo">宏</span>
+      <span class="site-brand-txt"><b>宏观经济学：中国视角</b><small>西藏大学 · 庞洪伟教授</small></span>
+    </a>
+    <nav class="site-topnav" aria-label="站点导航">
+      <a href="../index.html">课程首页</a>
+      <a href="../index.html#course-map">课程地图</a>
+      <span class="site-sep"></span>
+      <a class="site-prev" href="lecture-10.html">← 上一讲</a>
+      <span class="site-lecture">第 11 / 15 讲</span>
+      <a class="site-next" href="lecture-12.html">下一讲 →</a>
+    <a href="#practice">课后练习</a></nav>
+  </div>
+</div>
+
+<header class="hero"><div class="wrap">
+  <span class="badge">宏观经济学：中国视角 · 第11讲</span>
+  <h1>货币政策与宏观经济<br><span class="hl">互动教学工具箱</span></h1>
+  <p class="sub">这一讲把货币放回宏观：为什么货币增长与通胀、甚至与GDP增速都正相关？答案藏在总供给曲线的斜率与通胀预期里。再把门打开——汇率不是一个价格，而是一组约束的解，想同时按住三个球，一定有一个会滑走。</p>
+  <div class="meta"><span>🎯 <b>两大教学板块</b></span><span>🎮 <b>12个互动工具</b></span><span>📈 <b>菲利普斯曲线</b></span><span>🌐 <b>蒙代尔不可能三角</b></span></div>
+</div></header>
+<nav class="nav" aria-label="页面导航"><div class="wrap">
+<a href="#overview"><span class="n">◎</span>总览</a><a href="#t1"><span class="n">1</span>总供给曲线</a><a href="#t2"><span class="n">2</span>超预期冲击</a><a href="#t3"><span class="n">3</span>菲利普斯消失</a><a href="#t4"><span class="n">4</span>产出缺口</a><a href="#t5"><span class="n">5</span>顺时针螺旋</a><a href="#t6"><span class="n">6</span>潜在产出</a><a href="#t7"><span class="n">7</span>动态不一致</a><a href="#t8"><span class="n">8</span>汇率与标价</a><a href="#t9"><span class="n">9</span>一价与利率平价</a><a href="#t10"><span class="n">10</span>不可能三角</a><a href="#t11"><span class="n">11</span>外汇冲销</a><a href="#t12"><span class="n">12</span>811汇改</a><a href="#questions">讨论题</a><a href="#reflection">课堂反思</a><a href="#practice">课后练习</a><a href="#guide">教师指南</a>
+</div></nav>
+
+<section id="overview"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">◎</div><div><h2>本讲定位与互动工具总览</h2><p>两条主线：货币政策如何作用于真实经济（总供给、预期、菲利普斯曲线、动态不一致）；开放经济下汇率如何决定（不可能三角、冲销、汇率超调、8·11汇改）。</p><span class="tag">教学主线：货币→产出与通胀 → 汇率→政策取舍</span></div></div>
+ <div class="ov">
+  <div class="c"><div class="k">板块一 · 货币与宏观</div><h3>货币冲击如何传到实体</h3><p>总供给曲线斜率、价格粘性、只有超预期冲击有效、菲利普斯曲线消失、顺时针螺旋、动态不一致。</p></div>
+  <div class="c"><div class="k">板块二 · 汇率基础</div><h3>汇率由什么决定</h3><p>标价法、一价定律、利率平价、蒙代尔不可能三角与2.5元悖论、冲销、汇率超调。</p></div>
+  <div class="c"><div class="k">板块三 · 中国实践</div><h3>人民币汇率与8·11汇改</h3><p>四个阶段三个时点、中间价制度、升值压力与外汇占款、两率合一与预期反转。</p></div>
+ </div>
+ <div class="note"><b>材料使用说明：</b>本工具箱依据第11讲课件《货币政策与宏观经济》（PPT共32页）与第11讲讲义《开放经济中的货币》制作，并吸收第6讲讲义（国际货币体系）、第7讲讲义（货币创造与货币超发辨误）、第8讲讲义（通胀与政策）、第9讲讲义（传导路径）、第10讲讲义（非常规政策与堵绕主线）。课件覆盖总供给曲线、菲利普斯曲线、产出缺口、动态不一致，以及汇率、利率平价、不可能三角、外汇冲销与8·11汇改；冲销三步、2.5元悖论、汇率超调、8·11汇改的因果链、汇改后市场逻辑主要来自讲义。</div>
+ <div class="note warn"><b>数据口径与立场提醒：</b>全球外汇交易美元占比88.4%（BIS 2022）、人民币占7%、美元外汇现货日均约6.6万亿美元、外储汇改后减少近1万亿美元、中美利差与汇率数据等为材料引用的特定年份数据（源Wind/万得、BIS、IMF）。8·11汇改评价（“值得肯定的市场化改革”）、两率合一与SDR的因果判断、“出口→汇率而非汇率→出口”、顺差国可绕开三元悖论等为讲者立场或判断，课堂宜呈现理由与反驳。</div>
+</div></section>
+
+<section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>总供给曲线 · 价格粘性决定货币有没有“ real effect”</h2><p>对应课件第4—8页：垂直的总供给曲线（古典）vs 倾斜的总供给曲线（粘性）。</p><span class="tag">拖动价格灵活性，看货币冲击的去向</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>总供给曲线垂直与否，意味着货币冲击对真实经济是否有影响。价格灵活→货币变化被价格完全吸收（古典两分、货币中性）；存在名义刚性（粘性价格、粘性工资）→价格不能完全吸收冲击，货币影响真实经济。宏观总供给曲线不能由微观供给曲线加总得到。</div></div>
+ <div class="as-grid"><div><div class="range-row"><label for="flex11">价格灵活程度</label><output id="flex11Out">中</output><input id="flex11" type="range" min="0" max="100" step="5" value="50"></div><p class="small muted">拖动看货币冲击被谁吸收：</p><div class="stat-grid"><div class="stat"><div class="v" id="absorb11">—</div><div class="l">冲击主要被谁吸收</div></div><div class="stat"><div class="v" id="realEffect11">—</div><div class="l">对真实经济影响</div></div></div></div>
+ <div class="svgbox"><svg viewBox="0 0 460 240" role="img" aria-label="总供给曲线：垂直（古典）与倾斜（粘性）"><line x1="55" y1="200" x2="440" y2="200" stroke="#9aa8bf" stroke-width="2"/><line x1="55" y1="200" x2="55" y2="25" stroke="#9aa8bf" stroke-width="2"/><line x1="220" y1="40" x2="220" y2="200" stroke="#e8663c" stroke-width="3" stroke-dasharray="6 4"/><path d="M90 175 C200 150 300 100 420 55" fill="none" stroke="#2f5fd0" stroke-width="4"/><text x="230" y="38" font-size="11" fill="#e8663c">垂直AS（古典）</text><text x="330" y="140" font-size="11" fill="#2f5fd0">倾斜AS（粘性）</text><text x="440" y="220" text-anchor="end" font-size="11" fill="#6b7894">真实产出 →</text><text x="18" y="30" font-size="11" fill="#6b7894">价格 ↑</text></svg></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：价格完全灵活时，货币数量增加会带来什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-as="real">真实产出增加</button><button class="choice" type="button" data-as="price">价格同比例上升，真实经济不变</button></div><div class="feedback" id="asFeedback" aria-live="polite"></div></div>
+ <div class="note">中国的总供给曲线不是垂直的——通胀率与真实经济增长明显正相关；美国也非垂直，但正相关明显弱于中国。价格粘性越强，总供给曲线越平，货币对真实经济影响越大。</div>
+</div></div></section>
+
+<section id="t2"><div class="wrap"><div class="sec-head"><div class="sec-num">2</div><div><h2>超预期货币冲击 · 为什么“短期”并不长</h2><p>对应课件第9页：只有超预期的货币冲击才对真实经济有影响。</p><span class="tag">点击两种情形，看预期如何吸收冲击</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>存在价格粘性时，厂商基于通胀预期设定价格。被预期到的货币冲击会被价格完全吸收，不影响真实经济；只有超预期冲击才有效。“短期”也就是几个季度——预期和价格调整到位后，冲击被吸收。想持续刺激增长，货币增长必须持续超过预期，最终走向通胀失控。</div></div>
+ <div class="shock-stage"><div class="shock-card" data-shock="expected"><h3>✅ 被预期到的冲击</h3><p>厂商早已把通胀纳入定价 → 货币冲击被价格吸收 → 真实经济不变。</p></div><div class="shock-card" data-shock="unexpected"><h3>⚡ 超预期冲击</h3><p>价格已定、需求上升被误读为繁荣 → 扩产增员 → 真实产出上升（仅几个季度）。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：央行想长期靠货币刺激增长，可能吗？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-longrun="yes">可以，保持固定速度增发即可</button><button class="choice" type="button" data-longrun="no">不行，必须不断超预期，最终通胀失控</button></div><div class="feedback" id="longrunFeedback" aria-live="polite"></div></div>
+ <div class="note">这解释了为什么“稳定的货币增长规则”与“相机抉择刺激”之争里，货币主义的规则更受推崇：固定速度增发早晚被预期到、失效。</div>
+</div></div></section>
+
+<section id="t3"><div class="wrap"><div class="sec-head"><div class="sec-num">3</div><div><h2>菲利普斯曲线消失 · 总供给曲线就是菲利普斯曲线</h2><p>对应课件第10、16页：通胀与产出缺口正相关＝通胀与失业负相关。</p><span class="tag">切换低/高通胀预期，看曲线如何平移</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>总供给曲线表述为通胀与产出缺口的关系；产出缺口与失业率负相关（奥肯法则）；所以通胀与产出缺口正相关＝通胀与失业负相关（菲利普斯曲线）。曲线成立建立在低通胀预期上；持续宽松推升预期，刺激失效，经济陷入滞胀。</div></div>
+ <div class="tabs"><button class="tab active" type="button" data-pc="low">低通胀预期（1950s—60s）</button><button class="tab" type="button" data-pc="high">高通胀预期（1970s）</button></div>
+ <div class="panel" id="pcPanel"><h3 id="pcTitle">低通胀预期：菲利普斯曲线成立</h3><p id="pcText">物价上涨被解读为需求向好、经济繁荣，企业扩产增员——通胀与失业负相关，政策可用更高通胀换更低失业。</p></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：1970年代菲利普斯曲线为何消失？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-vanish="relation">通胀与失业的关系本来就随机</button><button class="choice" type="button" data-vanish="expect">持续宽松推升通胀预期，曲线整体上移</button></div><div class="feedback" id="vanishFeedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t4"><div class="wrap"><div class="sec-head"><div class="sec-num">4</div><div><h2>产出缺口与奥肯法则 · 一条因果链</h2><p>对应课件第11—13页：产出缺口衡量实际产出相对潜在产出的偏离；产出缺口与失业率负相关。</p><span class="tag">点击链条节点看关系</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>产出缺口以产出水平衡量。实际增速与潜在增速之差近似反映缺口的变化。正缺口通常对应较低失业率，负缺口通常对应较高失业率。这就是奥肯法则。它把通胀—产出缺口（总供给曲线）与通胀—失业（菲利普斯曲线）连接起来。</div></div>
+ <div class="gap-chain"><div class="gap-step">① <b>产出缺口</b> = （实际GDP − 潜在GDP）÷ 潜在GDP × 100%</div><div class="gap-step">② <b>奥肯法则</b>：产出缺口↑ → 失业率↓（负相关）</div><div class="gap-step">③ <b>总供给曲线</b>：产出缺口↑ → 通胀↑（正相关）</div><div class="gap-step">④ <b>合并</b>：失业率↓ ↔ 通胀↑ → <b>菲利普斯曲线</b></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：产出缺口为正时，失业率通常？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-okun="high">上升</button><button class="choice" type="button" data-okun="low">下降（奥肯法则）</button></div><div class="feedback" id="okunFeedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>顺时针螺旋 · 通胀预期如何画出滞胀轨迹</h2><p>对应课件第17—18页：菲利普斯曲线平移，经济在(u, π)平面画出顺时针螺旋。</p><span class="tag">点击阶段，追踪1970s美国的轨迹</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>通胀预期变化带来菲利普斯曲线本身的平移，经济在失业率—通胀平面画出顺时针螺旋。沃尔克紧缩初期通胀预期未降、失业大升；直到公众相信货币超发结束，预期回落、曲线下移。</div></div>
+ <div class="tabs"><button class="tab active" type="button" data-spiral="1">① 低预期·沿曲线移动</button><button class="tab" type="button" data-spiral="2">② 预期上升·曲线上移</button><button class="tab" type="button" data-spiral="3">③ 紧缩·失业大升</button><button class="tab" type="button" data-spiral="4">④ 预期回落·曲线下移</button></div>
+ <div class="panel" id="spiralPanel"><h3 id="spiralTitle">阶段①：低通胀预期</h3><p id="spiralText">沿菲利普斯曲线移动：失业率下降、通胀上升，政策看似可以“用通胀换就业”。</p></div>
+ <div class="note warn">顺时针螺旋说明：预期是核心。任何试图长期用通胀换就业的努力，最终只会推高预期、恶化滞胀。货币政策是调控预期的艺术。</div>
+</div></div></section>
+
+<section id="t6"><div class="wrap"><div class="sec-head"><div class="sec-num">6</div><div><h2>潜在产出 · 一个悬而未决的关键问题</h2><p>对应课件第20页：潜在产出水平的三种表述如何调和？</p><span class="tag">辨析：三种定义指向同一件事吗</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>潜在产出水平有三重表述——经济不受干扰时自然运行的水平（自然产出）、经济长期运行的趋势、供需平衡产能充分利用时的产出。如何调和这些认知，是货币政策遗留的关键问题（呼应第5、6讲对潜在产出估计的讨论）。</div></div>
+ <div class="grid3"><div class="panel"><h3>① 自然产出水平</h3><p>经济不受货币等因素干扰时，自然运行的水平。</p></div><div class="panel"><h3>② 长期趋势</h3><p>经济长期运行的趋势，即GDP增速的长期均值路径。</p></div><div class="panel"><h3>③ 充分就业产出</h3><p>供需平衡、产能充分利用时的产出水平。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：潜在产出能像实际GDP一样直接观测吗？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-potential="yes">能，统计直接给出</button><button class="choice" type="button" data-potential="no">不能，需用趋势估计，且混入需求变化</button></div><div class="feedback" id="potentialFeedback" aria-live="polite"></div></div>
+ <div class="note">潜在产出不可直接观测，只能用实际产出趋势估计；若经济长期存在有效需求不足，实际产出长期低于潜在产出，估计就会把需求面变化混入技术残差——这正是第5讲指出的潜在产出估计文献的普遍问题。</div>
+</div></div></section>
+
+<section id="t7"><div class="wrap"><div class="sec-head"><div class="sec-num">7</div><div><h2>动态不一致 · 为什么“说到做到”比“灵活”更好</h2><p>对应课件第21页：双重目标带来的承诺问题与三种解法。</p><span class="tag">点击时间顺序，看双方如何博弈</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>政府双重目标（增长/就业+低通胀）带来动态不一致：预期形成前想让民众相信低通胀；预期形成后又有动力制造超预期通胀刺激增长；民众预期到这一点，一开始就形成高通胀——增长未刺激，通胀却高位。解法：通胀目标制、央行独立性、厌通胀声誉的行长。</div></div>
+ <div class="gap-chain"><div class="gap-step">① 预期形成<b>前</b>：政府承诺低通胀</div><div class="gap-step">② 预期形成<b>后</b>：政府想偏离承诺、制造超预期通胀</div><div class="gap-step">③ 民众<b>预期到偏离</b>：一开始就形成高通胀</div><div class="gap-step">④ 结果：增长没刺激，通胀却高位（双输）</div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：下列哪项不是克服动态不一致的办法？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-dyn="target">通胀目标制</button><button class="choice" type="button" data-dyn="independence">央行独立性</button><button class="choice" type="button" data-dyn="reputation">厌恶通胀的行长声誉</button><button class="choice" type="button" data-dyn="discretion">更多的相机抉择自由</button></div><div class="feedback" id="dynFeedback" aria-live="polite"></div></div>
+ <div class="note warn"><b>注意区分：</b>央行独立性（政策操作不受政府短期干预）与“货币主导”（财政不能靠央行印钞弥补赤字）是两个不同概念——前者针对货币政策操作，后者针对财政货币关系（第8讲）。</div>
+</div></div></section>
+
+<section id="t8"><div class="wrap"><div class="sec-head"><div class="sec-num">8</div><div><h2>认识汇率 · 先确认刻度再读温度</h2><p>对应课件第22页与讲义：双边/有效汇率、直接/间接标价法、升值贬值。</p><span class="tag">判断：人民币兑美元升值，汇率数字怎么变</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>汇率是货币间兑换比率。双边汇率是两种货币间的价格，有效汇率是一篮子货币的加权平均。直接标价法（中国用）：1单位外币折合多少本币，数值上升＝本币贬值。看汇率像看温度计，先确认刻度。</div></div>
+ <div class="quote-grid"><div class="quote-card"><div class="m">USDCNY</div><p>1单位美元合多少在岸人民币，直接标价</p></div><div class="quote-card"><div class="m">CNH</div><p>中国香港离岸人民币</p></div><div class="quote-card"><div class="m">有效汇率</div><p>一篮子货币加权平均，反映综合强弱</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">直接标价法下（如1美元兑7元人民币），人民币升值时数字如何变化？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-quote="up">数字上升（如7→7.3）</button><button class="choice" type="button" data-quote="down">数字下降（如7→6.8）</button></div><div class="feedback" id="quoteFeedback" aria-live="polite"></div></div>
+ <div class="note">资本账户开放不是零一变量，而是连续谱——直接投资、证券投资、借贷、个人购汇各类交易可有不同管制程度。说“中国资本账户没开放”不等于一分钱出不去，正确的问法是：哪一类、多少额度、什么审批。</div>
+</div></div></section>
+
+<section id="t9"><div class="wrap"><div class="sec-head"><div class="sec-num">9</div><div><h2>一价定律与利率平价 · 两个套利关系</h2><p>对应课件第24—25页与讲义：一价定律管商品，利率平价管资产。</p><span class="tag">动手算：苹果套利与中美利差</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>一价定律：商品可自由流动时，同种商品按汇率折算后价格相等（中国苹果7元、美国1美元→汇率1:7）。利率平价：资本自由流动时，本国资产与外国资产名义回报相等。无抛补利率平价：本币预期贬值幅度≈本国利率−外国利率。</div></div>
+ <div class="parity-box"><div class="eq">一价定律：本国价格 = 外国价格 × 汇率（直接标价）<br><br>无抛补利率平价：本币贬值幅度 ≈ 本国利率 − 外国利率</div></div>
+ <div class="stat-grid"><div class="stat"><div class="v">7元 : 1美元</div><div class="l">苹果一价定律隐含汇率</div></div><div class="stat"><div class="v">88.4%</div><div class="l">全球外汇交易美元占比（BIS 2022）</div></div><div class="stat"><div class="v">7%</div><div class="l">人民币外汇交易占比，排第五</div></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：中美之间一价定律解释力如何？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-parity="strong">很强，通胀差决定汇率</button><button class="choice" type="button" data-parity="weak">不强，能套利的商品少、服务房租人工多</button></div><div class="feedback" id="parityFeedback" aria-live="polite"></div></div>
+ <div class="note warn"><b>反直觉：</b>利率平价成立前，离岸NDF隐含贬值预期对未来人民币贬值有领先性；成立后远期汇率被利差锁定，反而失去预见性。远期价格既是预期，又被即期价与利差通过套利严格绑定——套利越强，远期价格越不代表市场真实看法。</div>
+</div></div></section>
+
+<section id="t10"><div class="wrap"><div class="sec-head"><div class="sec-num">10</div><div><h2>蒙代尔不可能三角 · 三个球按住两个</h2><p>对应课件第26页与讲义：货币政策独立、固定汇率、资本自由流动，最多同时实现两个。</p><span class="tag">点击选择一个组合，看放弃哪个</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>利率平价式含四个变量，本国能影响汇率、本国货币政策、资本流动三个；一个等式损失一个自由度，最多同时实现两个。三根绳子拴在同一结上，拉起两根，第三根必被拽走——不是政策不聪明，是数学上少一个自由度。</div></div>
+ <div class="choice-row"><button class="choice" type="button" data-tri="ind-fx">🇨🇳 货币政策独立 + 固定汇率</button><button class="choice" type="button" data-tri="ind-flow">🇺🇸 货币政策独立 + 资本自由流动</button><button class="choice" type="button" data-tri="fx-flow">🇭🇰 固定汇率 + 资本自由流动</button></div>
+ <div class="feedback" id="triFeedback">点击一种组合，看必须放弃哪一项。</div>
+ <div class="reveal" id="triReveal"></div>
+ <div class="note warn"><b>2.5元悖论（延伸）：</b>雷伊提出二元悖论——全球金融周期下资本流动规模太大，浮动汇率绝缘作用有限，要货币政策独立就必须资本管制。后续研究认为三元悖论对多数国家仍成立，但存在非对称性：美国宽松时小国可本币升值保持利率不跟随（近似三元）；美国收紧时资本流向美国、小国外储有限被迫加息（近似二元）。对美元之外的小国，美国加息往往特别难受。</div>
+</div></div></section>
+
+<section id="t11"><div class="wrap"><div class="sec-head"><div class="sec-num">11</div><div><h2>外汇冲销 · 冲销能缓解哪些政策约束</h2><p>对应课件第27—30页与讲义：冲销三步、顺差国的特殊地位、汇率超调。</p><span class="tag">点击三步，看基础货币如何被收回</span></div></div>
+<div class="tool"><details class="boundaryQ"><summary>辨析　外汇冲销能长期消除三元悖论的约束吗？</summary><p>冲销可以暂时抵消外汇干预对基础货币的影响。持续操作仍受成本、资本流动性和市场预期约束，不能据此认定三个目标可同时充分实现。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>资本流入、本币有升值压力时：①居民企业结汇，商行资产增美元、负债增人民币存款；②商行向央行结汇，美元资产转为超额准备金，央行外汇占款投放基础货币；③央行发央票（或提高准备金率）把超储收回/锁定。结果顺差国可同时稳汇率、保资本开放、保货币政策独立——在一定时期绕开三元悖论。</div></div>
+ <div class="steril-grid"><div class="steril-card"><h3>冲销三步</h3><div class="chain"><div>① 居民企业结汇</div><div>② 央行购汇投放基础货币</div><div>③ 央行实施冲销</div></div></div><div class="steril-card"><h3>顺差与逆差经济体的差异</h3><p>购汇一方仍须考虑冲销成本及通胀压力。卖汇一方面临外汇储备约束，持续干预可能加大危机风险。顺差国的冲销像用抽水机把灌进院子的水抽回自家池子；逆差国是往外舀水，缸见底就没办法了。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：资本流入时，央行发行央票的目的是？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-ster="expand">投放更多基础货币</button><button class="choice" type="button" data-ster="sterilize">回笼外汇占款投放的基础货币，保持货币政策独立</button></div><div class="feedback" id="sterFeedback" aria-live="polite"></div></div>
+ <div class="note"><b>汇率超调：</b>利率平价下汇率不是一次调整到位，而是先贬过头、再逐步回归。因为传导非瞬时：宽松初期流动性效应主导、短端利率下降→资金外流本币先贬值→贬到产生未来升值预期后，利率平价恢复、汇率慢慢升回。1997年泰铢放弃固定汇率后先大幅贬过头再回升。所以汇率剧烈波动常与基本面关系不大，更多来自金融条件变化。</div>
+</div></div></section>
+
+<section id="t12"><div class="wrap"><div class="sec-head"><div class="sec-num">12</div><div><h2>人民币汇率与8·11汇改 · 四个阶段三个时点</h2><p>对应课件第23、31—32页与讲义：并轨、升值压力、中间价制度、两率合一与预期反转。</p><span class="tag">点击时间线节点看因果链</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>四个阶段三个时点：1994年前双重汇率→1994.1.1并轨→1994—2005基本固定→2005.7有管理浮动→2015.8.11汇改后市场化程度提高。时点记准，因果链接得上。汇改后分析用新框架：美元是中心、中美利差是主逻辑、出口是结果不是原因。</div></div>
+ <div class="timeline" id="tl11"></div>
+ <div class="hypothesis" style="margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：“主动贬值可以刺激出口”——这个说法成立吗？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-export="yes">成立，贬值刺激出口</button><button class="choice" type="button" data-export="no">不成立，8·11后是出口→汇率的因果方向</button></div><div class="feedback" id="exportFeedback" aria-live="polite"></div></div>
+ <div class="note warn"><b>立场提示：</b>讲者评价8·11汇改“冲击很大但是值得肯定的市场化改革”；判断两率合一与纳入SDR技术要求有因果联系；这些是可讨论的判断。汇改后人民币进入双向波动，最重要影响因素是美元指数与中美利差——外汇市场交易量巨大（人民币约为GDP的7.3倍），大部分是金融交易，看预期和利差，不是顺差多少。</div>
+</div></div></section>
+
+<section id="questions"><div class="wrap"><div class="sec-head"><div class="sec-num">?</div><div><h2>课堂讨论题抽题器 · 机制、预期与取舍</h2><p>综合讲义配套讨论题，一轮不重复。</p><span class="tag">先讲机制与约束，再谈立场</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>抽题后给1分钟独立思考，按“观点—机制—证据—边界”四步回答。涉及期限的题先说清长中短，涉及汇率的题先说清用哪个平价关系。</div></div>
+ <div class="question-box"><div class="qno" id="questionNo">本轮尚未抽题</div><div class="qtext" id="questionText">点击下方按钮，抽取一道第11讲讨论题。</div><div class="hint" id="questionHint">抽题后将显示思考线索，不直接给出标准答案。</div></div>
+ <div class="choice-row" style="margin-top:14px"><button class="btn" type="button" id="drawQuestion">🎲 抽一道题</button><button class="btn secondary" type="button" id="shuffleQuestions">重新洗牌</button></div><div class="feedback" id="questionStatus" aria-live="polite">本轮共12题，抽过的题目不会重复。</div>
+</div></div></section>
+
+<section id="reflection"><div class="wrap"><div class="sec-head"><div class="sec-num">✍</div><div><h2>课堂反思 · 预期如何改变了一切</h2><p>对应讲义方法论：汇率不是一个价格，而是一组约束的解；领先指标失效先问机制是否变了。</p><span class="tag">三句话完成学习闭环</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>本讲最值得反思的两点——“只有超预期货币冲击才有效，预期是核心”与“不可能三角是数学约束，不是政策不聪明”。把约束画出来、把预期摆进去，很多争论就不再是立场之争。</div></div>
+ <div class="reflect-grid"><div><label for="beforeText">1. 我原来认为……</label><textarea id="beforeText" placeholder="写下课前对“贬值刺激出口”“汇率谁定”的直觉"></textarea></div><div><label for="afterText">2. 今天我发现……</label><textarea id="afterText" placeholder="写下被修正的认识或新学到的机制"></textarea></div><div><label for="evidenceText">3. 我还想追问的是……</label><textarea id="evidenceText" placeholder="写下需要核对的数据、证据或不同立场"></textarea></div></div><div class="choice-row" style="margin-top:12px"><button class="btn" type="button" id="makeReflection">生成反思摘要</button><button id="copyReflection" type="button">复制摘要</button><button id="saveNotes" type="button">下载摘要</button><button class="btn ghost" type="button" id="clearReflection">清空</button></div><span id="copyMsg" role="status"></span><div class="output" id="reflectionOutput" aria-live="polite"></div>
+</div></div></section>
+
+<section id="practice" data-n="11"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">练</div><div><h2>货币扩张主要影响产出还是价格？</h2><p>课后拓展 · 产出缺口、菲利普斯曲线、不可能三角、汇率</p></div></div>
+ <div class="tool"><div class="labColumns"><div><h3>从案例到模型</h3><p>订单回暖时，有闲置设备的企业可以直接增产，满负荷企业则可能延长交货期或提价。判断政策效果要先估计经济所处的位置。</p><p>简化的菲利普斯曲线把通胀与预期、产出缺口和供给冲击联系起来。开放条件下还要考虑汇率目标、资本流动与货币政策自主性之间的约束。</p><p>预期通胀固定为2%，缺口系数假定为0.4。正缺口表示实际产出高于潜在产出。参数均为课堂设定。</p></div>
+ <div class="labBox"><label for="caseX">产出缺口（%）<output id="xVal"></output></label><input type="range" id="caseX" min="-8" max="8" value="-2" step="0.5"><label for="caseY">供给冲击（百分点）<output id="yVal"></output></label><input type="range" id="caseY" min="-3" max="5" value="1" step="0.5"><div aria-live="polite">模型通胀率<br><b id="outCase"></b> %</div><div>2 + 0.4 × 缺口 + 供给冲击</div><small>模拟数据，仅用于比较情景。结果最多保留两位小数。</small></div></div>
+ <h3>检验你的判断</h3><div class="caseQ"><b>负产出缺口可以与正通胀并存。</b><br><button data-ok="1" aria-pressed="false">正确</button><button data-ok="0" aria-pressed="false">错误</button><p class="answerCase" aria-live="polite" hidden><strong></strong>预期与供给冲击可能超过需求不足带来的下行压力。</p></div><div class="caseQ"><b>若资本完全自由流动且汇率严格固定，三元悖论指出哪项目标受限？</b><br><button data-ok="1" aria-pressed="false">独立货币政策</button><button data-ok="0" aria-pressed="false">国际贸易统计</button><p class="answerCase" aria-live="polite" hidden><strong></strong>利差会引发资本流动，维持固定汇率会约束自主调息空间。</p></div>
+ <details><summary>课堂追问 · 当产出低于潜在水平而物价仍上涨，应查什么？</summary><p>核对能源、运输和食品等成本变化，以及预期是否上调。潜在产出本身也需要估计。</p></details><p>查证线索　国家统计局价格指数与中国人民银行货币政策报告，区分居民消费价格和GDP平减指数。</p>
+ <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
+ <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section>
+<section id="guide"><div class="wrap"><div class="sec-head"><div class="sec-num">教</div><div><h2>教师使用指南 · 材料对应与授课提醒</h2><p>工具箱不替代课件和讲义，而是把关键概念转化为可操作的课堂任务。</p></div></div>
+<div class="tool"><div class="guide-grid">
+ <div class="guide-card"><h3>建议课堂使用顺序</h3><ul><li>货币与宏观：总供给曲线、超预期冲击、菲利普斯消失、产出缺口、螺旋、潜在产出、动态不一致。</li><li>汇率基础：标价、一价与利率平价、不可能三角、冲销。</li><li>中国实践：人民币汇率与8·11汇改。</li><li>收尾：抽题器与三句话反思。</li></ul></div>
+ <div class="guide-card"><h3>课件PPT页码对应（共32页）</h3><ul><li>第2—3页：货币增长与通胀、与GDP增速正相关。</li><li>第4—10页：总供给曲线、价格粘性、超预期冲击、菲利普斯曲线消失。</li><li>第11—21页：产出缺口、奥肯法则、顺时针螺旋、潜在产出、动态不一致。</li><li>第22—27页：汇率定义、汇率与通胀、利率平价、不可能三角、外汇冲销。</li><li>第28—32页：外汇占款、央票与准备金、8·11汇改。</li></ul></div>
+ <div class="guide-card"><h3>来自六份讲义</h3><ul><li>第11讲：标价法、一价定律、利率平价、不可能三角、2.5元悖论、冲销、汇率超调、人民币汇率史、8·11汇改（主体）。</li><li>第9讲：超预期冲击、菲利普斯曲线、马拉多纳理论、动态不一致。</li><li>第10讲：汇率与资本流动的延伸视角。</li><li>第6/7/8讲：国际货币体系、货币超发辨误、通胀预期与政策（支撑）。</li></ul></div>
+ <div class="guide-card"><h3>授课前须注意</h3><ul><li>“总供给曲线就是菲利普斯曲线”是本讲关键连接，务必讲透产出缺口这个中介。</li><li>8·11汇改评价、两率合一与SDR因果、出口→汇率因果等为讲者立场，呈现理由与反驳。</li><li>冲销能绕开三元悖论只适用于顺差国，逆差国储备有限会爆发危机。</li><li>所有数字为特定年份历史数据（BIS 2022、Wind等），标明年份；平价算例为课堂示意。</li></ul></div>
+</div>
+<div class="note warn"><b>数据使用原则：</b>工具箱保留原始材料中的历史数据与讲者判断，不擅自把不同年份、不同口径的数据拼接。若用于公开课件、论文或政策报告，应回到Wind（万得）、BIS、IMF等原始来源复核。</div>
+<div class="note"><b>运行说明：</b>本工具箱为单文件HTML，无需联网、无需安装插件。下载后用Chrome、Edge等现代浏览器打开即可。刷新页面可恢复初始状态；模拟器与课堂输入均在当前页面内运行，不会上传或保存学生输入。</div>
+</div></div></section>
+<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="lecture-10.html">← 上一讲</a><a href="#reflection">课堂反思</a><a href="lecture-12.html">下一讲 →</a></div><footer><div class="wrap">西藏大学《宏观经济学：中国视角》· 第11讲互动教学工具箱｜教学辅助材料，概念和数据以正式课件、讲义及可核验来源为准</div></footer>
+<button id="backTop" type="button" aria-label="返回顶部">↑</button>
+
+<script>
+'use strict';
+const $ = (s,root=document)=>root.querySelector(s);
+const $$ = (s,root=document)=>Array.from(root.querySelectorAll(s));
+const setText=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=String(value)};
+
+/* Tool 1: aggregate supply / price flexibility */
+const flex11=$('#flex11');
+function updateAS(){const f=Number(flex11.value);setText('flex11Out',f<35?'灵活':f<70?'中':'粘性');const flexible=f<50;setText('absorb11',flexible?'价格吸收':'产出调整');setText('realEffect11',flexible?'无（中性）':'有');}
+flex11.addEventListener('input',updateAS);updateAS();
+$$('[data-as]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-as]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.as==='price';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('asFeedback',ok?'正确。价格完全灵活时货币变化被价格完全吸收，真实经济不受影响——古典两分、货币中性。':'再想想：垂直总供给曲线下，价格同比例吸收货币冲击，真实产出不变。');
+}));
+
+/* Tool 2: unexpected shock */
+$$('[data-shock]').forEach(card=>card.addEventListener('click',()=>{
+  $$('[data-shock]').forEach(c=>c.classList.remove('active'));card.classList.add('active');
+}));
+$$('[data-longrun]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-longrun]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.longrun==='no';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('longrunFeedback',ok?'正确。固定速度增发早晚被预期到而失效；要持续刺激就必须不断超预期，最终通胀失控。':'再想想：“短期”只有几个季度，预期会追上固定速度的增发。');
+}));
+
+/* Tool 3: Phillips curve tabs + quiz */
+const pcData={low:{h:'低通胀预期：菲利普斯曲线成立',p:'物价上涨被解读为需求向好、经济繁荣，企业扩产增员——通胀与失业负相关，政策看似可用更高通胀换更低失业。'},high:{h:'高通胀预期：菲利普斯曲线消失',p:'持续宽松推升通胀预期，人们认识到通胀来自货币多发，物价上涨不再代表繁荣；企业只提价不扩产，刺激失效，经济陷入滞胀。'}};
+$$('[data-pc]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-pc]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+  const d=pcData[btn.dataset.pc];setText('pcTitle',d.h);setText('pcText',d.p);
+}));
+$$('[data-vanish]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-vanish]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.vanish==='expect';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('vanishFeedback',ok?'正确。持续宽松推升通胀预期，菲利普斯曲线整体上移——同样通胀对应更高失业，刺激失效。':'再想想：关系消失的根源是通胀预期上升，不是关系本身随机。');
+}));
+
+/* Tool 4: Okun */
+$$('[data-okun]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-okun]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.okun==='low';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('okunFeedback',ok?'正确。奥肯法则：产出缺口与失业率负相关——缺口为正（过热）失业率低。':'再想想：产出缺口越高，经济越热，需要的劳动力越多，失业率越低。');
+}));
+
+/* Tool 5: spiral tabs */
+const spiralData={1:{h:'阶段①：低通胀预期',p:'沿菲利普斯曲线移动：失业率下降、通胀上升，政策看似可以“用通胀换就业”。'},2:{h:'阶段②：预期上升，曲线上移',p:'持续宽松让通胀预期上升，菲利普斯曲线整体上移：同样失业率对应更高通胀，滞胀出现。'},3:{h:'阶段③：紧缩，失业大升',p:'沃尔克大幅加息反通胀，但初期通胀预期未降，失业率大幅上升——紧缩的阵痛期。'},4:{h:'阶段④：预期回落，曲线下移',p:'公众相信货币超发结束后，通胀预期回落，菲利普斯曲线下移，经济走出螺旋，回到低通胀。'}};
+$$('[data-spiral]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-spiral]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+  const d=spiralData[btn.dataset.spiral];setText('spiralTitle',d.h);setText('spiralText',d.p);
+}));
+
+/* Tool 6: potential output */
+$$('[data-potential]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-potential]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.potential==='no';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('potentialFeedback',ok?'正确。潜在产出不可直接观测，只能用趋势估计，且可能混入需求面变化。':'再想想：实际GDP可观测，潜在产出是估计值——这是第5讲潜在产出估计问题的根源。');
+}));
+
+/* Tool 7: dynamic inconsistency */
+$$('[data-dyn]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-dyn]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.dyn==='discretion';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('dynFeedback',ok?'正确。更多相机抉择自由恰恰是动态不一致的根源，不是解法；解法是通胀目标制、央行独立性、声誉。':'再想想：正是“灵活调整”的诱惑导致承诺不可信——需要用制度约束自己。');
+}));
+
+/* Tool 8: exchange rate quotations */
+$$('[data-quote]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-quote]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.quote==='down';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('quoteFeedback',ok?'正确。直接标价下数值下降（7→6.8）表示本币升值——先确认刻度再读温度。':'再想想：1美元兑换的人民币变少，说明人民币更值钱了，即升值。');
+}));
+
+/* Tool 9: parity */
+$$('[data-parity]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-parity]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.parity==='weak';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('parityFeedback',ok?'正确。能套利的商品少、服务房租人工多，中美之间一价定律没有太大解释力。':'再想想：很多商品服务不能自由跨境流动，一价定律在现实中不成立。');
+}));
+
+/* Tool 10: impossible trinity */
+const triData={ 'ind-fx':'选择：货币政策独立 + 固定汇率 → 必须<b>放弃资本自由流动</b>（如资本管制）。要保利率与汇率，就得管制资本流入。', 'ind-flow':'选择：货币政策独立 + 资本自由流动 → 必须<b>放弃固定汇率</b>，允许浮动。要保利率与资本流动，就让汇率升值。', 'fx-flow':'选择：固定汇率 + 资本自由流动 → 必须<b>放弃货币政策独立</b>，跟随外国利率。要保汇率与资本流动，就得放弃利率独立。' };
+$$('[data-tri]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-tri]').forEach(b=>b.classList.remove('correct'));
+  btn.classList.add('correct');
+  $('#triFeedback').innerHTML=triData[btn.dataset.tri];
+  const r=$('#triReveal');r.innerHTML=triData[btn.dataset.tri];r.classList.add('show');
+}));
+
+/* Tool 11: sterilization */
+$$('[data-ster]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-ster]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.ster==='sterilize';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('sterFeedback',ok?'正确。发央票可以吸收购汇投放的基础货币，缓解流动性压力。':'再想想：外汇占款已经投放了基础货币，央票是把多投的钱收回来——这叫冲销。');
+}));
+
+/* Tool 12: timeline + export causality */
+const tlData=[
+ {yr:'1994年之前 · 双重汇率',h:'官方汇率与调剂汇率并存',p:'官方价约1美元兑5元多，调剂价约8元多。外贸企业交够国家外汇后剩余可自行调剂。'},
+ {yr:'1994.1.1 · 汇率并轨',h:'两价合一，官方汇率一次性贬值到调剂价附近',p:'朱镕基改革。像把两条水位不同的水管接成一条，接的瞬间会有一次大水响。'},
+ {yr:'1994—2005 · 基本固定',h:'亚洲金融危机后承诺人民币不贬值',p:'汇率长期稳定，为区域稳定作出贡献。'},
+ {yr:'2005.7 · 有管理浮动',h:'不再单一盯住美元，引入中间价制度',p:'实际波动很小、央行干预强。人民币长期升值，外汇占款大幅累积并用央票、准备金率冲销。'},
+ {yr:'2015.8.11 · 汇改',h:'两率合一，中间价参考上日收盘价',p:'与纳入SDR的技术要求相关。汇改后两天贬值约2%，单边升值积累的美元负债引发偿债潮，形成自我强化的贬值循环。'},
+ {yr:'汇改后 · 新常态',h:'美元是中心、中美利差是主逻辑',p:'人民币进入双向波动，出口是结果不是原因；外储一年多减少近1万亿美元，后通过中间价重引导（逆周期调节因子）稳定。'}
+];
+const tl=document.getElementById('tl11');
+tlData.forEach((d)=>{const el=document.createElement('div');el.className='tl-item';el.innerHTML='<div class="yr">'+d.yr+'</div><h3>'+d.h+'</h3><p>'+d.p+'</p>';tl.appendChild(el)});
+$$('[data-export]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-export]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.export==='no';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('exportFeedback',ok?'正确。8·11后出口与汇率负相关，因果方向主要是出口→汇率；“主动贬值刺激出口”不成立。':'再想想：出口强时人民币强，说明是出口决定汇率，不是反过来。');
+}));
+
+/* Discussion question drawer: no repeats within a round */
+const questions=[
+ {q:'总供给曲线垂直与否，意味着什么？价格粘性如何让它倾斜？',h:'垂直则货币被价格完全吸收（中性）；粘性价格/工资使货币影响真实经济。'},
+ {q:'为什么只有超预期的货币冲击才影响真实经济？',h:'被预期到的冲击被价格吸收；厂商按预期定价，超预期部分才改变真实产出（仅几个季度）。'},
+ {q:'为什么说总供给曲线就是菲利普斯曲线？中间桥梁是什么？',h:'总供给（通胀—产出缺口）+ 奥肯法则（产出缺口—失业率）= 菲利普斯（通胀—失业率）。'},
+ {q:'菲利普斯曲线为什么在1970年代消失？顺时针螺旋说明什么？',h:'通胀预期上升使曲线整体上移；预期变化带来平移，经济画出顺时针螺旋。'},
+ {q:'潜在产出有哪些表述？为什么它难以准确估计？',h:'自然产出、长期趋势、充分就业产出；不可直接观测，需估计且易混入需求面变化。'},
+ {q:'什么是动态不一致？三种解法分别是什么？',h:'双目标损害承诺；通胀目标制、央行独立性、厌通胀声誉行长。注意独立性≠货币主导。'},
+ {q:'直接标价法下人民币升值，汇率数字怎么变？',h:'数值下降（1美元兑人民币变少）；先确认标价法这个“刻度”。'},
+ {q:'一价定律与利率平价分别管什么？为什么中美一价定律解释力弱？',h:'一价管商品、利率平价管资产；能套利商品少、服务房租人工多。'},
+ {q:'蒙代尔不可能三角是什么？为什么只能三选二？',h:'货币政策独立、固定汇率、资本自由流动，一个等式损失一个自由度；2.5元悖论补充非对称性。'},
+ {q:'冲销如何顺差国绕开三元悖论？为什么逆差国做不到？',h:'外汇占款投放后央票/准备金率收回；顺差国外储可无限增，逆差国外储有限、耗尽即危机。'},
+ {q:'什么是汇率超调？为什么汇率波动常与基本面关系不大？',h:'先贬过头再回归，因传导非瞬时；外汇交易量巨大、多为金融交易，看预期利差。'},
+ {q:'8·11汇改为什么引发贬值压力？汇改后汇率的主逻辑是什么？',h:'两率合一+美元负债偿债潮形成恶性循环；汇改后美元是中心、中美利差是主逻辑，出口是结果。'}
+];
+let bag=[],drawn=0;
+function shuffleQuestionBag(){bag=questions.map((_,i)=>i);for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}drawn=0;$('#drawQuestion').disabled=false;$('#drawQuestion').textContent='🎲 抽一道题';setText('questionNo','本轮尚未抽题');setText('questionText','点击下方按钮，抽取一道第11讲讨论题。');setText('questionHint','抽题后将显示思考线索，不直接给出标准答案。');setText('questionStatus','已重新洗牌。本轮共12题，抽过的题目不会重复。')}
+function drawQuestion(){if(!bag.length){setText('questionStatus','本轮12道题已全部抽完，请重新洗牌。');$('#drawQuestion').disabled=true;return}const i=bag.pop(),item=questions[i];drawn++;setText('questionNo','本轮第'+drawn+'/12题');setText('questionText',item.q);setText('questionHint','思考线索：'+item.h);setText('questionStatus','已抽取'+drawn+'题，剩余'+bag.length+'题。');if(!bag.length){$('#drawQuestion').disabled=true;$('#drawQuestion').textContent='本轮已抽完'}}
+$('#drawQuestion').addEventListener('click',drawQuestion);$('#shuffleQuestions').addEventListener('click',shuffleQuestionBag);shuffleQuestionBag();
+
+/* Reflection */
+$('#makeReflection').addEventListener('click',()=>{const a=$('#beforeText').value.trim(),b=$('#afterText').value.trim(),c=$('#evidenceText').value.trim();if(!a&&!b&&!c){$('#reflectionOutput').textContent='请至少填写一项，再生成反思摘要。';$('#reflectionOutput').classList.add('show');return}$('#reflectionOutput').textContent='第11讲课堂反思\n\n1. 我原来认为：\n'+(a||'（尚未填写）')+'\n\n2. 今天我发现：\n'+(b||'（尚未填写）')+'\n\n3. 我还想追问的是：\n'+(c||'（尚未填写）');$('#reflectionOutput').classList.add('show')});
+
+$('#clearReflection').addEventListener('click',()=>{['#beforeText','#afterText','#evidenceText'].forEach(s=>$(s).value='');$('#reflectionOutput').textContent='';$('#reflectionOutput').classList.remove('show')});
+
+/* Back to top */
+const backTop=$('#backTop');window.addEventListener('scroll',()=>backTop.classList.toggle('show',window.scrollY>500),{passive:true});backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+</script>
+<script>;(()=>{
+ const get=id=>document.getElementById(id), panel=get('practice'), n=panel.dataset.n
+ const storeKey='macro.zh.v2:'+location.pathname.split('/chapters/')[0]+':'
+ function save(k,v){try{localStorage.setItem(storeKey+k,v);return true}catch{return false}}
+ function read(k){try{return localStorage.getItem(storeKey+k)}catch{return null}}
+ save('last',n)
+ const mark=get('lessonDone')
+ function refresh(){const done=read(n)==='1';mark.textContent=done?'已完成 ✓ · 撤销':'标记本讲已完成';mark.setAttribute('aria-pressed',done)}
+ refresh()
+ mark.onclick=()=>{if(save(n,read(n)==='1'?'0':'1'))refresh();else get('lessonMsg').textContent='浏览器未开放本地存储，无法保存进度。'}
+ const xInput=get('caseX'),yInput=get('caseY')
+ function update(){
+  const x=+xInput.value,y=+yInput.value
+  get('xVal').textContent=x;get('yVal').textContent=y
+  get('outCase').textContent=Number((2+.4*x+y).toFixed(2)).toLocaleString('zh-CN')
+ }
+ xInput.oninput=yInput.oninput=update;update()
+ panel.querySelectorAll('[data-ok]').forEach(b=>b.onclick=()=>{
+  const row=b.parentElement
+  row.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',t===b))
+  row.querySelector('strong').textContent=b.dataset.ok==='1'?'回答正确。':'再想一想。'
+  row.lastElementChild.hidden=false
+ })
+ get('labResetAll').onclick=()=>{
+  for(const e of [xInput,yInput])e.value=e.defaultValue
+  update()
+  panel.querySelectorAll('[data-ok]').forEach(b=>b.setAttribute('aria-pressed','false'))
+  panel.querySelectorAll('.answerCase').forEach(e=>e.hidden=true)
+  panel.querySelectorAll('details').forEach(e=>e.open=false)
+ }
+ const msg=get('copyMsg'),out=get('reflectionOutput'),fields=['beforeText','afterText','evidenceText'].map(get)
+ function summary(){get('makeReflection').click();return fields.some(e=>e.value.trim())?out.textContent:''}
+ function clearMsg(){msg.textContent=''}
+ fields.forEach(e=>e.addEventListener('input',()=>{clearMsg();out.textContent='';out.classList.remove('show')}))
+ get('clearReflection').addEventListener('click',clearMsg)
+ get('makeReflection').addEventListener('click',clearMsg)
+ get('copyReflection').onclick=async()=>{
+  const s=summary();if(!s)return
+  try{await navigator.clipboard.writeText(s);msg.textContent='摘要已复制。'}catch{
+   const r=document.createRange();r.selectNodeContents(out);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r)
+   msg.textContent='已选中摘要，请按 Ctrl+C、⌘C 或长按复制。'
+  }
+ }
+ get('saveNotes').onclick=()=>{
+  const s=summary();if(!s)return
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',s],{type:'text/plain;charset=utf-8'}));a.download='第'+n+'讲课堂反思.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+ }
+ document.querySelectorAll('div.cone-card,.chain-step .top,div.jar-card,div.sys-card,div.money-card,div.regime-card,div.opt-card,div.shock-card,div.lever-card,div.scenario[data-sc],div.contra-card,div.school-card,div.para-card,div.worldview-card,div.boundary-card,div.three-card,div.evidence-card[data-window],div.account-card[data-acct],div.know-card,div.rung').forEach(el=>{
+  if(el.tabIndex>=0)return
+  el.tabIndex=0;el.setAttribute('role','button')
+  el.addEventListener('keydown',e=>{if(e.target===el&&['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+ })
+ document.querySelectorAll('input[type=range]').forEach(e=>{if(!e.labels.length&&!e.hasAttribute('aria-label'))e.setAttribute('aria-label',e.previousElementSibling?.textContent||e.closest('section').querySelector('h2').textContent)})
+ const nav=document.querySelector('nav.nav .wrap')
+ function align(){const a=Array.from(nav.querySelectorAll('a')).find(a=>a.hash===location.hash);if(a)nav.scrollLeft=a.offsetLeft-40}
+ window.addEventListener('hashchange',align);align()
+})()
+</script><script>;(()=>{
+ const n=+document.querySelector('#practice').dataset.n
+ function wire(selector,notes){
+  document.querySelectorAll(selector).forEach((el,j)=>{
+   const content=notes?document.createElement('div'):el.querySelector('p')
+   if(!content)return
+   if(notes){content.textContent=notes[j];el.append(content)}
+   content.classList.add('moreCase')
+   el.classList.add('caseExpand')
+   el.tabIndex=0;el.setAttribute('role','button')
+   const indicator=document.createElement('span')
+   indicator.className='caseToggle';el.append(indicator)
+   function show(open){
+    content.hidden=!open;el.setAttribute('aria-expanded',open)
+    indicator.textContent=open?'收起 −':notes?'展开辨析 ＋':'查看详情 ＋'
+   }
+   show(false)
+   el.addEventListener('click',()=>show(content.hidden))
+   el.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+  })
+ }
+ if(n===6||n===7)wire('.crisis-grid .crisis-card')
+ if(n>=10&&n<=13)wire('.tl-item')
+ if(n===10)wire('.road-step')
+ if(n===11){
+  wire('#t4 .gap-step',['实际产出98、潜在产出100，缺口为−2%。即使今年增长很快，也可能还没有补足过去的缺口。','订单回暖时，企业可能先增加工时再招聘。失业率与缺口的对应关系会随劳动参与率变化。','需求扩张可使产出与价格同向变化。若原材料涨价导致供给收缩，二者可能反向变化。','给定预期和供给条件，短期存在这种经验关系。预期调整后，曲线位置也会改变。'])
+  wire('#t7 .gap-step',['承诺能否影响工资谈判，取决于公众是否相信政策会兑现。','工资合同已确定时，意外的物价上涨可能暂时降低实际工资。','理性预期下，劳动者会把可预见的偏离提前计入合同。','讨论规则和信誉如何改变决策者事后偏离承诺的激励。'])
+  wire('.steril-card .chain>div',['商业银行买入客户外汇。若央行不参与，不必然新增基础货币。','央行买入外汇并增加商业银行准备金，资产负债表两侧同时扩大。','发行央票可吸收准备金。上调法定准备金率主要改变可用准备金结构，两种操作要区分。'])
+ }
+ if(n===12){
+  wire('.soft-step',['比较居民、企业和政府部门的储蓄，避免把总量当成单一主体的选择。','检查股权集中度、利润分配方案和小股东表决权。','低分红也可能源于高回报再投资，需结合未来可分配现金流估值。','资本利得可能反映盈利改善，不能全部归为投机。','比较不同市场的换手率、估值与新股融资规模。','股权和债务可以并存。抵押条件、税制和风险分担都会影响选择。'])
+  wire('.land-step',['核对政策针对的土地用途与实施日期。','地方政府还需权衡招商、就业与公共服务目标。','观察住宅用地成交、开工和竣工之间的时间差。','区分信贷收紧与供给调整，比较不同城市的人口流入和库存。'])
+ }
+ if(n===13)wire('.mirror-card',['查资金流量表，核对居民财产收入与企业留存收益的关系。','查社会融资与贷款投向。增量、存量和期限不能混作同一个指标。'])
+ if(n===14){wire('.dig-card');wire('.bond-card')}
+ if(n===15){
+  wire('#t5 .grid3 .panel')
+  wire('.rate-step',['先问原有利率限制是否造成资金错配。','若借款人预期有人兜底，报价就未必反映项目真实回报。','核对国发〔2014〕43号文件中政府债务与企业债务的界限。','区分维持在建项目与新开低回报项目的成本。','比较置换前后的付息负担、偿债期限和责任主体。'])
+ }
+})()
+document.querySelectorAll('.quickCheck').forEach(el=>el.addEventListener('click',()=>{
+ const p=el.nextElementSibling;p.hidden=!p.hidden
+ el.textContent=p.hidden?'查看解析 ＋':'收起解析 −'
+ el.setAttribute('aria-expanded',!p.hidden)
+}))
+</script></body>
+</html>

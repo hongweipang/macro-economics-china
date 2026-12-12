@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1d376c">
+<title>宏观经济学：中国视角｜第10讲互动教学工具箱 · 西藏大学课程网站</title>
+<style>
+:root{--ink:#1a2744;--ink2:#33436a;--muted:#6b7894;--line:#e3e8f2;--bg:#f4f6fb;--card:#fff;--accent:#2f5fd0;--accent2:#e8663c;--gold:#c8912a;--teal:#12877a;--purple:#6a4bb5;--red:#c9372c;--green:#1f8a4c;--shadow:0 6px 22px rgba(26,39,68,.09);--shadow2:0 12px 34px rgba(26,39,68,.14);--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:78px}body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}button,input,textarea{font:inherit}[hidden]{display:none!important}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid rgba(47,95,208,.35);outline-offset:2px}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#16264c 0%,#274a8e 55%,#2f5fd0 100%);color:#fff;padding:56px 0 86px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-140px;top:-160px;background:radial-gradient(circle,rgba(232,102,60,.35),transparent 68%)}.hero:before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;left:-120px;bottom:-180px;background:radial-gradient(circle,rgba(200,145,42,.25),transparent 68%)}.hero .wrap{position:relative;z-index:1}.badge{display:inline-block;font-size:13px;letter-spacing:1px;padding:6px 15px;border:1px solid rgba(255,255,255,.4);border-radius:30px;margin-bottom:18px;background:rgba(255,255,255,.08)}.hero h1{font-size:clamp(29px,5vw,45px);font-weight:800;letter-spacing:1px;line-height:1.25}.hero h1 .hl{color:#ffd98a}.hero .sub{font-size:16px;opacity:.93;margin-top:14px;max-width:900px}.hero .meta{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:24px;font-size:13.5px;opacity:.95}.hero .meta b{color:#ffd98a}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.nav .wrap{display:flex;gap:5px;overflow-x:auto;padding:9px 20px;scrollbar-width:thin}.nav a{flex:0 0 auto;font-size:13px;font-weight:650;color:var(--ink2);text-decoration:none;padding:7px 11px;border-radius:20px;white-space:nowrap;transition:.2s}.nav a:hover,.nav a:focus-visible{background:#eaf0ff;color:var(--accent)}.nav a .n{color:var(--accent2);margin-right:3px}
+section{padding:44px 0 5px}.sec-head{display:flex;align-items:flex-start;gap:15px;margin-bottom:22px}.sec-num{flex:0 0 auto;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#5b86e5);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800;box-shadow:var(--shadow)}.sec-head h2{font-size:clamp(20px,3vw,25px);line-height:1.35}.sec-head p{color:var(--muted);font-size:14px;margin-top:4px}.sec-head .tag{display:inline-block;font-size:12px;color:var(--accent2);background:#fff1ea;border-radius:12px;padding:2px 10px;margin-top:8px;font-weight:650}
+.ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:8px}.ov .c{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);border-top:4px solid var(--accent)}.ov .c:nth-child(2){border-color:var(--accent2)}.ov .c:nth-child(3){border-color:var(--teal)}.ov .c h3{font-size:16px;margin-bottom:7px}.ov .c p{font-size:13px;color:var(--muted)}.ov .c .k{font-size:11.5px;color:var(--accent);font-weight:750;margin-bottom:5px}
+.tool{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:24px;margin-bottom:18px;overflow:hidden}.tool-tip{display:flex;gap:10px;align-items:flex-start;background:#f0f5ff;border-left:4px solid var(--accent);border-radius:8px;padding:11px 14px;font-size:13px;color:var(--ink2);margin-bottom:18px}.tool-tip .ic{flex:0 0 auto;font-size:16px}.tool-tip b{color:var(--accent)}.note{font-size:12.5px;color:var(--muted);background:#f8f9fc;border:1px solid var(--line);border-radius:9px;padding:10px 12px;margin-top:14px}.warn{background:#fff7e9;border-color:#f1d9a7;color:#805b16}.good{background:#effaf4;border-color:#c9ead5;color:#21633c}.muted{color:var(--muted)}.small{font-size:12px}.strong{font-weight:800;color:var(--accent)}
+.btn,.small-btn{border:0;border-radius:9px;padding:9px 14px;background:var(--accent);color:#fff;font-size:13px;font-weight:700;transition:.18s}.btn:hover,.small-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}.btn.secondary,.small-btn.secondary{background:#edf2ff;color:var(--accent);border:1px solid #d5e0ff}.btn.ghost{background:#fff;color:var(--ink2);border:1px solid var(--line)}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}.choice-row{display:flex;gap:8px;flex-wrap:wrap}.choice{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;padding:8px 11px;font-size:12.5px;font-weight:650}.choice:hover{border-color:var(--accent)}.choice.correct{border-color:var(--green);background:#eafaf0;color:#176b3a}.choice.incorrect{border-color:var(--red);background:#fdeeed;color:#a3281f}.feedback{min-height:22px;font-size:12.5px;color:var(--muted);margin-top:8px}.reveal{display:none;margin-top:12px;padding:12px;background:#f5f8ff;border-radius:9px;font-size:13px;color:var(--ink2)}.reveal.show{display:block;animation:fade .25s}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.panel{border:1px solid var(--line);border-radius:13px;padding:16px;background:linear-gradient(160deg,#fff,#f8faff)}.panel h3{font-size:15px;margin-bottom:7px}.panel p{font-size:13px;color:var(--muted)}.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}.stat{background:#f7f9fd;border:1px solid var(--line);border-radius:11px;padding:13px}.stat .v{font-size:21px;font-weight:850;color:var(--accent);line-height:1.2}.stat .l{font-size:11.5px;color:var(--muted);margin-top:5px}.range-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;margin:12px 0}.range-row label{font-size:13px;font-weight:650}.range-row output{font-size:13px;color:var(--accent);font-weight:800;min-width:64px;text-align:right}.range-row input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--accent)}.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0}.flow span{border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:#fff;font-size:12.5px;font-weight:650}.flow b{color:var(--accent2)}.formula{font-family:Georgia,"Times New Roman",serif;font-size:19px;color:var(--accent);font-weight:700;margin:8px 0}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 10px}.tab{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:9px;padding:8px 12px;font-size:12.5px;font-weight:700}.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}.tab-panel{display:none}.tab-panel.active{display:block;animation:fade .25s}.svgbox{background:#fafbfe;border:1px solid var(--line);border-radius:12px;padding:8px}.svgbox svg{width:100%;height:auto;display:block}
+/* tool-specific */
+.fisher-box{background:linear-gradient(145deg,#f0f5ff,#e3ecff);border-radius:14px;padding:18px}.fisher-box .eq{font-family:Georgia,serif;font-size:20px;color:var(--accent);font-weight:700;text-align:center}
+.clue-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.clue-card{border:1px solid var(--line);border-radius:12px;padding:14px}.clue-card .sig{font-family:Georgia,serif;font-size:16px;color:var(--accent);font-weight:700}.clue-card h3{font-size:13.5px;margin:6px 0}.clue-card p{font-size:11.5px;color:var(--muted)}
+.effect-stage{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}.effect-bars{display:grid;gap:12px}
+.rate-stage{display:grid;grid-template-columns:1fr 1fr;gap:15px;align-items:center}.rate-visual .stat-grid{margin-top:10px}
+.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.level-card{border:1px solid var(--line);border-radius:12px;padding:14px}.level-card .lv{font-size:11px;color:var(--accent2);font-weight:800}.level-card h3{font-size:13.5px;margin:4px 0}.level-card p{font-size:11.5px;color:var(--muted)}
+.roadmap{display:grid;gap:9px}.road-step{border:1px solid var(--line);border-radius:11px;background:#fbfcff;padding:12px 14px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start}.road-step .no{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--accent2),var(--gold));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}.road-step b{font-size:13.5px}.road-step p{font-size:11.5px;color:var(--muted);margin-top:2px}
+.timeline{position:relative;padding-left:26px;margin-top:8px}.timeline:before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--accent2))}.tl-item{position:relative;margin-bottom:14px}.tl-item:before{content:"";position:absolute;left:-22px;top:6px;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid var(--accent)}.tl-item .yr{font-size:11.5px;color:var(--accent2);font-weight:800}.tl-item h3{font-size:13.5px;margin:2px 0}.tl-item p{font-size:11.5px;color:var(--muted)}
+.flow-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.flow-box{border:1px solid var(--line);border-radius:12px;padding:15px}.flow-box h3{font-size:14px}.flow-box .chain{font-size:12px;color:var(--ink2);line-height:2}
+.question-box{background:linear-gradient(145deg,#1c2e58,#315aa7);color:#fff;border-radius:14px;padding:22px}.question-box .qno{font-size:12px;color:#ffd98a;font-weight:750}.question-box .qtext{font-size:18px;font-weight:750;line-height:1.5;margin:9px 0}.question-box .hint{font-size:13px;color:rgba(255,255,255,.82);border-top:1px solid rgba(255,255,255,.2);padding-top:11px}.question-box .btn{background:#ffd98a;color:#24365e}.reflect-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.reflect-grid label{display:block;font-size:12px;font-weight:750;margin-bottom:6px}.reflect-grid textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;resize:vertical;color:var(--ink)}.output{white-space:pre-wrap;background:#f7f9fd;border:1px solid var(--line);border-radius:10px;padding:13px;margin-top:12px;font-size:13px;display:none}.output.show{display:block}
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.guide-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fff}.guide-card h3{font-size:14px;margin-bottom:7px}.guide-card p,.guide-card li{font-size:12px;color:var(--muted)}.guide-card ul{padding-left:18px}.guide-card li+li{margin-top:4px}footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 42px}#backTop{position:fixed;right:20px;bottom:22px;z-index:60;width:44px;height:44px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:20px;box-shadow:var(--shadow2);display:none}#backTop.show{display:block;animation:fade .2s}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){.grid3,.level-grid,.reflect-grid{grid-template-columns:1fr 1fr}.guide-grid{grid-template-columns:1fr}.clue-grid,.effect-stage,.rate-stage,.flow-grid{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{padding:0 14px}.hero{padding:42px 0 68px}.hero .sub{font-size:14px}.tool{padding:17px}.grid2,.grid3,.clue-grid,.effect-stage,.rate-stage,.level-grid,.flow-grid,.reflect-grid{grid-template-columns:1fr}.sec-head{gap:10px}.sec-num{width:40px;height:40px;font-size:16px}.nav .wrap{padding-left:14px;padding-right:14px}.question-box .qtext{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<style>
+/* ===== 全站统一顶栏（由 build_chapters.py 注入，不改动原有工具样式） ===== */
+.site-topbar{background:#0f1d3d;color:#fff;position:relative;z-index:60;border-bottom:3px solid #e8663c}
+.site-topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.site-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.site-logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#e8663c,#c8912a);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:0 0 auto;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.site-brand-txt{display:flex;flex-direction:column;line-height:1.25}
+.site-brand-txt b{font-size:14px;letter-spacing:.3px}
+.site-brand-txt small{font-size:11px;color:#9fb3d9}
+.site-topnav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.site-topnav a{font-size:12.5px;color:#d4e0f7;text-decoration:none;padding:6px 10px;border-radius:7px;transition:.18s;white-space:nowrap}
+.site-topnav a:hover{background:rgba(255,255,255,.13);color:#fff}
+.site-sep{width:1px;height:18px;background:rgba(255,255,255,.22);margin:0 4px}
+.site-lecture{font-size:12px;color:#ffd98a;font-weight:700;padding:5px 9px;background:rgba(255,217,138,.12);border-radius:7px;white-space:nowrap}
+.site-topnav a.disabled{opacity:.32;pointer-events:none}
+@media(max-width:680px){.site-brand-txt b{font-size:12.5px}.site-topnav{gap:3px}.site-topnav a{font-size:11.5px;padding:5px 7px}.site-sep{display:none}}
+</style>
+
+<style>:focus-visible{outline:3px solid #ce6816!important;outline-offset:3px}
+html{scroll-padding-top:74px;overflow-wrap:anywhere}
+section[id]{scroll-margin-top:6px}
+.site-topbar .wrap{padding-block:12px}
+.site-topnav a{font-size:14px}
+.site-topnav a:last-child{background:#ffffff20}
+#practice .tool{line-height:1.85}
+#practice p{margin:.8em 0}
+#practice h3{font-size:19px;color:#173663}
+.labColumns{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.labBox{background:#edf5f7;border-radius:14px;padding:20px;min-width:0}
+.labBox label{display:block;font-weight:bold}
+.labBox output{float:right;color:#075b58}
+.labBox input{width:100%;margin:13px 0 20px;accent-color:#096965}
+#outCase{font-size:32px;color:#075b58}
+.caseQ{border-top:1px solid #cbd6e1;padding:14px 0}
+.caseQ button,#labResetAll,#lessonDone,#saveNotes,#copyReflection,.endLinks a{font:inherit;font-weight:600;font-size:14px;border:1px solid #c1d0de;background:#fff;color:#163964;padding:9px 14px;border-radius:9px;cursor:pointer;margin:4px 5px 4px 0;white-space:normal}
+.caseQ button[aria-pressed=true],#lessonDone,.endLinks a:last-child{background:#105451;color:white}
+.answerCase,#copyMsg,#lessonMsg{color:#095956}
+#practice summary{cursor:pointer;font-weight:bold;color:#135998}
+.endLinks{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-block:26px}
+.endLinks a{text-decoration:none}
+#copyMsg{display:block;flex-basis:100%}
+#reflectionOutput{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:740px){.labColumns{grid-template-columns:1fr}.site-topnav a{padding:6px 5px;font-size:13px}.site-topnav{gap:5px}.site-topbar .wrap{gap:6px}.site-sep{display:none}.site-brand-txt small{display:none}.tool,.panel,.sec-head>div{min-width:0}.nav .wrap{scrollbar-width:thin}}
+@media print{.endLinks,#labResetAll,#copyReflection,#saveNotes,.site-topbar,nav.nav{display:none}}
+.boundaryQ{border-left:3px solid #0e776e;padding:12px 15px;margin-bottom:16px;background:#eef7f6;color:#154c50;font-size:15px;line-height:1.8}
+.boundaryQ summary{font-weight:650;cursor:pointer}
+.boundaryQ p{margin-top:8px}
+.evidence-card:not([data-window]){cursor:default}
+.caseExpand{cursor:pointer;min-width:0}
+.caseExpand:hover{box-shadow:inset 0 0 0 2px #25847b}
+.caseExpand .moreCase[hidden]{display:none!important}
+.caseExpand[aria-expanded=true]{height:auto;max-height:none}
+.caseToggle{font-size:13px;display:block;width:fit-content;margin:8px 0 4px;padding:3px 9px;color:#14544e;background:#e3f1ef;border-radius:6px;line-height:1.55}
+.moreCase{font-weight:400;line-height:1.85;font-size:15px;margin-top:8px}
+.road-step.caseExpand{flex-wrap:wrap}.road-step.caseExpand>div:nth-child(2){flex:1;min-width:120px}
+.steril-card .chain>div{margin:12px 0}
+@media print{.caseExpand .moreCase[hidden]{display:block!important}.caseToggle{display:none}}
+.quickCheck{background:#155951;border:none;border-radius:6px;color:white;font:inherit;margin-top:10px;cursor:pointer;padding:6px 13px}
+</style></head>
+<body>
+
+<div class="site-topbar" role="region" aria-label="全站导航">
+  <div class="wrap">
+    <a class="site-brand" href="../index.html" title="返回课程首页">
+      <span class="site-logo">宏</span>
+      <span class="site-brand-txt"><b>宏观经济学：中国视角</b><small>西藏大学 · 庞洪伟教授</small></span>
+    </a>
+    <nav class="site-topnav" aria-label="站点导航">
+      <a href="../index.html">课程首页</a>
+      <a href="../index.html#course-map">课程地图</a>
+      <span class="site-sep"></span>
+      <a class="site-prev" href="lecture-09.html">← 上一讲</a>
+      <span class="site-lecture">第 10 / 15 讲</span>
+      <a class="site-next" href="lecture-11.html">下一讲 →</a>
+    <a href="#practice">课后练习</a></nav>
+  </div>
+</div>
+
+<header class="hero"><div class="wrap">
+  <span class="badge">宏观经济学：中国视角 · 第10讲</span>
+  <h1>利率的决定与货币政策调控<br><span class="hl">互动教学工具箱</span></h1>
+  <p class="sub">利率不是央行“定”出来的，而是在一条有堵有漏的管道里“推”出来的。用传导路径这把钥匙，解开“放水降利率还是抬利率”“央行放水为何有时无效”两个破防问题，再走过伯南克四步路线图与中国十几年“堵与绕”的金融运行主线。</p>
+  <div class="meta"><span>🎯 <b>三大教学板块</b></span><span>🎮 <b>12个互动工具</b></span><span>⚖️ <b>两个破防问题</b></span><span>🌊 <b>堵与绕的主线</b></span></div>
+</div></header>
+<nav class="nav" aria-label="页面导航"><div class="wrap">
+<a href="#overview"><span class="n">◎</span>总览</a><a href="#t1"><span class="n">1</span>费雪方程</a><a href="#t2"><span class="n">2</span>三条线索</a><a href="#t3"><span class="n">3</span>放水悖论</a><a href="#t4"><span class="n">4</span>非对称性</a><a href="#t5"><span class="n">5</span>谁定利率</a><a href="#t6"><span class="n">6</span>分析框架</a><a href="#t7"><span class="n">7</span>全球利率</a><a href="#t8"><span class="n">8</span>中国利率</a><a href="#t9"><span class="n">9</span>伯南克路线</a><a href="#t10"><span class="n">10</span>美国实践</a><a href="#t11"><span class="n">11</span>堵与绕</a><a href="#t12"><span class="n">12</span>历史主线</a><a href="#questions">讨论题</a><a href="#reflection">课堂反思</a><a href="#practice">课后练习</a><a href="#guide">教师指南</a>
+</div></nav>
+
+<section id="overview"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">◎</div><div><h2>本讲定位与互动工具总览</h2><p>议程三件事：准备知识、利率的决定、货币政策（常规与非常规）。主线只有一条：中国的储蓄太多、钱要找地方去，监管一直堵、钱一直绕。</p><span class="tag">教学主线：破防问题 → 利率决定 → 非常规政策 → 中国金融运行</span></div></div>
+ <div class="ov">
+  <div class="c"><div class="k">板块一 · 破防</div><h3>利率与货币的两个悖论</h3><p>利率究竟谁说了算？央行放水究竟压低还是推高利率？答案取决于传导路径状态与主导效应。</p></div>
+  <div class="c"><div class="k">板块二 · 政策</div><h3>常规与非常规货币政策</h3><p>利率三层分析框架；伯南克反通缩四步路线图；美国QE与非常规实践。</p></div>
+  <div class="c"><div class="k">板块三 · 中国</div><h3>堵与绕的金融运行主线</h3><p>高储蓄→放贷冲动→监管堵水→金融乱象：四万亿、钱荒、股灾、债市杠杆、LPR改革与去杠杆。</p></div>
+ </div>
+ <div class="note"><b>材料使用说明：</b>本工具箱依据第10讲课件《利率的决定与货币政策调控》（PPT共36页）与第10讲讲义《货币政策传导路径视角下的货币金融运行》制作，并吸收第6讲讲义（国际货币体系）、第7讲讲义（货币创造）、第8讲讲义（通胀与财政货币）、第9讲讲义（传导路径框架）、第11讲讲义（开放经济中的货币，作为汇率与资本流动的延伸视角）。课件覆盖费雪方程、通胀与CPI、货币非对称性、三条理论线索、利率分析框架、全球与中国利率、马拉多纳理论与伯南克路线图；两个破防问题的供需分析与中国金融运行历史主线来自讲义。</div>
+ <div class="note warn"><b>立场与口径提醒：</b>四万亿“功大于过”、去杠杆评价、股灾与债市判断、“降息效果有限、需财政宽松”、债务杠杆vs杠杆交易等均为讲者立场或判断，课堂宜呈现理由与反驳。所有数字（准备金、社融占比、城投ROA、房价收入比等）为材料引用的特定年份历史数据，勿作当前实时数据引用。第11讲讲义主体（汇率、不可能三角、8·11汇改）属于后续讲次，本工具箱仅作延伸提示。</div>
+</div></section>
+
+<section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>费雪方程 · 两种储蓄方式的套利</h2><p>对应课件第4页：1+R=(1+r)(1+π)，两种储蓄方式回报率相等时达到均衡。</p><span class="tag">动手算：银行储蓄 vs 实物储蓄</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>100元存银行，名义回报是名义利率R；100元买稻谷，一年后数量按真实利率r增长、价格按通胀π上涨，名义回报是r加π。若两者不等，储蓄者会调整，套利使其相等——这就是费雪方程。</div></div>
+ <div class="fisher-box"><div class="eq">1 + R = (1 + r)(1 + π)　≈　R = r + π</div></div>
+ <div class="grid2" style="margin-top:14px"><div class="panel"><h3>① 存银行</h3><p>名义利率20%：100元→120元，名义回报20%。</p></div><div class="panel"><h3>② 买稻谷</h3><p>真实回报20%（100斤→120斤）、通胀10%（1元→1.1元）：120斤×1.1=132元，名义回报32%。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：若实物储蓄回报32%高于银行20%，储蓄者会怎么做？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-fisher10="keep">继续存银行</button><button class="choice" type="button" data-fisher10="shift">增加实物储蓄、减少银行储蓄，直到回报相等</button></div><div class="feedback" id="fisher10Feedback" aria-live="polite"></div></div>
+ <div class="note">通胀是物价普遍上涨，相对价格变化不是通胀（2019年猪价飙升是猪肉相对价格上涨，不是真正意义的通胀）。长期看，货币总量增速与通胀幅度正相关。</div>
+</div></div></section>
+
+<section id="t2"><div class="wrap"><div class="sec-head"><div class="sec-num">2</div><div><h2>利率决定三条线索 · 流动性、费雪、厂商最优</h2><p>对应课件第11—12页：三条理论线索，以及其中的两个问题。</p><span class="tag">哪个效应主导，决定同样的放水效果相反</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>三条线索：流动性效应（ΔM↑→R↓）、费雪效应（R=r+πᵉ，投放货币推升名义利率）、厂商最优（r=f′(k)，真实利率=资本边际回报率）。课件明确不推荐IS-LM等特设模型——缺乏微观基础，阻碍思考向更基本力量深入。</div></div>
+ <div class="clue-grid"><div class="clue-card"><div class="sig">ΔM↑ ⇒ R↓</div><h3>流动性效应</h3><p>央行投放货币，资金更便宜，名义利率下降。对应基础货币、操作目标、金融市场。</p></div><div class="clue-card"><div class="sig">R = r + πᵉ</div><h3>费雪效应</h3><p>更多货币带来更高通胀预期，名义利率上升。对应广义货币、中介目标、实体购买力。</p></div><div class="clue-card"><div class="sig">r = f′(k)</div><h3>厂商最优</h3><p>真实利率=资本边际回报率。厂商能接受的真实利率由实体投资回报决定。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：流动性效应与费雪效应方向相反，是否矛盾？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-clue="yes">矛盾，必有一个是错的</button><button class="choice" type="button" data-clue="no">不矛盾，说的是两种货币、取决于传导状态</button></div><div class="feedback" id="clueFeedback" aria-live="polite"></div></div>
+ <div class="note warn"><b>方法论：</b>讲者反对用IS-LM等特设（ad hoc）模型理解宏观——任意假设缺乏微观基础、阻碍深入。理性预期革命要求从微观主体理性最优化出发，以“不变的理性”为理论地基。真正理解宏观，要自己造工具，而不是套用现成模型。</div>
+</div></div></section>
+
+<section id="t3"><div class="wrap"><div class="sec-head"><div class="sec-num">3</div><div><h2>放水悖论 · 压低还是推高利率，取决于传导是否顺畅</h2><p>对应课件第13页与讲义：传导顺畅时费雪效应主导，受阻时流动性效应主导。</p><span class="tag">拖动传导顺畅度，看主导效应切换</span></div></div>
+<div class="tool"><details class="boundaryQ"><summary>辨析　降息后市场利率反而上升，能直接说政策无效吗？</summary><p>先比较相同期限和风险等级的利率，再区分短期流动性效应与较长期的增长、通胀预期。滑杆上的分界点只用于课堂演示。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>央行投放货币后，若基础货币立即带来广义货币派生、实体名义需求扩张、通胀上升，费雪效应主导→名义利率上升；若派生受阻、流动性堆积金融市场，流动性效应主导→名义利率下降。货币传导需要时间，短期或许看到流动性效应，最终体现为更高通胀。</div></div>
+ <div class="effect-stage"><div><div class="range-row"><label for="smooth10">货币传导顺畅度</label><output id="smooth10Out">中</output><input id="smooth10" type="range" min="0" max="100" step="5" value="50"></div><p class="small muted">拖动看哪个效应主导、名义利率往哪走：</p><div class="stat-grid"><div class="stat"><div class="v" id="dominant10">—</div><div class="l">主导效应</div></div><div class="stat"><div class="v" id="rateDir10">—</div><div class="l">名义利率方向</div></div></div></div>
+ <div class="effect-bars"><div class="panel"><h3>传导顺畅 → 费雪效应</h3><p>基础货币→广义货币派生→名义总需求扩张→通胀(预期)↑→名义利率↑。</p></div><div class="panel"><h3>传导受阻 → 流动性效应</h3><p>基础货币堆积金融体系、派生有限→资金供给>需求→名义利率↓。</p></div></div></div>
+ <div class="note warn"><b>两个真实例子：</b>美联储QE1—QE3期间，增持长期国债与十年期收益率<b>正相关</b>（买债时收益率上升，费雪效应主导）；2018年后尤其疫情期间变为<b>负相关</b>（流动性效应主导）。中国挖掘机产量长期领先国债收益率，近年出现背离——讲者认为背后同样是传导路径状态变化。领先指标失效时，先问“传导机制是不是变了”。</div>
+</div></div></section>
+
+<section id="t4"><div class="wrap"><div class="sec-head"><div class="sec-num">4</div><div><h2>货币政策非对称性 · 收总能收，放未必能放</h2><p>对应课件第8—9页：货币政策像缰绳，能勒住马，未必能推动马跑。</p><span class="tag">判断：为什么“收”比“放”容易</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>央行（商行）作为债权人，贷款到期总能收回——要收货币总收得回；但要放贷还得看有没有贷款需求，未必放得出去。商行不愿向央行借钱、企业居民没有贷款需求，投放就受阻——这是传导通常受阻的地方。</div></div>
+ <div class="grid2"><div class="panel"><h3>✅ 收货币：总能收回</h3><p>债权到期即可收回；央行投放基础货币期限一般较短，保证想收时能收回。</p></div><div class="panel"><h3>❓ 放货币：未必放得出</h3><p>需商行愿意借、企业居民有贷款需求。任一环节没有借钱欲望，扩张就受阻。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：货币政策传导是否畅通，最终取决于什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-asym="cb">取决于央行投放多少基础货币</button><button class="choice" type="button" data-asym="borrow">取决于商业银行和企业居民是否有借钱欲望</button></div><div class="feedback" id="asymFeedback" aria-live="polite"></div></div>
+ <div class="note">央行投放货币的意图能否实现，取决于传导路径是否畅通；而畅通与否取决于各主体行为——这呼应第9讲“货币传导依赖每个主体的逐利动机”。</div>
+</div></div></section>
+
+<section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>利率究竟谁定？· 央行能定价，定不住值</h2><p>对应课件第15—17页与讲义：实体决定真实利率，也决定名义利率。</p><span class="tag">舵手与河道：逆着河道打方向，船只会打转</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>真实利率是储蓄的价格、投资的成本，由储蓄与投资平衡决定；真实货币存量也由实体决定。央行若把名义利率持续压在实体投资回报率之下，贷款需求上升→基础货币需求上升→为维持低利率加大投放→通胀预期上行→名义回报率更高→更强贷款需求……货币供给和通胀走向失控。反之则通缩失控。</div></div>
+ <div class="flow"><span>央行压低名义利率</span><b>→</b><span>贷款需求↑</span><b>→</b><span>基础货币需求↑</span><b>→</b><span>央行加大投放</span><b>→</b><span>通胀预期↑</span><b>→</b><span>名义回报率↑·循环</span></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：央行的利率政策受制于什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-who10="free">央行可随意设定名义利率</button><button class="choice" type="button" data-who10="entity">必须契合实体经济名义投资回报率（内生于实体）</button></div><div class="feedback" id="who10Feedback" aria-live="polite"></div></div>
+ <div class="note good">分层答案：名义利率由金融市场决定，央行对短端有很强影响力；但金融体系内生于实体经济，归根结底实体决定真实利率与名义利率。央行像舵手能定船头方向，水流方向却由河道决定——逆着河道硬打方向，船只会打转。</div>
+</div></div></section>
+
+<section id="t6"><div class="wrap"><div class="sec-head"><div class="sec-num">6</div><div><h2>利率三层分析框架 · 长、中、短</h2><p>对应课件第18页：长期看结构、中期看融资需求、短期看货币政策与传导状态。</p><span class="tag">判断：某期限的主导因素</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>长期——储蓄与投资的平衡（决定于经济结构）；中期——实体经济融资需求强弱（决定于经济增长）；短期——央行货币政策与传导路径状态（决定于货币政策思路与金融市场状态）。</div></div>
+ <div class="level-grid"><div class="level-card"><div class="lv">长期</div><h3>储蓄—投资平衡</h3><p>决定于经济结构。全球储蓄过剩给全球带来低利率压力。</p></div><div class="level-card"><div class="lv">中期</div><h3>融资需求强弱</h3><p>决定于经济增长。经济增速决定贷款需求强度。</p></div><div class="level-card"><div class="lv">短期</div><h3>货币政策与传导</h3><p>央行政策 + 传导路径状态。短期对金融市场有重大影响。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：“十年期国债收益率长期下行”主要应从哪一层理解？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-frame="short">短期央行操作</button><button class="choice" type="button" data-frame="long">长期储蓄—投资平衡（经济结构）</button></div><div class="feedback" id="frameFeedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t7"><div class="wrap"><div class="sec-head"><div class="sec-num">7</div><div><h2>全球利率 · 储蓄过剩与“挖掘机”的神奇联系</h2><p>对应课件第19—22页：全球储蓄过剩压低利率，中国投资强度影响全球平衡。</p><span class="tag">理论联系实际：挖掘机产量与美国国债收益率</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>全球利率最根本的决定力量是全球储蓄与投资的平衡；后危机时代储蓄过剩带来低利率压力。中国高储蓄是全球储蓄过剩重要原因；世界总投资约1/4来自中国。中国是投资拉动型经济，地产和基建约占投资一半，开工先挖坑、挖坑先要挖掘机——于是挖掘机产量与美债收益率出现“神奇”联系。</div></div>
+ <div class="stat-grid"><div class="stat"><div class="v">≈1/4</div><div class="l">世界总投资来自中国</div></div><div class="stat"><div class="v">≈1/2</div><div class="l">地产+基建占中国投资</div></div><div class="stat"><div class="v">领先</div><div class="l">挖掘机产量 vs 十年期国债收益率</div></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：挖掘机产量长期领先国债收益率，根本原因是什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-excav="coin">纯属巧合</button><button class="choice" type="button" data-excav="invest">投资拉动型经济：挖坑先要挖掘机，投资决定融资需求与利率</button></div><div class="feedback" id="excavFeedback" aria-live="polite"></div></div>
+ <div class="note warn"><b>重要提醒：</b>近年来挖掘机产量与国债收益率出现明显背离，讲者认为根源是“融资利率敏感性缺失”（见工具12）。一个长期有效的领先指标突然失效，应先问“传导机制是不是变了”，而不是说“这次不一样”。</div>
+</div></div></section>
+
+<section id="t8"><div class="wrap"><div class="sec-head"><div class="sec-num">8</div><div><h2>中国利率 · 增速起伏决定利率变化</h2><p>对应课件第23—25页：经济增速决定贷款需求强度，贷款需求拐点预示利率拐点。</p><span class="tag">中期视角：融资需求</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>中国经济增速的起伏基本决定中国利率的变化；经济增速很大程度决定贷款需求强度，而贷款需求强度的拐点往往预示利率拐点。短期内，央行对短端利率的调控对金融市场有重大影响。</div></div>
+ <div class="rate-stage"><div><div class="range-row"><label for="growth10">经济增长强弱（示意）</label><output id="growth10Out">中</output><input id="growth10" type="range" min="0" max="100" step="5" value="50"></div><p class="small muted">拖动观察贷款需求强度与利率方向：</p><div class="stat-grid"><div class="stat"><div class="v" id="demand10">—</div><div class="l">贷款需求强度</div></div><div class="stat"><div class="v" id="rateTrend10">—</div><div class="l">利率方向</div></div></div></div>
+ <div class="panel"><h3>逻辑链</h3><p>经济增速↑ → 企业投资意愿↑ → 贷款需求↑ → 资金需求曲线外移 → 利率↑。增速的拐点，往往就是贷款需求与利率的拐点。</p><div class="note good" style="margin-top:8px">短期看央行调控，中期看融资需求，长期看经济结构——三个层次不矛盾，是不同时间尺度。</div></div></div>
+</div></div></section>
+
+<section id="t9"><div class="wrap"><div class="sec-head"><div class="sec-num">9</div><div><h2>伯南克四步路线图 · 不断跳过传导堵点</h2><p>对应课件第32页与讲义：非常规货币政策的实质是让落脚点靠近实体。</p><span class="tag">点击步骤看逻辑</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>当传统政策失效（总需求低迷、通缩压力），按路线图进入非常规领域：①短端利率降到0；②买长期国债压低长端；③买风险资产压缩风险溢价；④财政赤字货币化（直升机撒钱）。实质是不断跳过传导堵点，政策落脚点越来越靠近实体经济。</div></div>
+ <div class="roadmap"><div class="road-step"><div class="no">1</div><div><b>短端利率降到零</b><p>正常情况下期限套利带动长端无风险利率下降。零下限是起点。</p></div></div><div class="road-step"><div class="no">2</div><div><b>量化宽松（QE）：买长期国债</b><p>直接压低长期无风险利率，绕开短端传导。</p></div></div><div class="road-step"><div class="no">3</div><div><b>买风险资产</b><p>美联储买MBS压按揭利率，日本央行买股票ETF压股市风险溢价。</p></div></div><div class="road-step"><div class="no">4</div><div><b>财政赤字货币化（直升机撒钱）</b><p>终极手段：财政大规模扩张、央行货币化赤字。伯南克因此得名“Helicopter Ben”。</p></div></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：“央行印钱给财政花”与“财政向央行透支”的区别在哪？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-dominance="same">没区别，都是印钱</button><button class="choice" type="button" data-dominance="diff">主导权不同：前者央行定节奏，后者财政定额度</button></div><div class="feedback" id="dominanceFeedback" aria-live="polite"></div></div>
+ <div class="note">中国1995年《人民银行法》之前是财政主导（赤字可向央行透支、货币常失控），之后进入货币主导（央行独立、不得对财政透支）。伯南克第四步把财政当货币政策工具用，是新趋势；费舍尔提出常备紧急财政便利（SEFF）——央行告诉财政部何时花、花多少，钱由央行印，相当于央行主导的赤字货币化。</div>
+ <div class="note warn"><b>延伸（第11讲讲义）：</b>开放经济中，汇率、资本流动、货币政策独立性三者需取舍（不可能三角）；资本账户开放是连续谱而非开关。门一开，国内政策的空间就受汇率与资本流动约束——这是理解后续人民币汇率与8·11汇改的钥匙。</div>
+</div></div></section>
+
+<section id="t10"><div class="wrap"><div class="sec-head"><div class="sec-num">10</div><div><h2>美国实践 · 准备金暴增、QE反转、回购养券</h2><p>对应课件第27—31页与讲义：利率走廊、马拉多纳理论、次贷危机三环节。</p><span class="tag">同一个买债动作，为何两次方向相反？</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>美联储用利率走廊保证联邦基金利率在目标区间；货币政策是调控预期的艺术（马拉多纳理论）；调控短端利率通过期限套利传导到各期限各类利率，并影响信用扩张；联邦基金利率遵循泰勒规则（内生于经济）。次贷危机后准备金暴增、QE与长端利率关系反转、回购养券加杠杆，对应传导三环节。</div></div>
+ <div class="grid2"><div class="panel"><h3>利率走廊</h3><p>存款便利利率（地板）+贷款便利利率（天花板），通过再融资利率引导市场利率。欧债危机后资金趴在存款便利账户，市场利率收敛到地板，走廊传导受阻。</p></div><div class="panel"><h3>为什么对准备金付息？</h3><p>准备金先因避险激增；若不付息会压低市场短端利率、使联邦基金利率目标失效。价量关系显示准备金余额与利率负相关，供给方（商行）主导。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：同一个“买国债”动作，QE1—QE3推高收益率、疫情后压低收益率，为什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-qe="same">操作相同，效果必然相同</button><button class="choice" type="button" data-qe="effect">主导效应变了：前者费雪效应、后者流动性效应</button></div><div class="feedback" id="qeFeedback" aria-live="polite"></div></div>
+ <div class="reveal" id="maradona10Reveal">默文金“利率的马拉多纳理论”（2005）：1986年马拉多纳两球——第一球“上帝之手”，出其不意、违规逃脱，像央行古老的“神秘操作”（mystery and mystique）；第二球连过五人几乎跑直线，因为防守队员按对他下一步的预期反应，他利用预期突破。货币政策同理：市场利率根据对央行下一步行动的预期定价。回购养券则用100元买国债、抵押回购借入90多元再买，循环加杠杆，收益是长债收益率、成本是隔夜回购利率——把短端与长端、无风险与风险利率连起来，每次加息降息沿链条传到实体。</div>
+ <div style="text-align:center;margin-top:12px"><button class="btn secondary" type="button" id="revealMaradona10">展开马拉多纳理论与回购养券</button></div>
+</div></div></section>
+
+<section id="t11"><div class="wrap"><div class="sec-head"><div class="sec-num">11</div><div><h2>堵与绕 · 高储蓄、放贷冲动与金融乱象</h2><p>对应讲义第四部分：市场无形之手与监管有形之手的持续博弈。</p><span class="tag">水漫金山：堵一个口子，多出三个新口子</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>中国是高储蓄经济体，M2/GDP上升反映储蓄以存款形式累积，不是超发。实体储蓄过剩→银行有很强放贷能力与意愿→资金势能流向地产基建。监管为防风险抑泡沫堵资金，势能仍在，钱就绕道形成新渠道，堵不胜堵，形成“水漫金山”的金融乱象。</div></div>
+ <div class="flow-grid"><div class="flow-box"><h3>市场无形之手（放）</h3><div class="chain">实体储蓄过剩<br><b>↓</b>银行放贷冲动<br><b>↓</b>资金势能流向地产基建<br><b>↓</b>绕过监管找出口</div></div><div class="flow-box"><h3>监管有形之手（堵）</h3><div class="chain">防地方债务风险<br><b>↓</b>抑地产泡沫<br><b>↓</b>堵城投与地产融资<br><b>↓</b>钱绕道→票据/影子/两融/回购</div></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：过去十余年中国金融运行的核心逻辑是什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-game="isolated">一系列孤立的金融事件</button><button class="choice" type="button" data-game="game">同一股资金势能与监管持续博弈的不同出口</button></div><div class="feedback" id="gameFeedback" aria-live="polite"></div></div>
+ <div class="note good">大米模型揭示：“贷款创造存款”的表象背后，是真实储蓄在先、银行放贷在后。储蓄者要卖出大量大米（通缩压力），银行为稳物价必须创造足够货币让投资者借钱买米。这正是高储蓄经济体放贷冲动的根源。</div>
+</div></div></section>
+
+<section id="t12"><div class="wrap"><div class="sec-head"><div class="sec-num">12</div><div><h2>中国金融运行历史主线 · 堵与绕的十年</h2><p>对应讲义：四万亿、钱荒、股灾、债市杠杆、LPR改革、去杠杆、地产与硅谷银行风险。</p><span class="tag">点击时间线节点看“堵”在哪、“绕”到哪</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>把过去十几年的事件按时间排一遍，它们不是孤立的事，而是同一股力量在不同出口的冲撞。每个事件都是“堵”与“绕”的一次交锋——看堵在哪、钱绕到哪，就理解了金融运行的形状。</div></div>
+ <div class="timeline" id="tl10"></div>
+ <div class="hypothesis" style="margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：2021年后利率大幅下降、按揭增速反而下降，说明什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-sensitive="rate">降息不够，继续降</button><button class="choice" type="button" data-sensitive="credit">地产融资利率敏感性缺失（怕烂尾、银行不敢给）</button></div><div class="feedback" id="sensitiveFeedback" aria-live="polite"></div></div>
+ <div class="note warn"><b>核心结论（讲者主张）：</b>债务杠杆与杠杆交易不是一回事——中国债务风险没想象中高，真正要警惕的是股债市场杠杆交易逆转；也不应激烈压缩国内债务，因为储蓄过剩经济体需要把储蓄投到项目里。2024年融资利率敏感性缺失蔓延全社会，讲者主张真正需要的是财政大规模宽松。以上为讲者立场，课堂宜呈现理由与反驳。</div>
+</div></div></section>
+
+<section id="questions"><div class="wrap"><div class="sec-head"><div class="sec-num">?</div><div><h2>课堂讨论题抽题器 · 机制、立场与实践</h2><p>依据讲义配套讨论题改编，一轮不重复。</p><span class="tag">第12题最值得写短文：画“储蓄—银行—监管—出口”流程图</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>抽题后给1分钟独立思考，按“观点—机制—证据—边界”四步回答。涉及事件的题先画“堵在哪、绕到哪”的图。</div></div>
+ <div class="question-box"><div class="qno" id="questionNo">本轮尚未抽题</div><div class="qtext" id="questionText">点击下方按钮，抽取一道第10讲讨论题。</div><div class="hint" id="questionHint">抽题后将显示思考线索，不直接给出标准答案。</div></div>
+ <div class="choice-row" style="margin-top:14px"><button class="btn" type="button" id="drawQuestion">🎲 抽一道题</button><button class="btn secondary" type="button" id="shuffleQuestions">重新洗牌</button></div><div class="feedback" id="questionStatus" aria-live="polite">本轮共12题，抽过的题目不会重复。</div>
+</div></div></section>
+
+<section id="reflection"><div class="wrap"><div class="sec-head"><div class="sec-num">✍</div><div><h2>课堂反思 · 你先问机制，还是先说“这次不一样”？</h2><p>对应讲义方法论：领先指标失效时，先问传导机制是不是变了；从微观主体最优化出发，自己造工具。</p><span class="tag">三句话完成学习闭环</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>本讲最值得反思的两点——“央行能定价、定不住值”与“堵与绕的博弈”。遇到任何金融现象，先画资金流向图，标出堵点与出口，再下判断。</div></div>
+ <div class="reflect-grid"><div><label for="beforeText">1. 我原来认为……</label><textarea id="beforeText" placeholder="写下课前对“放水降利率”“去杠杆”的直觉"></textarea></div><div><label for="afterText">2. 今天我发现……</label><textarea id="afterText" placeholder="写下被修正的认识或新学到的机制"></textarea></div><div><label for="evidenceText">3. 我还想追问的是……</label><textarea id="evidenceText" placeholder="写下需要核对的数据、证据或不同立场"></textarea></div></div><div class="choice-row" style="margin-top:12px"><button class="btn" type="button" id="makeReflection">生成反思摘要</button><button id="copyReflection" type="button">复制摘要</button><button id="saveNotes" type="button">下载摘要</button><button class="btn ghost" type="button" id="clearReflection">清空</button></div><span id="copyMsg" role="status"></span><div class="output" id="reflectionOutput" aria-live="polite"></div>
+</div></div></section>
+
+<section id="practice" data-n="10"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">练</div><div><h2>政策利率下降，企业实际融资成本为何可能上升？</h2><p>课后拓展 · 费雪方程、LPR、风险溢价</p></div></div>
+ <div class="tool"><div class="labColumns"><div><h3>从案例到模型</h3><p>某制造企业续贷时，市场参考利率下降，但抵押品价值也下降了。银行提高风险加点，企业对未来产品价格的预期同时转弱。</p><p>从政策利率到货币市场利率，再到银行资金成本和贷款报价，每一步都可能变化。区分贷款市场报价利率、合同加点和最终执行利率。</p><p>贷款名义年利率已包含加点。采用确定性预期下的费雪关系，用预期价格变化折算一年后偿付款的购买力。</p></div>
+ <div class="labBox"><label for="caseX">名义年利率（%）<output id="xVal"></output></label><input type="range" id="caseX" min="0" max="12" value="4" step="0.1"><label for="caseY">预期通胀率（%）<output id="yVal"></output></label><input type="range" id="caseY" min="-5" max="10" value="2" step="0.1"><div aria-live="polite">事前实际利率<br><b id="outCase"></b> %</div><div>(1 + i) ÷ (1 + 预期通胀率) − 1</div><small>模拟数据，仅用于比较情景。结果最多保留两位小数。</small></div></div>
+ <h3>检验你的判断</h3><div class="caseQ"><b>名义贷款利率下降时，事前实际利率一定下降。</b><br><button data-ok="0" aria-pressed="false">正确</button><button data-ok="1" aria-pressed="false">错误</button><p class="answerCase" aria-live="polite" hidden><strong></strong>预期通胀下降幅度足够大时，实际利率反而会上升。</p></div><div class="caseQ"><b>合同约定LPR加80个基点，重定价时LPR为3%。执行利率是多少？</b><br><button data-ok="0" aria-pressed="false">3.08%</button><button data-ok="1" aria-pressed="false">3.8%</button><p class="answerCase" aria-live="polite" hidden><strong></strong>100个基点等于1个百分点。</p></div>
+ <details><summary>课堂追问 · 若名义利率从4%降至3%，预期通胀率从2%降至0%，实际成本怎样变化？</summary><p>约从1.96%上升至3%。比较贷款期限相同、费用一致的合同。</p></details><p>查证线索　中国人民银行《中国货币政策执行报告》与全国银行间同业拆借中心LPR公告。</p>
+ <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
+ <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section>
+<section id="guide"><div class="wrap"><div class="sec-head"><div class="sec-num">教</div><div><h2>教师使用指南 · 材料对应与授课提醒</h2><p>工具箱不替代课件和讲义，而是把关键概念转化为可操作的课堂任务。</p></div></div>
+<div class="tool"><div class="guide-grid">
+ <div class="guide-card"><h3>建议课堂使用顺序</h3><ul><li>破防：费雪方程、三条线索、放水悖论、非对称性、谁定利率。</li><li>框架：利率三层、全球利率、中国利率。</li><li>政策：伯南克路线图、美国实践。</li><li>中国主线：堵与绕、历史时间线。</li><li>收尾：抽题器与三句话反思。</li></ul></div>
+ <div class="guide-card"><h3>课件PPT页码对应（共36页）</h3><ul><li>第3—9页：利率定义、费雪方程、通胀与CPI、货币非对称性。</li><li>第11—18页：三条线索、两个问题、利率分析框架。</li><li>第19—25页：全球利率、储蓄过剩、挖掘机与中国利率。</li><li>第27—31页：利率走廊、马拉多纳理论、泰勒法则。</li><li>第32—36页：伯南克路线图与次贷危机后的传导阻塞。</li></ul></div>
+ <div class="guide-card"><h3>来自六份讲义</h3><ul><li>第6讲：国际货币体系、过度特权（本讲工具9延伸）。</li><li>第7讲：货币创造、货币即记忆、M2/GDP辨误。</li><li>第8讲：通胀、结构性通胀、财政主导与恶性通胀。</li><li>第9讲：传导四层级、利率决定、超预期、动态不一致。</li><li>第10讲：两个破防问题、伯南克路线图、中国金融运行主线（主体）。</li><li>第11讲：开放经济货币、不可能三角（延伸，属后续讲次）。</li></ul></div>
+ <div class="guide-card"><h3>授课前须注意</h3><ul><li>两个效应、谁主导，是整讲总开关——务必让学生先理解传导路径状态。</li><li>四万亿功过、去杠杆评价、股灾债市判断、“需财政宽松”等为讲者立场，呈现理由与反驳。</li><li>债务杠杆与杠杆交易要分清；第11讲汇率内容属后续讲次，仅作延伸提示。</li><li>所有数字为特定年份历史数据，标明年份；工具1费雪算例为课堂示意。</li></ul></div>
+</div>
+<div class="note warn"><b>数据使用原则：</b>工具箱保留原始材料中的历史数据与讲者估算，不擅自把不同年份、不同口径的数据拼接。若用于公开课件、论文或政策报告，应回到Wind（万得）、IMF、CEIC等原始来源复核。</div>
+<div class="note"><b>运行说明：</b>本工具箱为单文件HTML，无需联网、无需安装插件。下载后用Chrome、Edge等现代浏览器打开即可。刷新页面可恢复初始状态；模拟器与课堂输入均在当前页面内运行，不会上传或保存学生输入。</div>
+</div></div></section>
+<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="lecture-09.html">← 上一讲</a><a href="#reflection">课堂反思</a><a href="lecture-11.html">下一讲 →</a></div><footer><div class="wrap">西藏大学《宏观经济学：中国视角》· 第10讲互动教学工具箱｜教学辅助材料，概念和数据以正式课件、讲义及可核验来源为准</div></footer>
+<button id="backTop" type="button" aria-label="返回顶部">↑</button>
+
+<script>
+'use strict';
+const $ = (s,root=document)=>root.querySelector(s);
+const $$ = (s,root=document)=>Array.from(root.querySelectorAll(s));
+const setText=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=String(value)};
+
+/* Tool 1: Fisher */
+$$('[data-fisher10]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-fisher10]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.fisher10==='shift';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('fisher10Feedback',ok?'正确。实物储蓄回报32%>银行20%，储蓄者会增加实物储蓄、减少银行储蓄，套利使两者回报趋于相等——费雪方程由此成立。':'再想想：回报不等就有套利空间，储蓄者会调整，直到两种储蓄方式名义回报相等。');
+}));
+
+/* Tool 2: three clues */
+$$('[data-clue]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-clue]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.clue==='no';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('clueFeedback',ok?'正确。流动性效应说的是基础货币（金融市场），费雪效应说的是广义货币（实体购买力），方向相反但不矛盾，哪个主导取决于传导状态。':'再想想：两个效应说的是两种“货币”、对应不同目标，不矛盾。');
+}));
+
+/* Tool 3: liquidity vs Fisher simulator */
+const smooth10=$('#smooth10');
+function updateEffect(){const s=Number(smooth10.value);setText('smooth10Out',s<35?'受阻':s<70?'中':'顺畅');const fisher=s>=50;setText('dominant10',fisher?'费雪效应':'流动性效应');setText('rateDir10',fisher?'名义利率↑':'名义利率↓');}
+smooth10.addEventListener('input',updateEffect);updateEffect();
+
+/* Tool 4: asymmetry */
+$$('[data-asym]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-asym]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.asym==='borrow';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('asymFeedback',ok?'正确。收总能收（债权到期），放未必能放——取决于商行与企业居民有无借钱欲望。':'再想想：货币政策像缰绳，能勒住马，未必能推动马跑。');
+}));
+
+/* Tool 5: who determines rate */
+$$('[data-who10]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-who10]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.who10==='entity';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('who10Feedback',ok?'正确。金融体系内生于实体，央行必须让名义利率契合实体名义投资回报率，否则通胀失控——能定价，定不住值。':'再想想：央行像舵手能定船头方向，但水流方向由河道（实体经济）决定。');
+}));
+
+/* Tool 6: three-level framework */
+$$('[data-frame]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-frame]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.frame==='long';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('frameFeedback',ok?'正确。长期利率由储蓄—投资平衡、即经济结构决定；短期才是货币政策。':'再想想：长中短三层——长期看结构、中期看融资需求、短期看货币政策。');
+}));
+
+/* Tool 7: excavator */
+$$('[data-excav]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-excav]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.excav==='invest';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('excavFeedback',ok?'正确。投资拉动型经济里开工先挖坑、挖坑先要挖掘机，投资强度决定融资需求与利率——这是真实机制，不是巧合。':'再想想：中国是投资拉动型经济，挖掘机是投资的先行指标，投资决定融资需求与利率。');
+}));
+
+/* Tool 8: China rate */
+const growth10=$('#growth10');
+function updateChinaRate(){const g=Number(growth10.value);setText('growth10Out',g<35?'弱':g<70?'中':'强');setText('demand10',g<35?'弱':g<70?'中':'强');setText('rateTrend10',g<35?'下行':g<70?'平稳':'上行');}
+growth10.addEventListener('input',updateChinaRate);updateChinaRate();
+
+/* Tool 9: Bernanke route / dominance */
+$$('[data-dominance]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-dominance]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.dominance==='diff';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('dominanceFeedback',ok?'正确。主导权不同：央行主导的赤字货币化由央行定节奏，财政透支由财政定额度——谁主导决定通胀纪律由谁守。':'再想想：看着都是印钱给财政花，但谁决定节奏和额度，是本质区别。');
+}));
+
+/* Tool 10: QE reversal / Maradona */
+$$('[data-qe]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-qe]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.qe==='effect';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('qeFeedback',ok?'正确。QE1—QE3经济差、宽松有效、费雪效应主导→买债收益率上升；疫情后流动性堆积、实体受限、流动性效应主导→买债压低收益率。':'再想想：同一个操作方向相反，说明主导效应换了——这正是传导路径视角的力量。');
+}));
+$('#revealMaradona10').addEventListener('click',()=>{const r=$('#maradona10Reveal');const show=!r.classList.contains('show');r.classList.toggle('show',show);$('#revealMaradona10').textContent=show?'收起':'展开马拉多纳理论与回购养券'});
+
+/* Tool 11: block-and-detour game */
+$$('[data-game]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-game]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.game==='game';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('gameFeedback',ok?'正确。过去十余年金融运行的核心逻辑，是储蓄过剩形成的资金势能与监管有形之手持续博弈——堵一个口子，多出三个新口子。':'再想想：四万亿、钱荒、股灾、债市杠杆不是孤立事件，是同一股力量在不同出口的冲撞。');
+}));
+
+/* Tool 12: timeline + rate sensitivity */
+const tlData=[
+ {yr:'2008—2010 · 四万亿',h:'外需收缩，真正拉动经济的是投资',p:'财政直接出资一万多亿，大量来自银行信贷；新增信贷2007年3.6万亿→2010年9.6万亿。副作用房价与通胀上涨，讲者评价功大于过。'},
+ {yr:'2010—2011 · 贷款额度与倒票',h:'收紧信贷，银行绕额度',p:'第一轮绕票据：开承兑汇票卖给农信社，靠“买入返售/卖断”会计差异规避额度。2011年清查倒票，票据利率创二十多年高点。'},
+ {yr:'2013 · 钱荒',h:'超储不少却利率飙升',p:'QE3退出+社融扩张锁定准备金。6月18日央行明确不救，大行停止拆出，利率飙升；6月25日央行通告平抑，第二天结束。不是没钱，是钱不流动。'},
+ {yr:'2014—2015 · 堰塞湖与股灾',h:'经济越差，股市越涨',p:'地产城投融资被管住、广义货币派生阻塞，流动性泛滥。PMI下行股市却大涨，两融4000亿→2.3万亿。2015年6月股灾，二十个交易日上证跌约30%。'},
+ {yr:'2015—2016 · 债市杠杆',h:'稳定短端反而刺激加杠杆',p:'股灾后资金转债市，回购净融入1万亿→4万亿。央行稳定隔夜利率降低养券风险、刺激杠杆；2016下半年主动加大波动去杠杆——中国隔夜利率不像美欧稳定，是这个原因。'},
+ {yr:'2019 · LPR改革',h:'另开一条传导路径',p:'七天逆回购→一年期MLF→一年期LPR→贷款利率。讲者称“利率市场化改革兵出子午谷”：大路难走，开一条更直接的小路。'},
+ {yr:'2021—2024 · 地产与化债',h:'融资利率敏感性缺失',p:'期房销售降一半多、现房未降——怕烂尾。利率大降按揭增速反降。2024年8月央行开始买卖国债：配合财政发债、平滑利率反弹冲击（防硅谷银行式风险）。'}
+];
+const tl=document.getElementById('tl10');
+tlData.forEach((d,i)=>{const el=document.createElement('div');el.className='tl-item';el.innerHTML='<div class="yr">'+d.yr+'</div><h3>'+d.h+'</h3><p>'+d.p+'</p>';tl.appendChild(el)});
+$$('[data-sensitive]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-sensitive]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.sensitive==='credit';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('sensitiveFeedback',ok?'正确。期房降、现房不降说明是怕烂尾（信用风险），不是利率问题；开发商不是不想融资，是银行不敢给——此时降息效果有限，需财政宽松。':'再想想：利率大降而按揭增速反降，说明融资的利率敏感性缺失，症结在信用与风险，不在利率高低。');
+}));
+
+/* Discussion question drawer: no repeats within a round */
+const questions=[
+ {q:'为什么“央行投放货币压低还是推高利率”没有固定答案？',h:'流动性效应与费雪效应方向相反，哪个主导取决于传导路径状态。'},
+ {q:'流动性效应与费雪效应分别对应哪种货币？为什么二者不矛盾？',h:'流动性效应对应基础货币（操作目标），费雪效应对应广义货币（中介目标）。'},
+ {q:'为什么传导受阻时流动性效应主导、顺畅时费雪效应主导？',h:'受阻时供给扩张>需求扩张→利率降；顺畅时派生带动需求与通胀→利率升。'},
+ {q:'美联储QE1—QE3与疫情后买债对长端利率影响为何相反？',h:'前者费雪效应主导（买债收益率升），后者流动性效应主导（买债收益率降）。'},
+ {q:'为什么讲者反对用IS-LM等特设模型理解宏观？',h:'缺乏微观基础、阻碍深入；菲利普斯曲线消失、购债关系反转、挖掘机失效都是证据。'},
+ {q:'伯南克反通缩四步路线图的逻辑是什么？',h:'短端降至0→买长债→买风险资产→赤字货币化；不断跳过堵点、落脚点靠近实体。'},
+ {q:'为什么说非常规货币政策是不断跳过传导路径堵点？',h:'堵在哪就从哪儿旁边绕过去，一步步靠近最终目标、直接调控总需求。'},
+ {q:'为什么央行在次贷危机后要对准备金支付利息？',h:'准备金先因避险激增；不付息会压低短端利率、使联邦基金利率目标失效。'},
+ {q:'中国高储蓄如何转化为银行放贷冲动？大米模型如何解释？',h:'储蓄过剩→卖米有通缩压力→银行为稳物价创造货币让投资者买米；真实储蓄在先、放贷在后。'},
+ {q:'四万亿的功过如何评价？贷款额度管控如何催生影子银行？',h:'讲者认为功大于过；额度管控下银行绕票据、绕通道，影子银行是资金“小路”。'},
+ {q:'2013年钱荒中，为什么超储总量不少却利率飙升？',h:'超储约1万亿但相互不拆借、利用效率极低——不是没钱，是钱不流动。'},
+ {q:'2014—2015年为什么经济越差股市越涨？',h:'堰塞湖：水进不了实体，预期央行放水，资金推高金融资产价格（两融杠杆牛）。'}
+];
+let bag=[],drawn=0;
+function shuffleQuestionBag(){bag=questions.map((_,i)=>i);for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}drawn=0;$('#drawQuestion').disabled=false;$('#drawQuestion').textContent='🎲 抽一道题';setText('questionNo','本轮尚未抽题');setText('questionText','点击下方按钮，抽取一道第10讲讨论题。');setText('questionHint','抽题后将显示思考线索，不直接给出标准答案。');setText('questionStatus','已重新洗牌。本轮共12题，抽过的题目不会重复。')}
+function drawQuestion(){if(!bag.length){setText('questionStatus','本轮12道题已全部抽完，请重新洗牌。');$('#drawQuestion').disabled=true;return}const i=bag.pop(),item=questions[i];drawn++;setText('questionNo','本轮第'+drawn+'/12题');setText('questionText',item.q);setText('questionHint','思考线索：'+item.h);setText('questionStatus','已抽取'+drawn+'题，剩余'+bag.length+'题。');if(!bag.length){$('#drawQuestion').disabled=true;$('#drawQuestion').textContent='本轮已抽完'}}
+$('#drawQuestion').addEventListener('click',drawQuestion);$('#shuffleQuestions').addEventListener('click',shuffleQuestionBag);shuffleQuestionBag();
+
+/* Reflection */
+$('#makeReflection').addEventListener('click',()=>{const a=$('#beforeText').value.trim(),b=$('#afterText').value.trim(),c=$('#evidenceText').value.trim();if(!a&&!b&&!c){$('#reflectionOutput').textContent='请至少填写一项，再生成反思摘要。';$('#reflectionOutput').classList.add('show');return}$('#reflectionOutput').textContent='第10讲课堂反思\n\n1. 我原来认为：\n'+(a||'（尚未填写）')+'\n\n2. 今天我发现：\n'+(b||'（尚未填写）')+'\n\n3. 我还想追问的是：\n'+(c||'（尚未填写）');$('#reflectionOutput').classList.add('show')});
+
+$('#clearReflection').addEventListener('click',()=>{['#beforeText','#afterText','#evidenceText'].forEach(s=>$(s).value='');$('#reflectionOutput').textContent='';$('#reflectionOutput').classList.remove('show')});
+
+/* Back to top */
+const backTop=$('#backTop');window.addEventListener('scroll',()=>backTop.classList.toggle('show',window.scrollY>500),{passive:true});backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+</script>
+<script>;(()=>{
+ const get=id=>document.getElementById(id), panel=get('practice'), n=panel.dataset.n
+ const storeKey='macro.zh.v2:'+location.pathname.split('/chapters/')[0]+':'
+ function save(k,v){try{localStorage.setItem(storeKey+k,v);return true}catch{return false}}
+ function read(k){try{return localStorage.getItem(storeKey+k)}catch{return null}}
+ save('last',n)
+ const mark=get('lessonDone')
+ function refresh(){const done=read(n)==='1';mark.textContent=done?'已完成 ✓ · 撤销':'标记本讲已完成';mark.setAttribute('aria-pressed',done)}
+ refresh()
+ mark.onclick=()=>{if(save(n,read(n)==='1'?'0':'1'))refresh();else get('lessonMsg').textContent='浏览器未开放本地存储，无法保存进度。'}
+ const xInput=get('caseX'),yInput=get('caseY')
+ function update(){
+  const x=+xInput.value,y=+yInput.value
+  get('xVal').textContent=x;get('yVal').textContent=y
+  get('outCase').textContent=Number((100*((100+x)/(100+y)-1)).toFixed(2)).toLocaleString('zh-CN')
+ }
+ xInput.oninput=yInput.oninput=update;update()
+ panel.querySelectorAll('[data-ok]').forEach(b=>b.onclick=()=>{
+  const row=b.parentElement
+  row.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',t===b))
+  row.querySelector('strong').textContent=b.dataset.ok==='1'?'回答正确。':'再想一想。'
+  row.lastElementChild.hidden=false
+ })
+ get('labResetAll').onclick=()=>{
+  for(const e of [xInput,yInput])e.value=e.defaultValue
+  update()
+  panel.querySelectorAll('[data-ok]').forEach(b=>b.setAttribute('aria-pressed','false'))
+  panel.querySelectorAll('.answerCase').forEach(e=>e.hidden=true)
+  panel.querySelectorAll('details').forEach(e=>e.open=false)
+ }
+ const msg=get('copyMsg'),out=get('reflectionOutput'),fields=['beforeText','afterText','evidenceText'].map(get)
+ function summary(){get('makeReflection').click();return fields.some(e=>e.value.trim())?out.textContent:''}
+ function clearMsg(){msg.textContent=''}
+ fields.forEach(e=>e.addEventListener('input',()=>{clearMsg();out.textContent='';out.classList.remove('show')}))
+ get('clearReflection').addEventListener('click',clearMsg)
+ get('makeReflection').addEventListener('click',clearMsg)
+ get('copyReflection').onclick=async()=>{
+  const s=summary();if(!s)return
+  try{await navigator.clipboard.writeText(s);msg.textContent='摘要已复制。'}catch{
+   const r=document.createRange();r.selectNodeContents(out);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r)
+   msg.textContent='已选中摘要，请按 Ctrl+C、⌘C 或长按复制。'
+  }
+ }
+ get('saveNotes').onclick=()=>{
+  const s=summary();if(!s)return
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',s],{type:'text/plain;charset=utf-8'}));a.download='第'+n+'讲课堂反思.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+ }
+ document.querySelectorAll('div.cone-card,.chain-step .top,div.jar-card,div.sys-card,div.money-card,div.regime-card,div.opt-card,div.shock-card,div.lever-card,div.scenario[data-sc],div.contra-card,div.school-card,div.para-card,div.worldview-card,div.boundary-card,div.three-card,div.evidence-card[data-window],div.account-card[data-acct],div.know-card,div.rung').forEach(el=>{
+  if(el.tabIndex>=0)return
+  el.tabIndex=0;el.setAttribute('role','button')
+  el.addEventListener('keydown',e=>{if(e.target===el&&['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+ })
+ document.querySelectorAll('input[type=range]').forEach(e=>{if(!e.labels.length&&!e.hasAttribute('aria-label'))e.setAttribute('aria-label',e.previousElementSibling?.textContent||e.closest('section').querySelector('h2').textContent)})
+ const nav=document.querySelector('nav.nav .wrap')
+ function align(){const a=Array.from(nav.querySelectorAll('a')).find(a=>a.hash===location.hash);if(a)nav.scrollLeft=a.offsetLeft-40}
+ window.addEventListener('hashchange',align);align()
+})()
+</script><script>;(()=>{
+ const n=+document.querySelector('#practice').dataset.n
+ function wire(selector,notes){
+  document.querySelectorAll(selector).forEach((el,j)=>{
+   const content=notes?document.createElement('div'):el.querySelector('p')
+   if(!content)return
+   if(notes){content.textContent=notes[j];el.append(content)}
+   content.classList.add('moreCase')
+   el.classList.add('caseExpand')
+   el.tabIndex=0;el.setAttribute('role','button')
+   const indicator=document.createElement('span')
+   indicator.className='caseToggle';el.append(indicator)
+   function show(open){
+    content.hidden=!open;el.setAttribute('aria-expanded',open)
+    indicator.textContent=open?'收起 −':notes?'展开辨析 ＋':'查看详情 ＋'
+   }
+   show(false)
+   el.addEventListener('click',()=>show(content.hidden))
+   el.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+  })
+ }
+ if(n===6||n===7)wire('.crisis-grid .crisis-card')
+ if(n>=10&&n<=13)wire('.tl-item')
+ if(n===10)wire('.road-step')
+ if(n===11){
+  wire('#t4 .gap-step',['实际产出98、潜在产出100，缺口为−2%。即使今年增长很快，也可能还没有补足过去的缺口。','订单回暖时，企业可能先增加工时再招聘。失业率与缺口的对应关系会随劳动参与率变化。','需求扩张可使产出与价格同向变化。若原材料涨价导致供给收缩，二者可能反向变化。','给定预期和供给条件，短期存在这种经验关系。预期调整后，曲线位置也会改变。'])
+  wire('#t7 .gap-step',['承诺能否影响工资谈判，取决于公众是否相信政策会兑现。','工资合同已确定时，意外的物价上涨可能暂时降低实际工资。','理性预期下，劳动者会把可预见的偏离提前计入合同。','讨论规则和信誉如何改变决策者事后偏离承诺的激励。'])
+  wire('.steril-card .chain>div',['商业银行买入客户外汇。若央行不参与，不必然新增基础货币。','央行买入外汇并增加商业银行准备金，资产负债表两侧同时扩大。','发行央票可吸收准备金。上调法定准备金率主要改变可用准备金结构，两种操作要区分。'])
+ }
+ if(n===12){
+  wire('.soft-step',['比较居民、企业和政府部门的储蓄，避免把总量当成单一主体的选择。','检查股权集中度、利润分配方案和小股东表决权。','低分红也可能源于高回报再投资，需结合未来可分配现金流估值。','资本利得可能反映盈利改善，不能全部归为投机。','比较不同市场的换手率、估值与新股融资规模。','股权和债务可以并存。抵押条件、税制和风险分担都会影响选择。'])
+  wire('.land-step',['核对政策针对的土地用途与实施日期。','地方政府还需权衡招商、就业与公共服务目标。','观察住宅用地成交、开工和竣工之间的时间差。','区分信贷收紧与供给调整，比较不同城市的人口流入和库存。'])
+ }
+ if(n===13)wire('.mirror-card',['查资金流量表，核对居民财产收入与企业留存收益的关系。','查社会融资与贷款投向。增量、存量和期限不能混作同一个指标。'])
+ if(n===14){wire('.dig-card');wire('.bond-card')}
+ if(n===15){
+  wire('#t5 .grid3 .panel')
+  wire('.rate-step',['先问原有利率限制是否造成资金错配。','若借款人预期有人兜底，报价就未必反映项目真实回报。','核对国发〔2014〕43号文件中政府债务与企业债务的界限。','区分维持在建项目与新开低回报项目的成本。','比较置换前后的付息负担、偿债期限和责任主体。'])
+ }
+})()
+document.querySelectorAll('.quickCheck').forEach(el=>el.addEventListener('click',()=>{
+ const p=el.nextElementSibling;p.hidden=!p.hidden
+ el.textContent=p.hidden?'查看解析 ＋':'收起解析 −'
+ el.setAttribute('aria-expanded',!p.hidden)
+}))
+</script></body>
+</html>

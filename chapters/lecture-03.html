@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1d376c">
+<title>宏观经济学：中国视角｜第3讲互动教学工具箱 · 西藏大学课程网站</title>
+<style>
+:root{--ink:#1a2744;--ink2:#33436a;--muted:#6b7894;--line:#e3e8f2;--bg:#f4f6fb;--card:#fff;--accent:#2f5fd0;--accent2:#e8663c;--gold:#c8912a;--teal:#12877a;--purple:#6a4bb5;--red:#c9372c;--green:#1f8a4c;--shadow:0 6px 22px rgba(26,39,68,.09);--shadow2:0 12px 34px rgba(26,39,68,.14);--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:78px}body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}button,input,textarea{font:inherit}[hidden]{display:none!important}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid rgba(47,95,208,.35);outline-offset:2px}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#16264c 0%,#274a8e 55%,#2f5fd0 100%);color:#fff;padding:56px 0 86px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-140px;top:-160px;background:radial-gradient(circle,rgba(232,102,60,.35),transparent 68%)}.hero:before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;left:-120px;bottom:-180px;background:radial-gradient(circle,rgba(200,145,42,.25),transparent 68%)}.hero .wrap{position:relative;z-index:1}.badge{display:inline-block;font-size:13px;letter-spacing:1px;padding:6px 15px;border:1px solid rgba(255,255,255,.4);border-radius:30px;margin-bottom:18px;background:rgba(255,255,255,.08)}.hero h1{font-size:clamp(29px,5vw,45px);font-weight:800;letter-spacing:1px;line-height:1.25}.hero h1 .hl{color:#ffd98a}.hero .sub{font-size:16px;opacity:.93;margin-top:14px;max-width:880px}.hero .meta{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:24px;font-size:13.5px;opacity:.95}.hero .meta b{color:#ffd98a}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.nav .wrap{display:flex;gap:5px;overflow-x:auto;padding:9px 20px;scrollbar-width:thin}.nav a{flex:0 0 auto;font-size:13px;font-weight:650;color:var(--ink2);text-decoration:none;padding:7px 11px;border-radius:20px;white-space:nowrap;transition:.2s}.nav a:hover,.nav a:focus-visible{background:#eaf0ff;color:var(--accent)}.nav a .n{color:var(--accent2);margin-right:3px}
+section{padding:44px 0 5px}.sec-head{display:flex;align-items:flex-start;gap:15px;margin-bottom:22px}.sec-num{flex:0 0 auto;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#5b86e5);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800;box-shadow:var(--shadow)}.sec-head h2{font-size:clamp(20px,3vw,25px);line-height:1.35}.sec-head p{color:var(--muted);font-size:14px;margin-top:4px}.sec-head .tag{display:inline-block;font-size:12px;color:var(--accent2);background:#fff1ea;border-radius:12px;padding:2px 10px;margin-top:8px;font-weight:650}
+.ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:8px}.ov .c{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);border-top:4px solid var(--accent)}.ov .c:nth-child(2){border-color:var(--accent2)}.ov .c:nth-child(3){border-color:var(--teal)}.ov .c h3{font-size:16px;margin-bottom:7px}.ov .c p{font-size:13px;color:var(--muted)}.ov .c .k{font-size:11.5px;color:var(--accent);font-weight:750;margin-bottom:5px}
+.tool{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:24px;margin-bottom:18px;overflow:hidden}.tool-tip{display:flex;gap:10px;align-items:flex-start;background:#f0f5ff;border-left:4px solid var(--accent);border-radius:8px;padding:11px 14px;font-size:13px;color:var(--ink2);margin-bottom:18px}.tool-tip .ic{flex:0 0 auto;font-size:16px}.tool-tip b{color:var(--accent)}.note{font-size:12.5px;color:var(--muted);background:#f8f9fc;border:1px solid var(--line);border-radius:9px;padding:10px 12px;margin-top:14px}.warn{background:#fff7e9;border-color:#f1d9a7;color:#805b16}.good{background:#effaf4;border-color:#c9ead5;color:#21633c}.muted{color:var(--muted)}.small{font-size:12px}.strong{font-weight:800;color:var(--accent)}
+.btn,.small-btn{border:0;border-radius:9px;padding:9px 14px;background:var(--accent);color:#fff;font-size:13px;font-weight:700;transition:.18s}.btn:hover,.small-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}.btn.secondary,.small-btn.secondary{background:#edf2ff;color:var(--accent);border:1px solid #d5e0ff}.btn.ghost{background:#fff;color:var(--ink2);border:1px solid var(--line)}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}.choice-row{display:flex;gap:8px;flex-wrap:wrap}.choice{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;padding:8px 11px;font-size:12.5px;font-weight:650}.choice:hover{border-color:var(--accent)}.choice.correct{border-color:var(--green);background:#eafaf0;color:#176b3a}.choice.incorrect{border-color:var(--red);background:#fdeeed;color:#a3281f}.feedback{min-height:22px;font-size:12.5px;color:var(--muted);margin-top:8px}.reveal{display:none;margin-top:12px;padding:12px;background:#f5f8ff;border-radius:9px;font-size:13px;color:var(--ink2)}.reveal.show{display:block;animation:fade .25s}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.panel{border:1px solid var(--line);border-radius:13px;padding:16px;background:linear-gradient(160deg,#fff,#f8faff)}.panel h3{font-size:15px;margin-bottom:7px}.panel p{font-size:13px;color:var(--muted)}.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}.stat{background:#f7f9fd;border:1px solid var(--line);border-radius:11px;padding:13px}.stat .v{font-size:25px;font-weight:850;color:var(--accent);line-height:1.2}.stat .l{font-size:11.5px;color:var(--muted);margin-top:5px}.range-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;margin:12px 0}.range-row label{font-size:13px;font-weight:650}.range-row output{font-size:13px;color:var(--accent);font-weight:800;min-width:60px;text-align:right}.range-row input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--accent)}.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0}.flow span{border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:#fff;font-size:12.5px;font-weight:650}.flow b{color:var(--accent2)}.formula{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--accent);font-weight:700;margin:8px 0}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 10px}.tab{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:9px;padding:8px 12px;font-size:12.5px;font-weight:700}.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}.tab-panel{display:none}.tab-panel.active{display:block;animation:fade .25s}.svgbox{background:#fafbfe;border:1px solid var(--line);border-radius:12px;padding:8px}.svgbox svg{width:100%;height:auto;display:block}
+/* tool-specific */
+.t1-split{display:grid;grid-template-columns:1fr 1fr;gap:13px}.verdict-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fbfcff}.verdict-card h3{font-size:15px}.verdict-card .pill{display:inline-block;font-size:11px;border-radius:20px;padding:3px 9px;margin:7px 0;background:#eef3ff;color:var(--accent);font-weight:700}.verdict-card p{font-size:12.5px;color:var(--muted)}
+.bowl-stage{display:grid;grid-template-columns:1fr 1fr;gap:14px}.bowl-card{border:1px solid var(--line);border-radius:12px;padding:15px}.bowl-card svg{width:100%;height:auto}.bowl-card .cap{font-size:12px;color:var(--muted);margin-top:6px}
+.blackbox{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}.box-visual{border-radius:14px;background:linear-gradient(150deg,#1c2e58,#315aa7);color:#fff;padding:20px;text-align:center}.box-visual .num{font-size:34px;font-weight:850;color:#ffd98a}.box-visual .cap{font-size:12px;opacity:.9;margin-top:4px}.box-content{display:grid;gap:8px}.box-item{border:1px solid var(--line);border-radius:10px;padding:11px;font-size:12.5px}.box-item b{color:var(--accent2)}
+.tech-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:9px}.tech-item{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px;text-align:left;font-size:13px;font-weight:700}.tech-item:hover{border-color:var(--accent)}.tech-item small{display:block;font-size:11px;font-weight:400;color:var(--muted);margin-top:4px}.tech-item.done{border-color:var(--green);background:#effaf4}.tech-item.tagA.done{background:#eaf0ff;border-color:var(--accent)}.tech-item.tagAlpha.done{background:#e7f7f4;border-color:var(--teal)}
+.cone-opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cone-card{border:1px solid var(--line);border-radius:12px;padding:15px;cursor:pointer;transition:.18s}.cone-card:hover{border-color:var(--accent)}.cone-card.active{border-color:var(--accent);background:#eaf0ff}.cone-card .em{font-size:13px;color:var(--accent2);font-weight:750}
+.path-stage{display:grid;grid-template-columns:1fr 1fr;gap:15px;align-items:center}.path-visual .stat-grid{margin-top:10px}
+.chain{display:grid;gap:8px}.chain-step{border:1px solid var(--line);border-radius:11px;background:#fbfcff;padding:12px 14px}.chain-step .top{display:flex;align-items:center;gap:9px;font-size:13.5px;font-weight:750}.chain-step .no{width:24px;height:24px;flex:0 0 auto;border-radius:8px;background:var(--accent);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}.chain-step .why{display:none;font-size:12.5px;color:var(--muted);margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}.chain-step.open .why{display:block;animation:fade .25s}.chain-step .toggle{margin-left:auto;font-size:11.5px;color:var(--accent);font-weight:700}
+.history-card{border:1px solid var(--line);border-radius:12px;padding:15px}.history-card .stat-grid{margin-top:10px}
+.ppf-stage{display:grid;grid-template-columns:1fr 1fr;gap:15px;align-items:center}.ppf-note{min-height:120px}
+.debate-stage{display:grid;grid-template-columns:1fr 1fr;gap:13px}.debate-card{border:1px solid var(--line);border-radius:12px;padding:15px}.debate-card .pill{display:inline-block;font-size:11px;border-radius:20px;padding:3px 9px;background:#eef3ff;color:var(--accent);font-weight:700}.debate-card h3{font-size:14px;margin:7px 0}.debate-card p{font-size:12.5px;color:var(--muted)}
+.question-box{background:linear-gradient(145deg,#1c2e58,#315aa7);color:#fff;border-radius:14px;padding:22px}.question-box .qno{font-size:12px;color:#ffd98a;font-weight:750}.question-box .qtext{font-size:18px;font-weight:750;line-height:1.5;margin:9px 0}.question-box .hint{font-size:13px;color:rgba(255,255,255,.82);border-top:1px solid rgba(255,255,255,.2);padding-top:11px}.question-box .btn{background:#ffd98a;color:#24365e}.reflect-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.reflect-grid label{display:block;font-size:12px;font-weight:750;margin-bottom:6px}.reflect-grid textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;resize:vertical;color:var(--ink)}.output{white-space:pre-wrap;background:#f7f9fd;border:1px solid var(--line);border-radius:10px;padding:13px;margin-top:12px;font-size:13px;display:none}.output.show{display:block}
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.guide-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fff}.guide-card h3{font-size:14px;margin-bottom:7px}.guide-card p,.guide-card li{font-size:12px;color:var(--muted)}.guide-card ul{padding-left:18px}.guide-card li+li{margin-top:4px}footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 42px}#backTop{position:fixed;right:20px;bottom:22px;z-index:60;width:44px;height:44px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:20px;box-shadow:var(--shadow2);display:none}#backTop.show{display:block;animation:fade .2s}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){.grid3,.reflect-grid{grid-template-columns:1fr 1fr}.guide-grid{grid-template-columns:1fr}.t1-split,.bowl-stage,.blackbox,.cone-opts,.path-stage,.ppf-stage,.debate-stage{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{padding:0 14px}.hero{padding:42px 0 68px}.hero .sub{font-size:14px}.tool{padding:17px}.grid2,.grid3,.t1-split,.bowl-stage,.blackbox,.cone-opts,.path-stage,.ppf-stage,.debate-stage,.reflect-grid{grid-template-columns:1fr}.sec-head{gap:10px}.sec-num{width:40px;height:40px;font-size:16px}.nav .wrap{padding-left:14px;padding-right:14px}.question-box .qtext{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<style>
+/* ===== 全站统一顶栏（由 build_chapters.py 注入，不改动原有工具样式） ===== */
+.site-topbar{background:#0f1d3d;color:#fff;position:relative;z-index:60;border-bottom:3px solid #e8663c}
+.site-topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.site-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.site-logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#e8663c,#c8912a);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:0 0 auto;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.site-brand-txt{display:flex;flex-direction:column;line-height:1.25}
+.site-brand-txt b{font-size:14px;letter-spacing:.3px}
+.site-brand-txt small{font-size:11px;color:#9fb3d9}
+.site-topnav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.site-topnav a{font-size:12.5px;color:#d4e0f7;text-decoration:none;padding:6px 10px;border-radius:7px;transition:.18s;white-space:nowrap}
+.site-topnav a:hover{background:rgba(255,255,255,.13);color:#fff}
+.site-sep{width:1px;height:18px;background:rgba(255,255,255,.22);margin:0 4px}
+.site-lecture{font-size:12px;color:#ffd98a;font-weight:700;padding:5px 9px;background:rgba(255,217,138,.12);border-radius:7px;white-space:nowrap}
+.site-topnav a.disabled{opacity:.32;pointer-events:none}
+@media(max-width:680px){.site-brand-txt b{font-size:12.5px}.site-topnav{gap:3px}.site-topnav a{font-size:11.5px;padding:5px 7px}.site-sep{display:none}}
+</style>
+
+<style>:focus-visible{outline:3px solid #ce6816!important;outline-offset:3px}
+html{scroll-padding-top:74px;overflow-wrap:anywhere}
+section[id]{scroll-margin-top:6px}
+.site-topbar .wrap{padding-block:12px}
+.site-topnav a{font-size:14px}
+.site-topnav a:last-child{background:#ffffff20}
+#practice .tool{line-height:1.85}
+#practice p{margin:.8em 0}
+#practice h3{font-size:19px;color:#173663}
+.labColumns{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.labBox{background:#edf5f7;border-radius:14px;padding:20px;min-width:0}
+.labBox label{display:block;font-weight:bold}
+.labBox output{float:right;color:#075b58}
+.labBox input{width:100%;margin:13px 0 20px;accent-color:#096965}
+#outCase{font-size:32px;color:#075b58}
+.caseQ{border-top:1px solid #cbd6e1;padding:14px 0}
+.caseQ button,#labResetAll,#lessonDone,#saveNotes,#copyReflection,.endLinks a{font:inherit;font-weight:600;font-size:14px;border:1px solid #c1d0de;background:#fff;color:#163964;padding:9px 14px;border-radius:9px;cursor:pointer;margin:4px 5px 4px 0;white-space:normal}
+.caseQ button[aria-pressed=true],#lessonDone,.endLinks a:last-child{background:#105451;color:white}
+.answerCase,#copyMsg,#lessonMsg{color:#095956}
+#practice summary{cursor:pointer;font-weight:bold;color:#135998}
+.endLinks{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-block:26px}
+.endLinks a{text-decoration:none}
+#copyMsg{display:block;flex-basis:100%}
+#reflectionOutput{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:740px){.labColumns{grid-template-columns:1fr}.site-topnav a{padding:6px 5px;font-size:13px}.site-topnav{gap:5px}.site-topbar .wrap{gap:6px}.site-sep{display:none}.site-brand-txt small{display:none}.tool,.panel,.sec-head>div{min-width:0}.nav .wrap{scrollbar-width:thin}}
+@media print{.endLinks,#labResetAll,#copyReflection,#saveNotes,.site-topbar,nav.nav{display:none}}
+.boundaryQ{border-left:3px solid #0e776e;padding:12px 15px;margin-bottom:16px;background:#eef7f6;color:#154c50;font-size:15px;line-height:1.8}
+.boundaryQ summary{font-weight:650;cursor:pointer}
+.boundaryQ p{margin-top:8px}
+.evidence-card:not([data-window]){cursor:default}
+.caseExpand{cursor:pointer;min-width:0}
+.caseExpand:hover{box-shadow:inset 0 0 0 2px #25847b}
+.caseExpand .moreCase[hidden]{display:none!important}
+.caseExpand[aria-expanded=true]{height:auto;max-height:none}
+.caseToggle{font-size:13px;display:block;width:fit-content;margin:8px 0 4px;padding:3px 9px;color:#14544e;background:#e3f1ef;border-radius:6px;line-height:1.55}
+.moreCase{font-weight:400;line-height:1.85;font-size:15px;margin-top:8px}
+.road-step.caseExpand{flex-wrap:wrap}.road-step.caseExpand>div:nth-child(2){flex:1;min-width:120px}
+.steril-card .chain>div{margin:12px 0}
+@media print{.caseExpand .moreCase[hidden]{display:block!important}.caseToggle{display:none}}
+.quickCheck{background:#155951;border:none;border-radius:6px;color:white;font:inherit;margin-top:10px;cursor:pointer;padding:6px 13px}
+</style></head>
+<body>
+
+<div class="site-topbar" role="region" aria-label="全站导航">
+  <div class="wrap">
+    <a class="site-brand" href="../index.html" title="返回课程首页">
+      <span class="site-logo">宏</span>
+      <span class="site-brand-txt"><b>宏观经济学：中国视角</b><small>西藏大学 · 庞洪伟教授</small></span>
+    </a>
+    <nav class="site-topnav" aria-label="站点导航">
+      <a href="../index.html">课程首页</a>
+      <a href="../index.html#course-map">课程地图</a>
+      <span class="site-sep"></span>
+      <a class="site-prev" href="lecture-02.html">← 上一讲</a>
+      <span class="site-lecture">第 3 / 15 讲</span>
+      <a class="site-next" href="lecture-04.html">下一讲 →</a>
+    <a href="#practice">课后练习</a></nav>
+  </div>
+</div>
+
+<header class="hero"><div class="wrap">
+  <span class="badge">宏观经济学：中国视角 · 第3讲</span>
+  <h1>中国经济供给面的进一步分析<br><span class="hl">互动教学工具箱</span></h1>
+  <p class="sub">从上一讲留下的“技术残差黑箱”出发，用“匹配”这条主线，把赶超战略、计划经济体制、改革开放转向与新能源汽车产业政策串成一条线——让“中国做对了什么”变成可分析的判断，而不是口号。</p>
+  <div class="meta"><span>🎯 <b>三大教学板块</b></span><span>🎮 <b>12个互动工具</b></span><span>📦 <b>技术残差拆黑箱</b></span><span>🚗 <b>新能源汽车案例</b></span></div>
+</div></header>
+<nav class="nav" aria-label="页面导航"><div class="wrap">
+<a href="#overview"><span class="n">◎</span>总览</a><a href="#t1"><span class="n">1</span>均衡vs非理性</a><a href="#t2"><span class="n">2</span>碗中小球</a><a href="#t3"><span class="n">3</span>残差黑箱</a><a href="#t4"><span class="n">4</span>两类技术</a><a href="#t5"><span class="n">5</span>等产量线</a><a href="#t6"><span class="n">6</span>多样化锥</a><a href="#t7"><span class="n">7</span>发展战略</a><a href="#t8"><span class="n">8</span>计划体制链</a><a href="#t9"><span class="n">9</span>大跃进账</a><a href="#t10"><span class="n">10</span>PPF与残差</a><a href="#t11"><span class="n">11</span>产业政策</a><a href="#t12"><span class="n">12</span>中国模式</a><a href="#questions">讨论题</a><a href="#reflection">课堂反思</a><a href="#practice">课后练习</a><a href="#guide">教师指南</a>
+</div></nav>
+
+<section id="overview"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">◎</div><div><h2>本讲定位与互动工具总览</h2><p>三块内容层层递进：先补科学性问题，再用“要素禀赋—发展战略”框架解释绩效，最后落到产业政策这个具体争议。</p><span class="tag">教学主线：匹配——技术配生产方式，战略配禀赋，政策配国情</span></div></div>
+ <div class="ov">
+  <div class="c"><div class="k">第一部分 · 科学性补充</div><h3>均衡为何仍是主流</h3><p>最优只有一个、非最优有无穷多种；均衡分析本质是静态分析；碗中小球与“主动投资是艺术”。</p></div>
+  <div class="c"><div class="k">第二部分 · 发展战略</div><h3>打开技术残差黑箱</h3><p>两类技术、等产量线与多样化锥、赶超战略的代价、计划经济的内生逻辑、比较优势转向。</p></div>
+  <div class="c"><div class="k">第三部分 · 模式与政策</div><h3>中国模式与产业政策</h3><p>讲者立场的中国模式、新贸易理论与产业政策依据、新能源汽车案例、政府与市场边界。</p></div>
+ </div>
+ <div class="note"><b>材料使用说明：</b>本工具箱同时依据第3讲课件（PPT共22页）与配套讲义制作。PPT以标题页和图示为主（技术残差图、赶超战略与“一五”156项、大炼钢铁、三年困难时期、原子弹、多样化锥图等），本讲的核心论述、增长分解数字、历史细节、中国模式与产业政策案例主要来自讲义的展开讲授。课件封面标题为“发展战略与经济绩效”，讲义标题为“中国经济供给面的进一步分析”，二者为同一讲。</div>
+ <div class="note warn"><b>数据口径提醒：</b>工具中的增长分解（改革开放前约6.5%、后约9.0%，技术残差约2.3→4.6）、1961年GDP约−27.3%、粗钢与食糖产量、钢产量10亿吨约占全球54%、新能源汽车出口与渗透率等，均为课件与讲义引用的历史数据（数据源含Wind、林毅夫《中国的奇迹》等）。请在授课时标明年份，勿作为当前实时数据引用。</div>
+</div></section>
+
+<section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>均衡与非理性辨析台 · 为何均衡分析仍是主流？</h2><p>对应讲义第一部分：行为经济学的偏差发现，为什么没有取代均衡分析。</p><span class="tag">课堂用法：先判断，再看能不能举出反例</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>关键是一个不对称——最优只有一个，非最优有无穷多种。研究“人为什么最优”只需一套假设；研究“为什么不最优”，得给每种偏离配一套解释。</div></div>
+ <div class="t1-split">
+  <div class="verdict-card"><h3>① 均衡经济学仍是主流</h3><span class="pill">讲义立场</span><p>建立在理性人假设上的均衡经济学是当前主流；行为/演化经济学只能作为补充。偏差一旦被写进教材、做成套利策略，往往会被市场磨平。</p></div>
+  <div class="verdict-card"><h3>② 非理性研究为何难以取代</h3><span class="pill">三条理由</span><p>最优唯一而非最优无穷；研究偏差须引入武断且未必长期成立的约束假设；偏差被普遍知晓后可能消失。</p></div>
+ </div>
+ <div class="hypothesis" style="margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：下列说法是否符合讲义的观点？</b><p style="font-size:13px;color:var(--ink2);margin:8px 0 10px">“行为经济学发现了大量非理性偏差，因此均衡经济学正在被淘汰，研究非理性才是新地基。”</p><div class="choice-row"><button class="choice" type="button" data-sci="agree">符合</button><button class="choice" type="button" data-sci="disagree">不符合</button></div><div class="feedback" id="sciFeedback" aria-live="polite"></div><div class="reveal" id="sciReveal">讲义认为非理性研究更像“补丁”，不是“新地基”：最优唯一、非最优无穷；每个偏差都要配一套未必成立的假设；偏差被广泛应用后还可能消失。类比：棋谱能总结少数最优走法，却难写成一本通用的“臭棋谱”。</div></div>
+ <div class="note">前沿说明：行为经济学与行为金融学在实证与政策上影响日增，本工具呈现的是讲义“均衡仍是主流、非理性为补充”的判断，不等同于学界对二者关系的唯一定论。</div>
+</div></div></section>
+
+<section id="t2"><div class="wrap"><div class="sec-head"><div class="sec-num">2</div><div><h2>碗中小球实验室 · 静态分析与动态分析的分界</h2><p>对应讲义：均衡分析对应物理学静力学；人的自由意志使“非均衡行为”难成稳定规律。</p><span class="tag">核心辨析：经济学能回答“停在哪”，难回答“怎么晃”</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>问经济学家小球在哪，答“碗底”——只有那里没有离开的倾向；问物理学家，还能告诉你小球怎么晃、晃多久会停。差别在于：物体有 F=ma，人的非均衡行为没有对应的“第二定律”。</div></div>
+ <div class="bowl-stage">
+  <div class="bowl-card"><svg viewBox="0 0 300 150" role="img" aria-label="碗中小球停在碗底的示意图"><path d="M40 30 Q150 190 260 30" fill="none" stroke="#2f5fd0" stroke-width="4"/><circle cx="150" cy="118" r="13" fill="#e8663c"/><text x="150" y="22" text-anchor="middle" font-size="13" fill="#33436a">均衡点：碗底</text><text x="150" y="145" text-anchor="middle" font-size="11" fill="#6b7894">“没有偏离当前位置的倾向”</text></svg><div class="cap">均衡经济学家：回答“停在哪”</div></div>
+  <div class="bowl-card"><svg viewBox="0 0 300 150" role="img" aria-label="小球在碗中晃动的动态示意"><path d="M40 30 Q150 190 260 30" fill="none" stroke="#9bb3eb" stroke-width="4"/><path d="M95 60 Q120 120 150 118 Q185 120 205 62" fill="none" stroke="#e8663c" stroke-width="2.5" stroke-dasharray="5 4"/><circle cx="205" cy="62" r="11" fill="#e8663c"/><text x="150" y="22" text-anchor="middle" font-size="13" fill="#33436a">动态过程：怎么晃、多久停</text><text x="150" y="145" text-anchor="middle" font-size="11" fill="#6b7894">“缺少 F=ma 那样的规律”</text></svg><div class="cap">物理学家：还能回答“怎么晃”</div></div>
+ </div>
+ <div class="hypothesis" style="margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">情境判断：主动投资要“打败市场”，主要依靠什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-staticquiz="science">依靠均衡框架下的科学计算</button><button class="choice" type="button" data-staticquiz="art">依靠发现非均衡与非有效，更接近艺术</button></div><div class="feedback" id="staticQuizFeedback" aria-live="polite"></div></div>
+ <div class="note warn"><b>边界：</b>讲义说“均衡分析本质上是静态分析”，是刻画其研究重心，并非断言经济学完全不研究变化。高级宏观用动态规划处理跨期预期，但仍以均衡状态为主要对象；主动投资中“艺术”与“科学”需结合。</div>
+</div></div></section>
+
+<section id="t3"><div class="wrap"><div class="sec-head"><div class="sec-num">3</div><div><h2>技术残差拆黑箱 · 加速究竟来自哪里？</h2><p>对应讲义第二部分起点：上一讲的3.7个百分点减速记在技术残差名下，本讲要打开它。</p><span class="tag">讲义数据：改革开放前后增长分解</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>改革开放前平均增速约6.5%，改革开放后约9.0%。劳动贡献不升反降，资本贡献约2.6→3.6，技术残差约2.3→4.6——增加约2.3个百分点，解释了加速的绝大部分。</div></div>
+ <div class="stat-grid">
+  <div class="stat"><div class="v">6.5→9.0%</div><div class="l">平均增速（改革前→后）</div></div>
+  <div class="stat"><div class="v">2.6→3.6</div><div class="l">资本贡献（百分点）</div></div>
+  <div class="stat"><div class="v">2.3→4.6</div><div class="l">技术残差（百分点）</div></div>
+  <div class="stat"><div class="v">−27.3%</div><div class="l">1961年GDP增速（残差约−32）</div></div>
+ </div>
+ <div class="blackbox" style="margin-top:18px">
+  <div class="box-visual"><div style="font-size:13px;opacity:.9">增长计量里最大的一块</div><div class="num">技术残差</div><div class="cap">索洛残差 / TFP / “对无知的度量”</div><button class="btn" type="button" id="openBox" style="margin-top:14px;background:#ffd98a;color:#24365e">🔓 打开黑箱</button></div>
+  <div class="box-content">
+   <div class="box-item"><b>① 生产方式的选择</b>：换了个更合身的生产方式，机器没换、人没变。</div>
+   <div class="box-item"><b>② 需求变化</b>：有效需求不足把实际产出压在边界内，政策补需求后“跳”上边界。</div>
+   <div class="box-item"><b>③ 统计口径/残差本性</b>：凡资本与劳动解释不了的，都倒进这个筐。</div>
+  </div>
+ </div>
+ <div class="reveal" id="boxReveal">发现“残差变化”只是研究的开始，不是结束。“减速因为TFP下降，所以要提升TFP”翻译成大白话就是“减速是因为某个不知道的黑箱，所以要让黑箱贡献变大”——信息量有限。本讲目标：尽量打开黑箱，抓出其中可把握的东西。</div>
+ <div class="note warn"><b>数据口径：</b>上述分解数字来自讲义对课件图表的文字转述，为特定历史时期的估算，非当前数据；1961年−27.3%与残差约−32个百分点为讲义所述“一次巨大的负向技术冲击”示意。</div>
+</div></div></section>
+
+<section id="t4"><div class="wrap"><div class="sec-head"><div class="sec-num">4</div><div><h2>两类技术分类器 · 越高越好，还是越合适越好？</h2><p>对应讲义：索洛残差A（越高越好）vs 资本密集度α（未必越高越好）。</p><span class="tag">生产函数 Y = A·K^α·L^(1−α)</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>A像考试分数，越高越好，没有上限；α像鞋子尺码，合脚才好。扫地例子：人多经费少买扫帚（劳动密集），人少经费多买机器人（资本密集）。</div></div>
+ <div class="formula">Y = A · K<sup>α</sup> · L<sup>(1−α)</sup></div>
+ <p class="small muted" style="margin-bottom:10px">点击每个例子，判断它对应 A（越先进越好）还是 α（资本/劳动密集度的选择）：</p>
+ <div class="tech-grid" id="techGrid">
+  <button class="tech-item tagA" type="button" data-tech="A" data-why="A对应“越高越好”的技术：新工艺提升效率，没有上限。">工厂研发新工艺<small>生产效率大为提高</small></button>
+  <button class="tech-item tagA" type="button" data-tech="A" data-why="A对应“越高越好”：优秀管理提升效率。">聘请优秀经理<small>管理水平明显提升</small></button>
+  <button class="tech-item tagAlpha" type="button" data-tech="Alpha" data-why="α对应生产方式：机器人替代人工是资本密集度上升，取决于要素禀赋，不是越先进越好。">购入机器人替代工人<small>资本密集度上升</small></button>
+  <button class="tech-item tagAlpha" type="button" data-tech="Alpha" data-why="α对应生产方式：从纺织转芯片是换赛道、选资本密集技术，需要与禀赋匹配。">纺织业转入芯片<small>换资本密集赛道</small></button>
+  <button class="tech-item tagAlpha" type="button" data-tech="Alpha" data-why="扫帚 vs 机器人取决于人多还是钱多，正是资本密集度的选择。">人多经费少买扫帚<small>劳动密集型方式</small></button>
+  <button class="tech-item tagA" type="button" data-tech="A" data-why="A对应“越高越好”：技术水平的提升。">人少经费多买机器人<small>资本密集型方式</small></button>
+ </div>
+ <div class="feedback" id="techFeedback" aria-live="polite">分类口诀：A是“水平高低”（越高越好），α是“鞋码大小”（合脚才好）。</div>
+ <div class="note">注意最后一例“人少经费多买机器人”：若强调“由少数人操控、效率提升”，讲的是A；若强调“因为人少钱多才划算”，讲的是α。讲义用这两个扫地场景共同说明：关键在要素禀赋是否匹配。</div>
+</div></div></section>
+
+<section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>等产量线与要素替代 · 为什么曲线凸向原点？</h2><p>对应PPT第7—9页：资本与劳动可相互替代，且替代率边际递减。</p><span class="tag">切换观察：同一产出下的不同要素组合</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>等产量线上每一点产出相同。沿着曲线向右下移动，用更多资本替代更少劳动；越往右，替代同样一单位劳动所需的资本越多——这就是边际技术替代率递减。</div></div>
+ <div class="tabs"><button class="tab active" type="button" data-iso="both" aria-selected="true">两条等产量线</button><button class="tab" type="button" data-iso="cap" aria-selected="false">资本密集组合</button><button class="tab" type="button" data-iso="lab" aria-selected="false">劳动密集组合</button></div>
+ <div class="svgbox"><svg viewBox="0 0 620 300" role="img" aria-label="凸向原点的等产量线，展示资本与劳动的替代关系"><line x1="70" y1="250" x2="560" y2="250" stroke="#9aa8bf" stroke-width="2"/><line x1="70" y1="250" x2="70" y2="30" stroke="#9aa8bf" stroke-width="2"/><path d="M95 55 C220 70 360 140 520 245" fill="none" stroke="#12877a" stroke-width="4"/><path d="M95 130 C215 140 340 195 470 245" fill="none" stroke="#2f5fd0" stroke-width="4"/><circle id="isoCap" cx="430" cy="150" r="8" fill="#e8663c" stroke="#fff" stroke-width="2"/><circle id="isoLab" cx="180" cy="72" r="8" fill="#6a4bb5" stroke="#fff" stroke-width="2"/><text x="560" y="272" text-anchor="end" font-size="12" fill="#6b7894">劳动 L →</text><text x="24" y="34" font-size="12" fill="#6b7894">资本 K ↑</text><text x="300" y="40" font-size="12" fill="#12877a">较高产出等产量线</text><text x="300" y="120" font-size="12" fill="#2f5fd0">较低产出等产量线</text><text id="isoLabel" x="300" y="292" text-anchor="middle" font-size="12" fill="#6b7894">沿曲线右移：用资本替代劳动，替代越来越“贵”</text></svg></div>
+ <div class="note" id="isoNote">同一条等产量线上，产出相同。资本相对稀缺、劳动相对富裕时，经济偏向线的左上方（劳动密集）；资本相对富裕时，偏向右下方（资本密集）。</div>
+ <div class="note warn"><b>模型边界：</b>等产量线是生产函数的几何表达，用于理解要素替代的“方向”与“边际递减”；现实生产涉及多种要素、技术异质性与数据测量，图形仅为概念示意。</div>
+</div></div></section>
+
+<section id="t6"><div class="wrap"><div class="sec-head"><div class="sec-num">6</div><div><h2>多样化锥 · 经济发展为何从劳动密集走向资本密集？</h2><p>对应PPT第10—12、21页及讲义：按比较优势选择技术，得到最快增长。</p><span class="tag">林毅夫命名：比较优势发展战略</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>资本稀缺、劳动富裕时，劳动密集型产出更高；资本富裕后，资本密集型更划算。两条等产量线相切的扇形区域叫“多样化锥”，用哪种方式取决于禀赋。</div></div>
+ <div class="cone-opts">
+  <div class="cone-card active" type="button" data-cone="scarce"><div class="em">资本稀缺 · 劳动富裕</div><h3 style="font-size:15px;margin:5px 0">应选：劳动密集型技术</h3><p style="font-size:12.5px;color:var(--muted)">像年轻时体力好、本钱少，干体力活最划算。重工业（钢铁、飞机）天然资本密集，此时硬上代价高。</p></div>
+  <div class="cone-card" type="button" data-cone="abundant"><div class="em">资本富裕 · 劳动稀缺</div><h3 style="font-size:15px;margin:5px 0">应选：资本密集型技术</h3><p style="font-size:12.5px;color:var(--muted)">像中年后本钱多、体力下降，该买设备、做管理。轻工业（衣服、锅碗瓢盆）天然劳动密集。</p></div>
+ </div>
+ <div class="feedback" id="coneFeedback" aria-live="polite">点击左侧卡片切换观察：经济发展过程，就是资本积累快于劳动增长，轨迹从劳动密集区穿过多样化锥，进入资本密集区。</div>
+ <div class="note good">按林毅夫的命名，每一期都按比较优势选择最优生产方式，得到当期最大产出与最快积累——这就是“比较优势发展战略”。它不是“保守”，而是最快的赶超方式。</div>
+</div></div></section>
+
+<section id="t7"><div class="wrap"><div class="sec-head"><div class="sec-num">7</div><div><h2>发展战略模拟器 · 赶超为何可能拖慢增长？</h2><p>对应讲义：数值模拟显示，最优是“先劳动密集、后资本密集”，违背禀赋的赶超起点产出低。</p><span class="tag">互动：拖动资本禀赋，比较三条增长路径</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>资本稀缺时只用资本密集型技术，起点产出很低；只用劳动密集型，起点高但后期被超；最优是先劳动密集、后资本密集。赶超出于良好愿望，却会拖慢发展。</div></div>
+ <div class="path-stage">
+  <div><div class="range-row"><label for="endow">经济体的资本禀赋（示意）</label><output id="endowOut">低</output><input id="endow" type="range" min="0" max="100" step="1" value="20"></div><p class="small muted">拖动滑杆看不同禀赋下三种战略的“起点产出”与“长期潜力”：</p><div class="stat-grid"><div class="stat"><div class="v" id="pathCatch">—</div><div class="l">赶超战略·起点产出</div></div><div class="stat"><div class="v" id="pathComp">—</div><div class="l">比较优势·起点产出</div></div><div class="stat"><div class="v" id="pathVerdict">—</div><div class="l">当前更优战略</div></div></div></div>
+  <div class="path-visual"><div class="svgbox"><svg viewBox="0 0 460 230" role="img" aria-label="赶超战略与比较优势战略的产出路径对比"><line x1="45" y1="195" x2="440" y2="195" stroke="#9aa8bf" stroke-width="2"/><line x1="45" y1="195" x2="45" y2="20" stroke="#9aa8bf" stroke-width="2"/><path d="M50 175 C170 150 300 60 435 30" fill="none" stroke="#e8663c" stroke-width="3.5"/><path d="M50 90 C170 80 300 85 435 95" fill="none" stroke="#12877a" stroke-width="3.5"/><path d="M50 90 C170 75 300 45 435 25" fill="none" stroke="#2f5fd0" stroke-width="3" stroke-dasharray="6 4"/><text x="440" y="215" text-anchor="end" font-size="11" fill="#6b7894">时间 / 资本积累 →</text><text x="18" y="26" font-size="11" fill="#6b7894">产出</text><text x="300" y="30" font-size="11" fill="#e8663c">赶超：先资本密集</text><text x="300" y="82" font-size="11" fill="#12877a">只用劳动密集</text><text x="300" y="115" font-size="11" fill="#2f5fd0">最优：先劳动后资本</text></svg></div><p class="small muted" style="margin-top:8px">数值模拟是讲义用于说明机制的课堂示意，非真实GDP预测。</p></div>
+ </div>
+ <div class="note warn"><b>现实对照：</b>“两亿条裤子换一架飞机”的争论、“腾笼换鸟”式行政性产业升级，本质是同一问题：能否用行政力量跳过要素禀赋阶段。讲义的判断是——能跳一步，但跳不过整个楼梯。</div>
+</div></div></section>
+
+<section id="t8"><div class="wrap"><div class="sec-head"><div class="sec-num">8</div><div><h2>计划经济内生逻辑链 · 一连串“不得不”的结果</h2><p>对应讲义与PPT：依林毅夫框架，从要素禀赋到整套计划经济体制的因果链（配套讨论题第7题）。</p><span class="tag">点击每一步，看“如果不这样做会发生什么”</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>计划经济不是谁拍脑袋设计的。抓住“要素禀赋与发展战略的核心矛盾”，后面那一整套制度安排都能理解，不需要逐条背。这像给一台设计错方向的机器打补丁：齿轮咬不上加过渡轮，过渡轮带偏了再加限位器。</div></div>
+ <div class="chain" id="logicChain">
+  <div class="chain-step"><div class="top"><span class="no">1</span>资本稀缺的小农经济<span class="toggle">展开 ▾</span></div><div class="why">1952年农业就业占比超过80%，资本极度稀缺——这是整个链条的起点禀赋。</div></div>
+  <div class="chain-step"><div class="top"><span class="no">2</span>重工业优先的赶超战略<span class="toggle">展开 ▾</span></div><div class="why">外部安全压力与独立自主目标，催生“超英赶美”、以钢产量为目标的战略。如果不这样做，讲者认为在当时的安全环境下难以“站起来”。</div></div>
+  <div class="chain-step"><div class="top"><span class="no">3</span>扭曲宏观价格环境<span class="toggle">展开 ▾</span></div><div class="why">压低利率、工资、投入品与生活必需品价格，让重工业获得账面利润。不压低价格，重工业在稀缺资本下没有利润、活不下来。</div></div>
+  <div class="chain-step"><div class="top"><span class="no">4</span>以计划配置资源<span class="toggle">展开 ▾</span></div><div class="why">即使价格被压低，轻工业利润仍更高，资源会自发流向轻工业——必须用计划手段把资源投向重工业。</div></div>
+  <div class="chain-step"><div class="top"><span class="no">5</span>剥夺微观经营自主权<span class="toggle">展开 ▾</span></div><div class="why">企业拿到计划资源后仍有动力转向轻工业，因此必须取消企业自主决策，才能维持重工业优先。</div></div>
+  <div class="chain-step"><div class="top"><span class="no">6</span>建立人民公社<span class="toggle">展开 ▾</span></div><div class="why">城市工资被压低要求粮价也被压低，农民卖粮积极性下降，于是建立人民公社控制生产与余粮。</div></div>
+ </div>
+ <div class="flow" style="margin-top:16px"><span>宏观结构失衡</span><b>＋</b><span>微观激励不足（大锅饭）</span><b>＝</b><span>整套计划经济体制</span></div>
+ <div class="note">讲义强调：制度安排是“内生”的——每一步都是为上一步的矛盾打补丁。教学时建议让学生按讨论题第7题画出这条箭头链，并在每步旁写一句“如果不这样做会发生什么”。</div>
+</div></div></section>
+
+<section id="t9"><div class="wrap"><div class="sec-head"><div class="sec-num">9</div><div><h2>大跃进历史辩证账 · 成就与代价用两套账看</h2><p>对应PPT第15—20页与讲义：赶超战略的历史背景与代价，讲者强调辩证看待。</p><span class="tag">历史数据：均来自课件与讲义的历史引用</span></div></div>
+<div class="tool"><div class="boundaryQ"><b>能用“一五”时期的全部工业建设成果评价随后大跃进的成效吗？</b><br><button class="quickCheck" type="button" aria-expanded="false">查看解析 ＋</button><p hidden>不能。必须划清时间区间，区分此前建设、后续产出和同期民生代价。</p></div><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>评价历史不能只用一套账。既要看到重工业对民生的挤出，也要看到完整工业体系与集中力量办大事的能力。</div></div>
+ <div class="history-card">
+  <div class="stat-grid">
+   <div class="stat"><div class="v">&gt;80%</div><div class="l">1952年农业就业占比</div></div>
+   <div class="stat"><div class="v">156项</div><div class="l">“一五”苏联援建重点工程</div></div>
+   <div class="stat"><div class="v">110→44</div><div class="l">食糖产量（万吨，1959—60）</div></div>
+   <div class="stat"><div class="v">≈−27.3%</div><div class="l">1961年GDP增速</div></div>
+  </div>
+  <p style="font-size:13px;margin-top:12px">粗钢产量上升的同时，食糖产量从约110万吨降至约44万吨，反映重工业对民生产出的挤出；1960年GDP增速降至0，1961年约−27.3%，1960年人口约−1.5%。</p>
+  <div class="grid2" style="margin-top:12px"><div class="panel"><h3 style="color:var(--red)">代价账</h3><p>资源过度投入重工业与土法炼钢，民生与农业受挤出，出现严重经济困难。</p></div><div class="panel"><h3 style="color:var(--green)">成就账</h3><p>1964年第一颗原子弹爆炸，独立工业体系建成，形成国家执行力与集中力量办大事的能力。</p></div></div>
+ </div>
+ <div class="note warn"><b>辩证提示：</b>讲者态度是“有巨大成就，也付出了经济代价”。讲“代价”不等于否定工业化努力，讲“成就”也不等于回避失误。板书建议：把两套账并列，让学生判断“评价一段历史至少需要哪几个维度”。</div>
+</div></div></section>
+
+<section id="t10"><div class="wrap"><div class="sec-head"><div class="sec-num">10</div><div><h2>PPF与残差来源 · 生产总值“跳到边界”为何记成技术进步？</h2><p>对应讲义：生产方式选择、需求变化都会混入技术残差（讨论题第8、9题）。</p><span class="tag">切换三种情形，看生产点如何移动</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>PPF本身不可观测，能看到的只是实际产出点。资本和劳动没变，生产点却移向了更高效的位置——增长计量只能把这部分上升归入技术残差。</div></div>
+ <div class="tabs"><button class="tab active" type="button" data-ppf="catchup">赶超战略：偏重工业的点</button><button class="tab" type="button" data-ppf="advantage">转向比较优势：移向最优点</button><button class="tab" type="button" data-ppf="demand">需求不足：跳上PPF边界</button></div>
+ <div class="ppf-stage">
+  <div class="svgbox"><svg viewBox="0 0 460 260" role="img" aria-label="生产可能性边界与不同情形下生产点的移动"><line x1="55" y1="215" x2="440" y2="215" stroke="#9aa8bf" stroke-width="2"/><line x1="55" y1="215" x2="55" y2="25" stroke="#9aa8bf" stroke-width="2"/><path d="M60 40 C150 55 250 120 430 210" fill="none" stroke="#2f5fd0" stroke-width="4"/><path d="M70 120 L430 200" fill="none" stroke="#c8912a" stroke-width="2" stroke-dasharray="6 4"/><circle id="ppfPoint" cx="360" cy="80" r="9" fill="#e8663c" stroke="#fff" stroke-width="2"/><text x="440" y="238" text-anchor="end" font-size="11" fill="#6b7894">重工业品 →</text><text x="20" y="32" font-size="11" fill="#6b7894">轻工业品 ↑</text><text x="150" y="35" font-size="12" fill="#2f5fd0">PPF（产出边界）</text><text id="ppfPointLabel" x="300" y="70" font-size="11" fill="#c65a36">偏重工业的点</text></svg></div>
+  <div><div class="panel ppf-note"><h3 id="ppfTitle">情形一：赶超战略</h3><p id="ppfText">赶超战略选择PPF上偏重工业的点，总产值低于市场最优点——资源没有用在最合身的地方。</p></div><div class="note good" id="ppfInsight">结论：技术残差中至少一部分来自供给面的生产方式选择，以及需求面的变化；听到“TFP下降所以要创新”，应多问一句：这个TFP里到底装了什么？</div></div>
+ </div>
+</div></div></section>
+
+<section id="t11"><div class="wrap"><div class="sec-head"><div class="sec-num">11</div><div><h2>产业政策辩论台 · 什么时候该用，什么时候会做错？</h2><p>对应讲义第四部分：新贸易理论依据、新能源汽车案例、政府与市场边界。</p><span class="tag">不给立场，给条件</span></div></div>
+<div class="tool"><details class="boundaryQ"><summary>辨析　获得产业支持的企业增长更快，能说明政策有效吗？</summary><p>要排除原本就有竞争优势的企业更易获得支持的可能。可比较政策门槛附近企业的变化，并检查是否存在其他同步政策。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>产业政策有用、也应该用，但不能乱用——必须与要素禀赋结构匹配。林毅夫“有效市场与有为政府结合”的核心：先识别与禀赋匹配的产业，再克服市场失灵。</div></div>
+ <div class="tabs"><button class="tab active" type="button" data-policy="theory">① 理论依据</button><button class="tab" type="button" data-policy="case">② 新能源汽车案例</button><button class="tab" type="button" data-policy="boundary">③ 政府与市场边界</button></div>
+ <div class="tab-panel active" id="policy-theory"><div class="debate-stage"><div class="debate-card"><span class="pill">古典贸易理论</span><h3>绝对优势 / 比较优势 / 要素禀赋（H-O）</h3><p>预言贸易主要发生在禀赋不同的发达国家与发展中国家之间。比较优势发展战略的名称正来源于此。</p></div><div class="debate-card"><span class="pill">新贸易理论</span><h3>规模经济 + 战略性贸易理论</h3><p>产业内细分市场存在规模经济，谁先形成规模谁占先机；政府可扶持本国产业抢先形成规模——这为产业政策提供依据。</p></div></div><div class="note">奶茶店比喻：一条街只能养活一家奶茶店，谁先开谁占住位置。政府扶持就是帮本国企业在“谁先开”这一局里抢到先手。</div></div>
+ <div class="tab-panel" id="policy-case"><div class="stat-grid"><div class="stat"><div class="v">&lt;10→约50万</div><div class="l">汽车月度出口（辆，2020起）</div></div><div class="stat"><div class="v">世界第一</div><div class="l">2023年成为最大汽车出口国</div></div><div class="stat"><div class="v">≈2倍</div><div class="l">自主品牌销量／合资品牌</div></div><div class="stat"><div class="v">5%→≈50%</div><div class="l">新能源车占乘用车产量</div></div></div><div class="note">政策清单（讲义列举）：2012规划累计产销500万辆；2014起免征购置税；2015按续航补贴3.5/4.5/5.5万元并提出建1.2万个充换电站、480万个充电桩；2017双积分政策；此后持续十余年。讲者评价：可写入产业经济学教科书的成功案例。</div><div class="note">有趣的“意外”：出口大头仍是传统能源车，油车出口也翻数倍——新能源转型带动整条产业链升级（电池、电机、电控、品牌与配套），传统车跟着受益。政策打的是一个点，起作用的是一整条链。</div></div>
+ <div class="tab-panel" id="policy-boundary"><div class="hypothesis" style="border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：福利经济学定理说竞争均衡＝帕累托最优，因此“所有政府干预都会带来效率损失”。</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-policyquiz="yes">成立：干预都应避免</button><button class="choice" type="button" data-policyquiz="no">不成立：关键在“理想条件”与界限</button></div><div class="feedback" id="policyQuizFeedback" aria-live="polite"></div></div><div class="note">核心命题不是“干预好不好”，而是“界限在哪”，且界限依国情而定。中国的收入分配结构中公有制占重要地位，政府把收入转化为有效需求是其责任；在这种结构下，政府积极作为可能正是市场需要的。</div></div>
+ <div class="note warn"><b>口径与立场：</b>欧盟2024年4月发布712页报告，列出中国新能源车的购车补贴、税收减免、双积分、地方专项基金、国企主导、金融倾斜等所谓“扭曲”；讲者认为竞争对手的质疑反证政策有效——这是讲者的解读，属可讨论的观点，非定论。汽车出口与渗透率数据为讲义引用的特定年份数据。</div>
+</div></div></section>
+
+<section id="t12"><div class="wrap"><div class="sec-head"><div class="sec-num">12</div><div><h2>中国模式思辨角 · 是优势、泡沫，还是讲者立场？</h2><p>对应讲义第三部分：讲者认为存在中国模式且有普世价值——这是讲者立场，不是学界共识。</p><span class="tag">同一个机制，两种读法</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>讲者明确这是其立场，不是普遍共识。中国模式本质是对“中国做对了什么”的总结——既承认成功经验，也承认失败教训。分析必须放在具体宏观背景中，不能一概而论。</div></div>
+ <div class="grid2"><div class="panel"><h3>地方政府经营城市</h3><p>融资平台搞基建→推高地价房价→卖地变现→再搞基建，同时收获基建社会效益。讲者认为这是建立在土地公有制上的独特优势，是“基建狂魔”的法宝。</p></div><div class="panel"><h3>另一种读法</h3><p>同一机制也可能被读成庞氏骗局或地产泡沫，并埋下债务隐患。判断它是“优势”还是“泡沫”，关键看哪几个条件？</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">课堂追问：判断“经营城市”是优势还是泡沫，最该看什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-china="label">看口号：叫“模式”就是优势</button><button class="choice" type="button" data-china="condition">看条件：收益能否覆盖债务、是否形成真实资产</button></div><div class="feedback" id="chinaFeedback" aria-live="polite"></div></div>
+ <div class="reveal" id="chinaReveal">判断机制好坏，要落到可检验的条件上：基建是否形成能产生现金流的真实资产、土地财政的周期位置、债务期限与偿债来源、人口与产业支撑等。贴“模式”或“泡沫”标签都不构成分析。</div>
+ <div class="note warn"><b>立场提示：</b>“存在中国模式且有普世价值”是讲义所述讲者立场；时间视角应从1921年建党后的百年历程看，不能只截取改革开放四十年。讲者强调辩证看待改革开放前：计划经济看似弯路，但建成了完整工业门类、形成国家执行力——在当前外部封锁环境下仍有价值。课堂应呈现立场、理由与可能的反驳。</div>
+</div></div></section>
+
+<section id="questions"><div class="wrap"><div class="sec-head"><div class="sec-num">?</div><div><h2>课堂讨论题抽题器 · 从知识点走向机制解释</h2><p>依据讲义配套12道讨论题，一轮不重复，按“方法论—发展战略—产业政策”分层。</p><span class="tag">建议：回答须包含“机制＋证据”</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>抽题后先给1分钟独立思考，再按“观点—机制—证据—边界”四步回答。第7题最适合画图。</div></div>
+ <div class="question-box"><div class="qno" id="questionNo">本轮尚未抽题</div><div class="qtext" id="questionText">点击下方按钮，抽取一道第3讲讨论题。</div><div class="hint" id="questionHint">抽题后将显示思考线索，不直接给出标准答案。</div></div>
+ <div class="choice-row" style="margin-top:14px"><button class="btn" type="button" id="drawQuestion">🎲 抽一道题</button><button class="btn secondary" type="button" id="shuffleQuestions">重新洗牌</button></div><div class="feedback" id="questionStatus" aria-live="polite">本轮共12题，抽过的题目不会重复。</div>
+</div></div></section>
+
+<section id="reflection"><div class="wrap"><div class="sec-head"><div class="sec-num">✍</div><div><h2>课堂反思 · 从供给面走向需求面</h2><p>对应讲义结论：把东西生产出来（供给面）与把东西用掉、转化为福利（需求面），是两个环节。</p><span class="tag">三句话完成学习闭环</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>需求不是头脑中的欲望，而是有购买力支撑的有效需求。总产出等于总收入，购买力总量够，但若分配结构让“有欲望者没钱、有钱者没欲望”，有效需求就不足——归根结底是收入分配问题。下一讲正式进入需求面。</div></div>
+ <div class="reflect-grid"><div><label for="beforeText">1. 我原来认为……</label><textarea id="beforeText" placeholder="写下课前对“技术残差”“产业政策”的直觉判断"></textarea></div><div><label for="afterText">2. 今天我发现……</label><textarea id="afterText" placeholder="写下被修正的认识或新学到的机制"></textarea></div><div><label for="evidenceText">3. 我还需要什么证据？</label><textarea id="evidenceText" placeholder="写下需要的数据、比较或反例"></textarea></div></div><div class="choice-row" style="margin-top:12px"><button class="btn" type="button" id="makeReflection">生成反思摘要</button><button id="copyReflection" type="button">复制摘要</button><button id="saveNotes" type="button">下载摘要</button><button class="btn ghost" type="button" id="clearReflection">清空</button></div><span id="copyMsg" role="status"></span><div class="output" id="reflectionOutput" aria-live="polite"></div>
+</div></div></section>
+
+<section id="practice" data-n="3"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">练</div><div><h2>设备更多，为什么产出未必同比例增长？</h2><p>课后拓展 · 增长核算、全要素生产率、产业政策</p></div></div>
+ <div class="tool"><div class="labColumns"><div><h3>从案例到模型</h3><p>同样引进自动化设备，两家零部件厂的成品率不同。技术工人、稳定供电和订单密度都会影响设备能否充分利用。</p><p>等产量线表示实现同一产量的不同投入组合。企业还要比较要素价格。即便某条生产线在沿海工厂成本最低，换一个地区也要重算物流、维护和培训成本。</p><p>用柯布—道格拉斯生产函数做增长核算。资本弹性取0.4，劳动投入不变，增速均用对数变化率表示。剩余项可能包含利用率、组织效率和测量误差。</p></div>
+ <div class="labBox"><label for="caseX">产出对数增速（%）<output id="xVal"></output></label><input type="range" id="caseX" min="-5" max="15" value="6" step="1"><label for="caseY">资本对数增速（%）<output id="yVal"></output></label><input type="range" id="caseY" min="0" max="25" value="10" step="1"><div aria-live="polite">全要素生产率对数增速<br><b id="outCase"></b> %</div><div>产出增速 − 0.4 × 资本增速</div><small>模拟数据，仅用于比较情景。结果最多保留两位小数。</small></div></div>
+ <h3>检验你的判断</h3><div class="caseQ"><b>增长核算残差可以直接解释为技术创新的因果效应。</b><br><button data-ok="0" aria-pressed="false">正确</button><button data-ok="1" aria-pressed="false">错误</button><p class="answerCase" aria-live="polite" hidden><strong></strong>核算分解无法排除遗漏投入与周期波动。</p></div><div class="caseQ"><b>产出增速不变，原来漏计了一部分资本增长。补计后残差怎样变化？</b><br><button data-ok="1" aria-pressed="false">下降</button><button data-ok="0" aria-pressed="false">上升</button><p class="answerCase" aria-live="polite" hidden><strong></strong>资本贡献上调，相同产出中留给残差的部分减少。</p></div>
+ <details><summary>课堂追问 · 如何判断新能源汽车产业园新增产出是否来自技术改进？</summary><p>比较同类厂的投入、良品率与开工率，检查补贴前趋势和订单变化。</p></details><p>查证线索　国家统计局工业产能利用率数据与固定资产投资指标解释，投资流量不能直接替代资本存量。</p>
+ <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
+ <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section>
+<section id="guide"><div class="wrap"><div class="sec-head"><div class="sec-num">教</div><div><h2>教师使用指南 · PPT对应关系与授课提醒</h2><p>工具箱不替代讲义和PPT，而是把关键概念转化为可操作的课堂任务。</p></div></div>
+<div class="tool"><div class="guide-grid">
+ <div class="guide-card"><h3>建议课堂使用顺序</h3><ul><li>科学性补充：均衡vs非理性、碗中小球。</li><li>发展战略：残差黑箱、两类技术、等产量线与多样化锥、发展战略模拟。</li><li>历史与体制：计划经济内生链、大跃进辩证账。</li><li>残差来源：PPF三种情形切换。</li><li>模式与政策：产业政策辩论、中国模式思辨。</li><li>收尾：抽题器与三句话反思，引出需求面。</li></ul></div>
+ <div class="guide-card"><h3>PPT页码对应（共22页）</h3><ul><li>第2—3页：技术残差主导波动（数据来源Wind）。</li><li>第4页：研究宏观的三个层次；第5—6页：两类技术与生产函数。</li><li>第7—12页：等产量线、多样化锥、比较优势发展战略。</li><li>第13—20页：农业份额、80%劳动力、赶超与大跃进、156项、大炼钢铁、三年困难、原子弹。</li><li>第21页：不同资本密集度生产技术（据林毅夫《中国的奇迹》图2.2）。</li><li>第22页：为何重温改革开放前的经济历史。</li></ul></div>
+ <div class="guide-card"><h3>主要来自讲义的扩展内容</h3><ul><li>均衡为何主流、静态分析、碗中小球、主动投资是艺术。</li><li>技术残差拆黑箱的具体数字、扫地例子、多样化锥命名。</li><li>计划经济体制内生逻辑、赶超战略代价的辩证评价。</li><li>中国模式（讲者立场）、新贸易理论、新能源汽车案例、政府与市场边界。</li></ul><p style="margin-top:7px">当前PPT没有为上述每个主题提供独立页面，建议用互动模块辅助口头讲授。</p></div>
+ <div class="guide-card"><h3>授课前须注意的材料差异</h3><ul><li>课件封面写“第6讲”，讲义与文件名写“第3讲”，本工具按课程序列称第3讲；内容一致。</li><li>课件标题“发展战略与经济绩效”，讲义标题“中国经济供给面的进一步分析”，为同一讲。</li><li>增长分解、1961年−27.3%、钢产量、新能源汽车数据均为历史引用，标明年份。</li><li>“中国模式有普世价值”“竞争对手质疑反证政策有效”等为讲者观点，课堂宜呈现立场与反驳。</li></ul></div>
+</div>
+<div class="note warn"><b>数据使用原则：</b>工具箱保留原始材料中的历史数据与作者估算，不擅自把不同年份、不同口径的数据拼接。若用于公开课件、论文或政策报告，应回到Wind、林毅夫《中国的奇迹》、国家统计局等原始来源复核。</div>
+<div class="note"><b>运行说明：</b>本工具箱为单文件HTML，无需联网、无需安装插件。下载后用Chrome、Edge等现代浏览器打开即可。刷新页面可恢复初始状态；模拟器与课堂输入均在当前页面内运行，不会上传或保存学生输入。</div>
+</div></div></section>
+<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="lecture-02.html">← 上一讲</a><a href="#reflection">课堂反思</a><a href="lecture-04.html">下一讲 →</a></div><footer><div class="wrap">西藏大学《宏观经济学：中国视角》· 第3讲互动教学工具箱｜教学辅助材料，概念和数据以正式课件、讲义及可核验来源为准</div></footer>
+<button id="backTop" type="button" aria-label="返回顶部">↑</button>
+
+<script>
+'use strict';
+const $ = (s,root=document)=>root.querySelector(s);
+const $$ = (s,root=document)=>Array.from(root.querySelectorAll(s));
+const setText=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=String(value)};
+
+/* Tool 1: equilibrium vs irrational */
+$$('[data-sci]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-sci]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.sci==='disagree';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('sciFeedback',ok?'判断正确。这是讲义要澄清的误解。':'再想想：讲义说行为经济学是“补丁”还是“新地基”？最优与非最优哪个可能性更多？');
+  $('#sciReveal').classList.add('show');
+}));
+
+/* Tool 2: bowl / static vs dynamic */
+$$('[data-staticquiz]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-staticquiz]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.staticquiz==='art';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('staticQuizFeedback',ok?'正确。讲义认为打败市场靠发现非均衡与非有效，更接近艺术；金融理论提供风险—收益权衡，但不预测明天哪只股票涨。':'再想想：均衡框架能算出“停在哪”，但“打败市场”要找的是别人没发现的偏差。');
+}));
+
+/* Tool 3: open black box */
+$('#openBox').addEventListener('click',()=>{const r=$('#boxReveal');const show=!r.classList.contains('show');r.classList.toggle('show',show);$('#openBox').textContent=show?'🔒 收起黑箱':'🔓 打开黑箱'});
+
+/* Tool 4: two kinds of technology */
+$$('[data-tech]').forEach(btn=>btn.addEventListener('click',()=>{
+  const isA=btn.dataset.tech==='A';
+  btn.classList.add('done');
+  setText('techFeedback',(isA?'归类：A（越高越好）——':'归类：α（越合适越好）——')+btn.dataset.why);
+}));
+
+/* Tool 5: isoquant lines */
+const isoText={both:'沿曲线右移：用资本替代劳动，替代越来越“贵”',cap:'资本密集组合：线偏右下，用较多资本替代较少劳动',lab:'劳动密集组合：线偏左上，用较多劳动替代较少资本'};
+$$('[data-iso]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-iso]').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-selected','false')});
+  btn.classList.add('active');btn.setAttribute('aria-selected','true');
+  const k=btn.dataset.iso;setText('isoLabel',isoText[k]);
+  $('#isoCap').style.opacity=(k==='lab')?'0.25':'1';$('#isoLab').style.opacity=(k==='cap')?'0.25':'1';
+}));
+
+/* Tool 6: diversification cone */
+$$('[data-cone]').forEach(card=>card.addEventListener('click',()=>{
+  $$('[data-cone]').forEach(c=>c.classList.remove('active'));card.classList.add('active');
+  setText('coneFeedback',card.dataset.cone==='scarce'?'资本稀缺、劳动富裕：劳动密集型技术产出更高。像年轻时体力好、本钱少，干体力活最划算。':'资本富裕、劳动稀缺：资本密集型技术更划算。像中年后本钱多、体力下降，该买设备、做管理。');
+}));
+
+/* Tool 7: development strategy simulator */
+const endow=$('#endow');
+function updatePath(){const e=Number(endow.value);setText('endowOut',e<35?'低':e<70?'中':'高');const catchUp=Math.round(20+e*0.75),comp=Math.round(85-e*0.05);setText('pathCatch',catchUp);setText('pathComp',comp);setText('pathVerdict',e<50?'比较优势':'接近切换')}
+endow.addEventListener('input',updatePath);updatePath();
+
+/* Tool 8: logic chain steps */
+$$('#logicChain .chain-step').forEach(step=>{
+  const top=step.querySelector('.top');top.addEventListener('click',()=>{const open=!step.classList.contains('open');step.classList.toggle('open',open);const t=step.querySelector('.toggle');if(t)t.textContent=open?'收起 ▴':'展开 ▾'});
+});
+
+/* Tool 10: PPF scenarios */
+const ppfData={catchup:{title:'情形一：赶超战略',text:'赶超战略选择PPF上偏重工业的点，总产值低于市场最优点——资源没有用在最合身的地方。',x:360,y:80,label:'偏重工业的点'},advantage:{title:'情形二：转向比较优势',text:'即使资本和劳动没变，生产点沿PPF移向市场最优点，总产值上升。资本与劳动贡献未变，多出部分被记入技术残差。',x:210,y:120,label:'市场最优点（切点）'},demand:{title:'情形三：需求不足→跳上边界',text:'长期有效需求不足使实际产出落在PPF内部；政策补上需求后，产出从PPF内跳到边界上，资本和劳动同样没变，却被解释为残差上升。',x:300,y:160,label:'PPF内部→边界'}};
+$$('[data-ppf]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-ppf]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+  const d=ppfData[btn.dataset.ppf];setText('ppfTitle',d.title);setText('ppfText',d.text);setText('ppfPointLabel',d.label);
+  $('#ppfPoint').setAttribute('cx',String(d.x));$('#ppfPoint').setAttribute('cy',String(d.y));
+}));
+
+/* Tool 11: policy tabs + quiz */
+$$('[data-policy]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-policy]').forEach(b=>b.classList.remove('active'));
+  $$('.tab-panel[id^="policy-"]').forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');$('#policy-'+btn.dataset.policy).classList.add('active');
+}));
+$$('[data-policyquiz]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-policyquiz]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.policyquiz==='no';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('policyQuizFeedback',ok?'正确。“理想条件”正是现实里最缺的；真正的命题是“界限在哪”，且界限依国情而定。':'再想想：福利经济学定理的前提是“理想条件”，现实里具备吗？');
+}));
+
+/* Tool 12: China model */
+$$('[data-china]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-china]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.china==='condition';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('chinaFeedback',ok?'正确。判断机制好坏要落到可检验的条件上，贴标签不构成分析。':'再想想：讲义强调具体问题具体分析，判断应落在哪些可核验的条件上？');
+  $('#chinaReveal').classList.add('show');
+}));
+
+/* Discussion question drawer: no repeats within a round */
+const questions=[
+ {q:'为什么非理性经济学只能作为均衡经济学的补充，而不能取代主流？',h:'抓住“最优唯一、非最优无穷”；偏差假设的武断性与偏差可被市场磨平。'},
+ {q:'为什么说均衡分析本质上是静态分析？碗中小球例子说明了什么？',h:'均衡对应静力学；缺 F=ma 那样描述非均衡行为的规律，主动投资更接近艺术。'},
+ {q:'增长计量中的“技术残差”与日常所说的“技术”有什么不同？',h:'残差=资本劳动解释不了的部分，是“对无知的度量”；日常技术指工艺水平提高。'},
+ {q:'扫地例子如何说明“最合适的技术”不是“越先进越好”？',h:'人多经费少买扫帚、人少经费多买机器人；取决于要素禀赋， akin 鞋码合脚。'},
+ {q:'什么是多样化锥？为什么经济发展会经历从劳动密集型到资本密集型的切换？',h:'资本积累快于劳动增长，轨迹穿过多样化锥；每期按比较优势选技术增长最快。'},
+ {q:'赶超战略的动机是什么？为什么它可能拖慢而不是加快经济发展？',h:'外部安全压力与“站起来”；违背禀赋使起点产出低；能跳一步跳不过整个楼梯。'},
+ {q:'请用“要素禀赋—发展战略—价格扭曲—计划配置—微观激励”的链条解释计划经济体制的形成。',h:'用工具8的箭头链作答，每步旁写“如果不这样做会发生什么”。'},
+ {q:'生产方式选择的变化为什么会被增长计量误认为技术进步？',h:'资本和劳动没变，生产点沿PPF移向最优点，产值上升被记入残差。'},
+ {q:'有效需求变化为什么也可能被误认为技术残差变化？',h:'Y*不可观测，用Y估计；需求不足使Y<Y*，政策补需求后“跳”上边界被记为残差上升。'},
+ {q:'新贸易理论为什么为产业政策提供依据？新能源汽车案例说明了什么？',h:'规模经济与先发优势；政策打一个点、起作用是一整条链；注意讲者立场与数据年份。'},
+ {q:'为什么讲者说“需求不足归根结底是收入分配问题”？',h:'总产出=总收入，购买力总量够；分配错配使有欲望者无购买力、有购买力者无欲望。'},
+ {q:'“中国模式有普世价值”是讲者立场还是学界共识？课堂应如何呈现？',h:'是讲者立场；呈现立场、理由与可能反驳；从百年历程辩证看待改革开放前。'}
+];
+let bag=[],drawn=0;
+function shuffleQuestionBag(){bag=questions.map((_,i)=>i);for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}drawn=0;$('#drawQuestion').disabled=false;$('#drawQuestion').textContent='🎲 抽一道题';setText('questionNo','本轮尚未抽题');setText('questionText','点击下方按钮，抽取一道第3讲讨论题。');setText('questionHint','抽题后将显示思考线索，不直接给出标准答案。');setText('questionStatus','已重新洗牌。本轮共12题，抽过的题目不会重复。')}
+function drawQuestion(){if(!bag.length){setText('questionStatus','本轮12道题已全部抽完，请重新洗牌。');$('#drawQuestion').disabled=true;return}const i=bag.pop(),item=questions[i];drawn++;setText('questionNo','本轮第'+drawn+'/12题');setText('questionText',item.q);setText('questionHint','思考线索：'+item.h);setText('questionStatus','已抽取'+drawn+'题，剩余'+bag.length+'题。');if(!bag.length){$('#drawQuestion').disabled=true;$('#drawQuestion').textContent='本轮已抽完'}}
+$('#drawQuestion').addEventListener('click',drawQuestion);$('#shuffleQuestions').addEventListener('click',shuffleQuestionBag);shuffleQuestionBag();
+
+/* Reflection */
+$('#makeReflection').addEventListener('click',()=>{const a=$('#beforeText').value.trim(),b=$('#afterText').value.trim(),c=$('#evidenceText').value.trim();if(!a&&!b&&!c){$('#reflectionOutput').textContent='请至少填写一项，再生成反思摘要。';$('#reflectionOutput').classList.add('show');return}$('#reflectionOutput').textContent='第3讲课堂反思\n\n1. 我原来认为：\n'+(a||'（尚未填写）')+'\n\n2. 今天我发现：\n'+(b||'（尚未填写）')+'\n\n3. 我还需要什么证据：\n'+(c||'（尚未填写）');$('#reflectionOutput').classList.add('show')});
+
+$('#clearReflection').addEventListener('click',()=>{['#beforeText','#afterText','#evidenceText'].forEach(s=>$(s).value='');$('#reflectionOutput').textContent='';$('#reflectionOutput').classList.remove('show')});
+
+/* Back to top */
+const backTop=$('#backTop');window.addEventListener('scroll',()=>backTop.classList.toggle('show',window.scrollY>500),{passive:true});backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+</script>
+<script>;(()=>{
+ const get=id=>document.getElementById(id), panel=get('practice'), n=panel.dataset.n
+ const storeKey='macro.zh.v2:'+location.pathname.split('/chapters/')[0]+':'
+ function save(k,v){try{localStorage.setItem(storeKey+k,v);return true}catch{return false}}
+ function read(k){try{return localStorage.getItem(storeKey+k)}catch{return null}}
+ save('last',n)
+ const mark=get('lessonDone')
+ function refresh(){const done=read(n)==='1';mark.textContent=done?'已完成 ✓ · 撤销':'标记本讲已完成';mark.setAttribute('aria-pressed',done)}
+ refresh()
+ mark.onclick=()=>{if(save(n,read(n)==='1'?'0':'1'))refresh();else get('lessonMsg').textContent='浏览器未开放本地存储，无法保存进度。'}
+ const xInput=get('caseX'),yInput=get('caseY')
+ function update(){
+  const x=+xInput.value,y=+yInput.value
+  get('xVal').textContent=x;get('yVal').textContent=y
+  get('outCase').textContent=Number((x-.4*y).toFixed(2)).toLocaleString('zh-CN')
+ }
+ xInput.oninput=yInput.oninput=update;update()
+ panel.querySelectorAll('[data-ok]').forEach(b=>b.onclick=()=>{
+  const row=b.parentElement
+  row.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',t===b))
+  row.querySelector('strong').textContent=b.dataset.ok==='1'?'回答正确。':'再想一想。'
+  row.lastElementChild.hidden=false
+ })
+ get('labResetAll').onclick=()=>{
+  for(const e of [xInput,yInput])e.value=e.defaultValue
+  update()
+  panel.querySelectorAll('[data-ok]').forEach(b=>b.setAttribute('aria-pressed','false'))
+  panel.querySelectorAll('.answerCase').forEach(e=>e.hidden=true)
+  panel.querySelectorAll('details').forEach(e=>e.open=false)
+ }
+ const msg=get('copyMsg'),out=get('reflectionOutput'),fields=['beforeText','afterText','evidenceText'].map(get)
+ function summary(){get('makeReflection').click();return fields.some(e=>e.value.trim())?out.textContent:''}
+ function clearMsg(){msg.textContent=''}
+ fields.forEach(e=>e.addEventListener('input',()=>{clearMsg();out.textContent='';out.classList.remove('show')}))
+ get('clearReflection').addEventListener('click',clearMsg)
+ get('makeReflection').addEventListener('click',clearMsg)
+ get('copyReflection').onclick=async()=>{
+  const s=summary();if(!s)return
+  try{await navigator.clipboard.writeText(s);msg.textContent='摘要已复制。'}catch{
+   const r=document.createRange();r.selectNodeContents(out);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r)
+   msg.textContent='已选中摘要，请按 Ctrl+C、⌘C 或长按复制。'
+  }
+ }
+ get('saveNotes').onclick=()=>{
+  const s=summary();if(!s)return
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',s],{type:'text/plain;charset=utf-8'}));a.download='第'+n+'讲课堂反思.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+ }
+ document.querySelectorAll('div.cone-card,.chain-step .top,div.jar-card,div.sys-card,div.money-card,div.regime-card,div.opt-card,div.shock-card,div.lever-card,div.scenario[data-sc],div.contra-card,div.school-card,div.para-card,div.worldview-card,div.boundary-card,div.three-card,div.evidence-card[data-window],div.account-card[data-acct],div.know-card,div.rung').forEach(el=>{
+  if(el.tabIndex>=0)return
+  el.tabIndex=0;el.setAttribute('role','button')
+  el.addEventListener('keydown',e=>{if(e.target===el&&['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+ })
+ document.querySelectorAll('input[type=range]').forEach(e=>{if(!e.labels.length&&!e.hasAttribute('aria-label'))e.setAttribute('aria-label',e.previousElementSibling?.textContent||e.closest('section').querySelector('h2').textContent)})
+ const nav=document.querySelector('nav.nav .wrap')
+ function align(){const a=Array.from(nav.querySelectorAll('a')).find(a=>a.hash===location.hash);if(a)nav.scrollLeft=a.offsetLeft-40}
+ window.addEventListener('hashchange',align);align()
+})()
+</script><script>;(()=>{
+ const n=+document.querySelector('#practice').dataset.n
+ function wire(selector,notes){
+  document.querySelectorAll(selector).forEach((el,j)=>{
+   const content=notes?document.createElement('div'):el.querySelector('p')
+   if(!content)return
+   if(notes){content.textContent=notes[j];el.append(content)}
+   content.classList.add('moreCase')
+   el.classList.add('caseExpand')
+   el.tabIndex=0;el.setAttribute('role','button')
+   const indicator=document.createElement('span')
+   indicator.className='caseToggle';el.append(indicator)
+   function show(open){
+    content.hidden=!open;el.setAttribute('aria-expanded',open)
+    indicator.textContent=open?'收起 −':notes?'展开辨析 ＋':'查看详情 ＋'
+   }
+   show(false)
+   el.addEventListener('click',()=>show(content.hidden))
+   el.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+  })
+ }
+ if(n===6||n===7)wire('.crisis-grid .crisis-card')
+ if(n>=10&&n<=13)wire('.tl-item')
+ if(n===10)wire('.road-step')
+ if(n===11){
+  wire('#t4 .gap-step',['实际产出98、潜在产出100，缺口为−2%。即使今年增长很快，也可能还没有补足过去的缺口。','订单回暖时，企业可能先增加工时再招聘。失业率与缺口的对应关系会随劳动参与率变化。','需求扩张可使产出与价格同向变化。若原材料涨价导致供给收缩，二者可能反向变化。','给定预期和供给条件，短期存在这种经验关系。预期调整后，曲线位置也会改变。'])
+  wire('#t7 .gap-step',['承诺能否影响工资谈判，取决于公众是否相信政策会兑现。','工资合同已确定时，意外的物价上涨可能暂时降低实际工资。','理性预期下，劳动者会把可预见的偏离提前计入合同。','讨论规则和信誉如何改变决策者事后偏离承诺的激励。'])
+  wire('.steril-card .chain>div',['商业银行买入客户外汇。若央行不参与，不必然新增基础货币。','央行买入外汇并增加商业银行准备金，资产负债表两侧同时扩大。','发行央票可吸收准备金。上调法定准备金率主要改变可用准备金结构，两种操作要区分。'])
+ }
+ if(n===12){
+  wire('.soft-step',['比较居民、企业和政府部门的储蓄，避免把总量当成单一主体的选择。','检查股权集中度、利润分配方案和小股东表决权。','低分红也可能源于高回报再投资，需结合未来可分配现金流估值。','资本利得可能反映盈利改善，不能全部归为投机。','比较不同市场的换手率、估值与新股融资规模。','股权和债务可以并存。抵押条件、税制和风险分担都会影响选择。'])
+  wire('.land-step',['核对政策针对的土地用途与实施日期。','地方政府还需权衡招商、就业与公共服务目标。','观察住宅用地成交、开工和竣工之间的时间差。','区分信贷收紧与供给调整，比较不同城市的人口流入和库存。'])
+ }
+ if(n===13)wire('.mirror-card',['查资金流量表，核对居民财产收入与企业留存收益的关系。','查社会融资与贷款投向。增量、存量和期限不能混作同一个指标。'])
+ if(n===14){wire('.dig-card');wire('.bond-card')}
+ if(n===15){
+  wire('#t5 .grid3 .panel')
+  wire('.rate-step',['先问原有利率限制是否造成资金错配。','若借款人预期有人兜底，报价就未必反映项目真实回报。','核对国发〔2014〕43号文件中政府债务与企业债务的界限。','区分维持在建项目与新开低回报项目的成本。','比较置换前后的付息负担、偿债期限和责任主体。'])
+ }
+})()
+document.querySelectorAll('.quickCheck').forEach(el=>el.addEventListener('click',()=>{
+ const p=el.nextElementSibling;p.hidden=!p.hidden
+ el.textContent=p.hidden?'查看解析 ＋':'收起解析 −'
+ el.setAttribute('aria-expanded',!p.hidden)
+}))
+</script></body>
+</html>

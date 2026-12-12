@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1d376c">
+<title>宏观经济学：中国视角｜第5讲互动教学工具箱 · 西藏大学课程网站</title>
+<style>
+:root{--ink:#1a2744;--ink2:#33436a;--muted:#6b7894;--line:#e3e8f2;--bg:#f4f6fb;--card:#fff;--accent:#2f5fd0;--accent2:#e8663c;--gold:#c8912a;--teal:#12877a;--purple:#6a4bb5;--red:#c9372c;--green:#1f8a4c;--shadow:0 6px 22px rgba(26,39,68,.09);--shadow2:0 12px 34px rgba(26,39,68,.14);--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:78px}body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}button,input,textarea{font:inherit}[hidden]{display:none!important}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid rgba(47,95,208,.35);outline-offset:2px}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#16264c 0%,#274a8e 55%,#2f5fd0 100%);color:#fff;padding:56px 0 86px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-140px;top:-160px;background:radial-gradient(circle,rgba(232,102,60,.35),transparent 68%)}.hero:before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;left:-120px;bottom:-180px;background:radial-gradient(circle,rgba(200,145,42,.25),transparent 68%)}.hero .wrap{position:relative;z-index:1}.badge{display:inline-block;font-size:13px;letter-spacing:1px;padding:6px 15px;border:1px solid rgba(255,255,255,.4);border-radius:30px;margin-bottom:18px;background:rgba(255,255,255,.08)}.hero h1{font-size:clamp(29px,5vw,45px);font-weight:800;letter-spacing:1px;line-height:1.25}.hero h1 .hl{color:#ffd98a}.hero .sub{font-size:16px;opacity:.93;margin-top:14px;max-width:880px}.hero .meta{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:24px;font-size:13.5px;opacity:.95}.hero .meta b{color:#ffd98a}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.nav .wrap{display:flex;gap:5px;overflow-x:auto;padding:9px 20px;scrollbar-width:thin}.nav a{flex:0 0 auto;font-size:13px;font-weight:650;color:var(--ink2);text-decoration:none;padding:7px 11px;border-radius:20px;white-space:nowrap;transition:.2s}.nav a:hover,.nav a:focus-visible{background:#eaf0ff;color:var(--accent)}.nav a .n{color:var(--accent2);margin-right:3px}
+section{padding:44px 0 5px}.sec-head{display:flex;align-items:flex-start;gap:15px;margin-bottom:22px}.sec-num{flex:0 0 auto;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#5b86e5);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800;box-shadow:var(--shadow)}.sec-head h2{font-size:clamp(20px,3vw,25px);line-height:1.35}.sec-head p{color:var(--muted);font-size:14px;margin-top:4px}.sec-head .tag{display:inline-block;font-size:12px;color:var(--accent2);background:#fff1ea;border-radius:12px;padding:2px 10px;margin-top:8px;font-weight:650}
+.ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:8px}.ov .c{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);border-top:4px solid var(--accent)}.ov .c:nth-child(2){border-color:var(--accent2)}.ov .c:nth-child(3){border-color:var(--teal)}.ov .c h3{font-size:16px;margin-bottom:7px}.ov .c p{font-size:13px;color:var(--muted)}.ov .c .k{font-size:11.5px;color:var(--accent);font-weight:750;margin-bottom:5px}
+.tool{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:24px;margin-bottom:18px;overflow:hidden}.tool-tip{display:flex;gap:10px;align-items:flex-start;background:#f0f5ff;border-left:4px solid var(--accent);border-radius:8px;padding:11px 14px;font-size:13px;color:var(--ink2);margin-bottom:18px}.tool-tip .ic{flex:0 0 auto;font-size:16px}.tool-tip b{color:var(--accent)}.note{font-size:12.5px;color:var(--muted);background:#f8f9fc;border:1px solid var(--line);border-radius:9px;padding:10px 12px;margin-top:14px}.warn{background:#fff7e9;border-color:#f1d9a7;color:#805b16}.good{background:#effaf4;border-color:#c9ead5;color:#21633c}.muted{color:var(--muted)}.small{font-size:12px}.strong{font-weight:800;color:var(--accent)}
+.btn,.small-btn{border:0;border-radius:9px;padding:9px 14px;background:var(--accent);color:#fff;font-size:13px;font-weight:700;transition:.18s}.btn:hover,.small-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}.btn.secondary,.small-btn.secondary{background:#edf2ff;color:var(--accent);border:1px solid #d5e0ff}.btn.ghost{background:#fff;color:var(--ink2);border:1px solid var(--line)}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}.choice-row{display:flex;gap:8px;flex-wrap:wrap}.choice{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;padding:8px 11px;font-size:12.5px;font-weight:650}.choice:hover{border-color:var(--accent)}.choice.correct{border-color:var(--green);background:#eafaf0;color:#176b3a}.choice.incorrect{border-color:var(--red);background:#fdeeed;color:#a3281f}.feedback{min-height:22px;font-size:12.5px;color:var(--muted);margin-top:8px}.reveal{display:none;margin-top:12px;padding:12px;background:#f5f8ff;border-radius:9px;font-size:13px;color:var(--ink2)}.reveal.show{display:block;animation:fade .25s}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.panel{border:1px solid var(--line);border-radius:13px;padding:16px;background:linear-gradient(160deg,#fff,#f8faff)}.panel h3{font-size:15px;margin-bottom:7px}.panel p{font-size:13px;color:var(--muted)}.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}.stat{background:#f7f9fd;border:1px solid var(--line);border-radius:11px;padding:13px}.stat .v{font-size:25px;font-weight:850;color:var(--accent);line-height:1.2}.stat .l{font-size:11.5px;color:var(--muted);margin-top:5px}.range-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;margin:12px 0}.range-row label{font-size:13px;font-weight:650}.range-row output{font-size:13px;color:var(--accent);font-weight:800;min-width:64px;text-align:right}.range-row input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--accent)}.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0}.flow span{border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:#fff;font-size:12.5px;font-weight:650}.flow b{color:var(--accent2)}.formula{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--accent);font-weight:700;margin:8px 0}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 10px}.tab{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:9px;padding:8px 12px;font-size:12.5px;font-weight:700}.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}.tab-panel{display:none}.tab-panel.active{display:block;animation:fade .25s}.svgbox{background:#fafbfe;border:1px solid var(--line);border-radius:12px;padding:8px}.svgbox svg{width:100%;height:auto;display:block}
+/* tool-specific */
+.tp-stage{display:grid;grid-template-columns:1fr 1fr;gap:15px;align-items:center}.tp-gauge{border-radius:14px;background:linear-gradient(145deg,#f0f5ff,#e3ecff);padding:18px;text-align:center}.tp-gauge .big{font-size:30px;font-weight:850;color:var(--accent)}.tp-gauge .cap{font-size:12px;color:var(--muted);margin-top:5px}.scenario-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.scenario{border:1px solid var(--line);border-radius:10px;padding:12px;font-size:12.5px}.scenario.hi{border-color:var(--accent2);background:#fff6f1}
+.gov-layer{display:grid;grid-template-columns:1fr 1fr;gap:13px}.gov-card{border:1px solid var(--line);border-radius:12px;padding:15px}.gov-card .pill{display:inline-block;font-size:11px;border-radius:20px;padding:3px 9px;background:#eef3ff;color:var(--accent);font-weight:700;margin-bottom:7px}.gov-card h3{font-size:14px}.gov-card p{font-size:12.5px;color:var(--muted)}
+.case-card{border:1px solid var(--line);border-radius:12px;padding:15px}.case-card .yr{font-size:11.5px;color:var(--accent2);font-weight:800}.case-card h3{font-size:14px;margin:4px 0}.case-card p{font-size:12.5px;color:var(--muted)}.case-card .q{font-size:12.5px;font-weight:700;color:var(--accent);margin-top:9px}
+.veil-eq{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;text-align:center}.veil-box{border:1px solid var(--line);border-radius:13px;padding:18px;background:#fbfcff}.veil-box .num{font-size:28px;font-weight:850;color:var(--accent)}.veil-box .cap{font-size:12px;color:var(--muted);margin-top:4px}.veil-eq .eq{font-size:26px;font-weight:850;color:var(--accent2)}
+.jar-stage{display:grid;grid-template-columns:1fr 1fr;gap:14px}.jar-card{border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center}.jar-card .amount{font-size:30px;font-weight:850;color:var(--accent)}.jar-card .amount.borrow{color:var(--green)}.jar-card .cap{font-size:12px;color:var(--muted);margin-top:5px}.jar-card.active{border-color:var(--accent);background:#f5f8ff}
+.plan-flow{display:grid;gap:9px}.plan-step{border:1px solid var(--line);border-radius:11px;background:#fbfcff;padding:12px 14px}.plan-step .no{font-size:11px;color:var(--accent);font-weight:800}.plan-step b{display:block;font-size:13.5px;margin:3px 0}.plan-step span{font-size:12px;color:var(--muted)}
+.question-box{background:linear-gradient(145deg,#1c2e58,#315aa7);color:#fff;border-radius:14px;padding:22px}.question-box .qno{font-size:12px;color:#ffd98a;font-weight:750}.question-box .qtext{font-size:18px;font-weight:750;line-height:1.5;margin:9px 0}.question-box .hint{font-size:13px;color:rgba(255,255,255,.82);border-top:1px solid rgba(255,255,255,.2);padding-top:11px}.question-box .btn{background:#ffd98a;color:#24365e}.reflect-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.reflect-grid label{display:block;font-size:12px;font-weight:750;margin-bottom:6px}.reflect-grid textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;resize:vertical;color:var(--ink)}.output{white-space:pre-wrap;background:#f7f9fd;border:1px solid var(--line);border-radius:10px;padding:13px;margin-top:12px;font-size:13px;display:none}.output.show{display:block}
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.guide-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fff}.guide-card h3{font-size:14px;margin-bottom:7px}.guide-card p,.guide-card li{font-size:12px;color:var(--muted)}.guide-card ul{padding-left:18px}.guide-card li+li{margin-top:4px}footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 42px}#backTop{position:fixed;right:20px;bottom:22px;z-index:60;width:44px;height:44px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:20px;box-shadow:var(--shadow2);display:none}#backTop.show{display:block;animation:fade .2s}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){.grid3,.reflect-grid{grid-template-columns:1fr 1fr}.guide-grid{grid-template-columns:1fr}.tp-stage,.scenario-grid,.gov-layer,.jar-stage{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{padding:0 14px}.hero{padding:42px 0 68px}.hero .sub{font-size:14px}.tool{padding:17px}.grid2,.grid3,.tp-stage,.scenario-grid,.gov-layer,.jar-stage,.veil-eq,.reflect-grid{grid-template-columns:1fr}.sec-head{gap:10px}.sec-num{width:40px;height:40px;font-size:16px}.nav .wrap{padding-left:14px;padding-right:14px}.question-box .qtext{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<style>
+/* ===== 全站统一顶栏（由 build_chapters.py 注入，不改动原有工具样式） ===== */
+.site-topbar{background:#0f1d3d;color:#fff;position:relative;z-index:60;border-bottom:3px solid #e8663c}
+.site-topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.site-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.site-logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#e8663c,#c8912a);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:0 0 auto;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.site-brand-txt{display:flex;flex-direction:column;line-height:1.25}
+.site-brand-txt b{font-size:14px;letter-spacing:.3px}
+.site-brand-txt small{font-size:11px;color:#9fb3d9}
+.site-topnav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.site-topnav a{font-size:12.5px;color:#d4e0f7;text-decoration:none;padding:6px 10px;border-radius:7px;transition:.18s;white-space:nowrap}
+.site-topnav a:hover{background:rgba(255,255,255,.13);color:#fff}
+.site-sep{width:1px;height:18px;background:rgba(255,255,255,.22);margin:0 4px}
+.site-lecture{font-size:12px;color:#ffd98a;font-weight:700;padding:5px 9px;background:rgba(255,217,138,.12);border-radius:7px;white-space:nowrap}
+.site-topnav a.disabled{opacity:.32;pointer-events:none}
+@media(max-width:680px){.site-brand-txt b{font-size:12.5px}.site-topnav{gap:3px}.site-topnav a{font-size:11.5px;padding:5px 7px}.site-sep{display:none}}
+</style>
+
+<style>:focus-visible{outline:3px solid #ce6816!important;outline-offset:3px}
+html{scroll-padding-top:74px;overflow-wrap:anywhere}
+section[id]{scroll-margin-top:6px}
+.site-topbar .wrap{padding-block:12px}
+.site-topnav a{font-size:14px}
+.site-topnav a:last-child{background:#ffffff20}
+#practice .tool{line-height:1.85}
+#practice p{margin:.8em 0}
+#practice h3{font-size:19px;color:#173663}
+.labColumns{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.labBox{background:#edf5f7;border-radius:14px;padding:20px;min-width:0}
+.labBox label{display:block;font-weight:bold}
+.labBox output{float:right;color:#075b58}
+.labBox input{width:100%;margin:13px 0 20px;accent-color:#096965}
+#outCase{font-size:32px;color:#075b58}
+.caseQ{border-top:1px solid #cbd6e1;padding:14px 0}
+.caseQ button,#labResetAll,#lessonDone,#saveNotes,#copyReflection,.endLinks a{font:inherit;font-weight:600;font-size:14px;border:1px solid #c1d0de;background:#fff;color:#163964;padding:9px 14px;border-radius:9px;cursor:pointer;margin:4px 5px 4px 0;white-space:normal}
+.caseQ button[aria-pressed=true],#lessonDone,.endLinks a:last-child{background:#105451;color:white}
+.answerCase,#copyMsg,#lessonMsg{color:#095956}
+#practice summary{cursor:pointer;font-weight:bold;color:#135998}
+.endLinks{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-block:26px}
+.endLinks a{text-decoration:none}
+#copyMsg{display:block;flex-basis:100%}
+#reflectionOutput{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:740px){.labColumns{grid-template-columns:1fr}.site-topnav a{padding:6px 5px;font-size:13px}.site-topnav{gap:5px}.site-topbar .wrap{gap:6px}.site-sep{display:none}.site-brand-txt small{display:none}.tool,.panel,.sec-head>div{min-width:0}.nav .wrap{scrollbar-width:thin}}
+@media print{.endLinks,#labResetAll,#copyReflection,#saveNotes,.site-topbar,nav.nav{display:none}}
+.boundaryQ{border-left:3px solid #0e776e;padding:12px 15px;margin-bottom:16px;background:#eef7f6;color:#154c50;font-size:15px;line-height:1.8}
+.boundaryQ summary{font-weight:650;cursor:pointer}
+.boundaryQ p{margin-top:8px}
+.evidence-card:not([data-window]){cursor:default}
+.caseExpand{cursor:pointer;min-width:0}
+.caseExpand:hover{box-shadow:inset 0 0 0 2px #25847b}
+.caseExpand .moreCase[hidden]{display:none!important}
+.caseExpand[aria-expanded=true]{height:auto;max-height:none}
+.caseToggle{font-size:13px;display:block;width:fit-content;margin:8px 0 4px;padding:3px 9px;color:#14544e;background:#e3f1ef;border-radius:6px;line-height:1.55}
+.moreCase{font-weight:400;line-height:1.85;font-size:15px;margin-top:8px}
+.road-step.caseExpand{flex-wrap:wrap}.road-step.caseExpand>div:nth-child(2){flex:1;min-width:120px}
+.steril-card .chain>div{margin:12px 0}
+@media print{.caseExpand .moreCase[hidden]{display:block!important}.caseToggle{display:none}}
+.quickCheck{background:#155951;border:none;border-radius:6px;color:white;font:inherit;margin-top:10px;cursor:pointer;padding:6px 13px}
+</style></head>
+<body>
+
+<div class="site-topbar" role="region" aria-label="全站导航">
+  <div class="wrap">
+    <a class="site-brand" href="../index.html" title="返回课程首页">
+      <span class="site-logo">宏</span>
+      <span class="site-brand-txt"><b>宏观经济学：中国视角</b><small>西藏大学 · 庞洪伟教授</small></span>
+    </a>
+    <nav class="site-topnav" aria-label="站点导航">
+      <a href="../index.html">课程首页</a>
+      <a href="../index.html#course-map">课程地图</a>
+      <span class="site-sep"></span>
+      <a class="site-prev" href="lecture-04.html">← 上一讲</a>
+      <span class="site-lecture">第 5 / 15 讲</span>
+      <a class="site-next" href="lecture-06.html">下一讲 →</a>
+    <a href="#practice">课后练习</a></nav>
+  </div>
+</div>
+
+<header class="hero"><div class="wrap">
+  <span class="badge">宏观经济学：中国视角 · 第5讲</span>
+  <h1>中国的消费不足<br><span class="hl">互动教学工具箱</span></h1>
+  <p class="sub">承接上一讲的消费储蓄理论：为什么“企业面纱”在中国戳不穿？从时间偏好、企业治理与三个真实案例入手，论证消费不足的成因，并把目光落到国企改革——如何在可控范围内构造国企所有权竞争市场，让消费者的偏好约束国企行为。</p>
+  <div class="meta"><span>🎯 <b>两大教学板块</b></span><span>🎮 <b>12个互动工具</b></span><span>🏢 <b>三大真实案例</b></span><span>🔧 <b>国企改革方案</b></span></div>
+</div></header>
+<nav class="nav" aria-label="页面导航"><div class="wrap">
+<a href="#overview"><span class="n">◎</span>总览</a><a href="#t1"><span class="n">1</span>时间偏好可变</a><a href="#t2"><span class="n">2</span>储蓄与回报</a><a href="#t3"><span class="n">3</span>谁来判断</a><a href="#t4"><span class="n">4</span>企业治理</a><a href="#t5"><span class="n">5</span>三大案例</a><a href="#t6"><span class="n">6</span>企业面纱</a><a href="#t7"><span class="n">7</span>负相关异常</a><a href="#t8"><span class="n">8</span>分红数据</a><a href="#t9"><span class="n">9</span>钱罐子实验</a><a href="#t10"><span class="n">10</span>消费不足定义</a><a href="#t11"><span class="n">11</span>国资委困境</a><a href="#t12"><span class="n">12</span>改革方案</a><a href="#questions">讨论题</a><a href="#reflection">课堂反思</a><a href="#practice">课后练习</a><a href="#guide">教师指南</a>
+</div></nav>
+
+<section id="overview"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">◎</div><div><h2>本讲定位与互动工具总览</h2><p>议程两句话：中国消费不足的论证 + 中国国企改革的思路。前者是诊断，后者是药方。</p><span class="tag">教学主线：微观基础 → 企业治理 → 消费不足证据 → 改革方案</span></div></div>
+ <div class="ov">
+  <div class="c"><div class="k">第一部分 · 论证</div><h3>企业面纱为何戳不穿</h3><p>时间偏好可变、储蓄率非越高越好、企业治理的双层约束；三个案例说明“谁决策、对谁最好”。</p></div>
+  <div class="c"><div class="k">第二部分 · 证据</div><h3>中国消费不足的证据</h3><p>居民与企业储蓄不再负相关、分红几乎为零、国企占比过半——“能分红的预期”缺失压低了消费。</p></div>
+  <div class="c"><div class="k">第三部分 · 方案</div><h3>国企改革的思路</h3><p>板子不能只打国企；国资委直管的知识困境；三级国资体制构造所有权竞争市场。</p></div>
+ </div>
+ <div class="note"><b>材料使用说明：</b>本工具箱依据第5讲课件《中国的消费不足》（PPT共20页）制作，理论补充取自配套讲义第一部分“消费储蓄决定机制回顾”（讲义标题为《从内部失衡到外部失衡》，该部分含三个案例详解、企业面纱、钱罐子比喻、萨伊定律与全民持股计划的再说明），并参照第4讲讲义“消费不足的成因与方案”。讲义后半部分（国际收支平衡表、国际收支危机、理论边界）属于后续讲次，本工具箱不涉及。</div>
+ <div class="note warn"><b>口径差异提醒：</b>关于国企占比，课件第13页写“第三次经济普查（2011年）、国有企业占企业部门资产54%”，讲义写“2018年第四次全国经济普查、国企资产约475万亿元占52%”。两组数据年份与口径不同，工具箱分别标注，请勿混用或视为同一数字。案例中的现金头寸、收购金额、净利润、持股比例等均为材料引用的特定年份数据。</div>
+</div></section>
+
+<section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>时间偏好可变模拟器 · 储蓄率不是越高越好</h2><p>对应讲义第一部分：时间偏好由天性耐心与当前/未来消费状况的边际效用差异共同决定。</p><span class="tag">拖动两个滑杆，看同一人偏好如何随处境改变</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>若现在快饿死，再耐心也会强烈偏好当下；若已快撑死，再没耐心也愿意把消费留到未来。储蓄有成本（今天少花）也有收益（明天多花），最优在两者相等处。</div></div>
+ <div class="tp-stage"><div><div class="range-row"><label for="nature">天性的耐心程度</label><output id="natureOut">中</output><input id="nature" type="range" min="0" max="100" step="1" value="50"></div><div class="range-row"><label for="situation">当前处境（饿 → 撑）</label><output id="situationOut">中</output><input id="situation" type="range" min="0" max="100" step="1" value="50"></div><div class="scenario-grid"><div class="scenario hi">现在快饿死：强烈偏好当前消费</div><div class="scenario">现在快撑死：愿意把消费留到未来</div></div></div>
+ <div class="tp-gauge"><div style="font-size:13px;color:var(--muted)">当前综合时间偏好</div><div class="big" id="tpBig">—</div><div class="cap" id="tpCap">越偏当前 → 储蓄越少；越偏未来 → 储蓄越多</div></div></div>
+ <div class="note good">一句话记住：储蓄率不是越高越好。存钱有成本也有收益，最优在边际成本等于边际收益的那一点。</div>
+</div></div></section>
+
+<section id="t2"><div class="wrap"><div class="sec-head"><div class="sec-num">2</div><div><h2>反直觉辨析 · 越愿意储蓄，均衡回报率反而越低</h2><p>对应讲义第一部分：利率的存在正是为了克服人性的不耐。</p><span class="tag">凑钱买锅的比喻</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>常见直觉是“越愿意储蓄，要求回报越高”，这正好反了。人天性不愿储蓄，利率是为克服这种不情愿而存在的——越愿意储蓄的人，越能接受较低回报。</div></div>
+ <div class="grid2"><div class="panel"><h3>均衡条件</h3><p>消费者主观时间偏好 = 储蓄回报率（市场利率）= 企业边际投资回报率。市场上有不同耐心的人，交易直到偏好趋于一致且等于市场利率。</p></div><div class="panel"><h3>凑钱买锅</h3><p>有人愿意先出钱、以后分肉（耐心），有人愿意先吃肉、以后还钱（不耐心）。利率就是谈出来的“先吃后吃”价码。耐心的人多了，价码自然压低。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：更愿意储蓄的人，在均衡中要求的回报率如何？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-intuition="high">越高（回报是储蓄的奖励）</button><button class="choice" type="button" data-intuition="low">越低（利率为克服不耐而生）</button></div><div class="feedback" id="intuitionFeedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t3"><div class="wrap"><div class="sec-head"><div class="sec-num">3</div><div><h2>谁来判断消费合不合适？· 宏观必须有微观基础</h2><p>对应课件第4页与讲义：为什么由消费者（居民）判断，而不是政府站在大局上判断。</p><span class="tag">分析现实要把求解顺序倒过来</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>求解一般均衡：先解消费者效用最大化，再解企业市值最大化，最后市场出清。分析现实要倒过来：从宏观现象出发，追问相关主体、目标与约束、优化逻辑、相互影响、最外生因素。</div></div>
+ <div class="plan-flow" id="microSteps"><div class="plan-step"><span class="no">追问 1</span><b>关心的宏观现象是什么？</b><span>先描述事实，不急着下价值判断。</span></div><div class="plan-step"><span class="no">追问 2</span><b>相关经济主体有哪些？</b><span>居民、企业、政府，各在其中。</span></div><div class="plan-step"><span class="no">追问 3</span><b>各自主标与约束是什么？</b><span>先看到局中人的目标函数与约束。</span></div><div class="plan-step"><span class="no">追问 4</span><b>优化行为与相互影响？</b><span>行为如何加总形成宏观现象。</span></div><div class="plan-step"><span class="no">追问 5</span><b>最外生因素是什么？</b><span>人的想法、主体面临的约束。</span></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：消费/储蓄合不合适，应由谁来判断？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-who="gov">政府站在大局上判断</button><button class="choice" type="button" data-who="resident">消费者通过市场判断（居民是股东）</button></div><div class="feedback" id="whoFeedback" aria-live="polite"></div></div>
+ <div class="note warn">讲者原则：“如果你不知道别人为什么做得对，就没有资格说别人做得不对。”不要轻易嘲笑局中人“蠢”，先看到他的目标函数与约束。整套分析的前提是“经济发展以提升居民福利为目标”——若目标是赶超或做大做强，结论会不同。</div>
+</div></div></section>
+
+<section id="t4"><div class="wrap"><div class="sec-head"><div class="sec-num">4</div><div><h2>企业治理双层约束 · 门口的野蛮人</h2><p>对应课件第7页与讲义：现有股东约束 + 潜在股东（敌意收购）约束。</p><span class="tag">为什么不能任由企业家打造“伟大企业”</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>企业由消费者拥有，目标应是最大化股东效用即股票市值。约束分两层：现有股东（股东大会、董事会、CEO任免薪酬）与潜在股东（股票被低估时敌意收购、改组管理层、把经营拉回P点）。</div></div>
+ <div class="gov-layer"><div class="gov-card"><span class="pill">第一层 · 现有股东</span><h3>内部治理</h3><p>股东大会、董事会、CEO 任免与薪酬，约束管理层不偏离股东目标。</p></div><div class="gov-card"><span class="pill" style="background:#fff1ea;color:var(--accent2)">第二层 · 潜在股东</span><h3>敌意收购（“门口的野蛮人”）</h3><p>若企业在P′点过度投资、回报率低于市场利率，股票被低估，收购者低价买入、改组、拉回P点获利。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：敌意收购从市场逻辑看，起什么作用？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-gov="bad">纯粹是破坏，应一律禁止</button><button class="choice" type="button" data-gov="discipline">约束管理层对资本回报负责的机制</button></div><div class="feedback" id="govFeedback" aria-live="polite"></div></div>
+ <div class="note warn"><b>立场提示：</b>讲者认为从市场逻辑看敌意并购是正常机制；万科案例中管理层公开表示不欢迎，后在监管压力下宝能退出。这是可讨论的价值判断，课堂宜呈现各方立场。</div>
+</div></div></section>
+
+<section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>三大案例诊断台 · 谁做决策最好？对谁最好？</h2><p>对应课件第5—7页：巴菲特的现金、格力的收购、万科的野蛮人。</p><span class="tag">切换案例，注意你站的是谁的立场</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>三个案例都在问同一个问题：企业的投资/分红决策，应该由谁、按什么目标来做？回答时先说明你站在股东、管理者还是监管者的立场。</div></div>
+ <div class="tabs"><button class="tab active" type="button" data-case="buffett">案例1 巴菲特</button><button class="tab" type="button" data-case="gree">案例2 格力银隆</button><button class="tab" type="button" data-case="vanke">案例3 万科野蛮人</button></div>
+ <div class="tab-panel active" id="case-buffett"><div class="case-card"><div class="yr">2019年</div><h3>“吮指之错”？（现金头寸过高）</h3><p>2019年二季度伯克希尔现金头寸约1191亿美元、占总资产约15.7%，为2015年以来最高。有股东不满现金占比，卖出股票并批评“大牛市期间吮手指达不到预期收益”。巴菲特指标（股票总市值/GDP）2001年约146%、2007年约135%、2019年略高于140%。</p><div class="q">思考：巴菲特投资时受到什么约束？高现金是“错”还是纪律？</div></div></div>
+ <div class="tab-panel" id="case-gree"><div class="case-card"><div class="yr">2016年</div><h3>格力收购银隆议案被股东大会否决</h3><p>格力拟以130亿元收购珠海银隆，2016年11月被股东大会否决；董明珠称股东“看到的是眼前的三分利”。随后董明珠等出资30亿元拿下银隆22.39%股权。银隆2017年净利润约2.68亿元，较2016年8.36亿元下降约68%；原董事长涉嫌侵占公司利益超10亿元。</p><div class="q">思考：谁来做收购银隆的决策最好？对谁最好？</div></div></div>
+ <div class="tab-panel" id="case-vanke"><div class="case-card"><div class="yr">2015—2017年</div><h3>A股市场的“野蛮人”</h3><p>宝能系2015年买入万科至约22.45%成第一大股东，王石表态不欢迎；宝能系也曾大量收购格力股票。2016年证监会主席表态批评“妖精”“害人精”；2017年深圳地铁成为万科第一大股东，宝能系逐步退出。</p><div class="q">思考：敌意收购是好事还是坏事？（注意你站的立场）</div></div></div>
+ <div class="note warn"><b>数据口径：</b>以上金额、比例、年份均为课件引用的特定历史数据，用于课堂讨论，勿作当前实时数据引用。</div>
+</div></div></section>
+
+<section id="t6"><div class="wrap"><div class="sec-head"><div class="sec-num">6</div><div><h2>企业面纱等式 · 钱放在哪个口袋有区别吗？</h2><p>对应课件第8—9页：居民储蓄与企业储蓄都是全社会总储蓄，分布不影响居民消费。</p><span class="tag">点击揭示“面纱”两边为何相等</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>刺穿企业帷幕（pierce the corporate veil）——企业只是蒙在居民部门上的一层面纱。私有制下企业归居民所有，居民通过企业间接储蓄，与自己在储蓄账户存钱，最终财富没有区别。</div></div>
+ <div class="veil-eq"><div class="veil-box"><div class="num">100元</div><div class="cap">居民在储蓄账户中存100元</div></div><div class="eq">=</div><div class="veil-box"><div class="num">100元</div><div class="cap">居民通过企业间接储蓄100元</div></div></div>
+ <div style="text-align:center;margin-top:16px"><button class="btn secondary" type="button" id="revealVeil">为什么相等？点击展开</button></div>
+ <div class="reveal" id="veilReveal">因为企业归居民所有：钱被企业留下，企业估值上升，股票仍在居民手里，居民财富同样增加。既然所有权属于居民，收入在企业与居民部门之间如何分配，就不影响居民最终财富与消费储蓄决策——这就是“企业面纱”。这个结论成立的前提，是居民真正拥有并支配企业。</div>
+ <div class="note warn"><b>关键前提：</b>面纱成立依赖“企业所有权归居民所有 + 存在企业所有权竞争市场”。中国大量国企与股权高度集中的民企，使这个前提不成立——这正是下一工具要检验的异常。</div>
+</div></div></section>
+
+<section id="t7"><div class="wrap"><div class="sec-head"><div class="sec-num">7</div><div><h2>负相关异常侦探 · 世界普遍成立，中国为何例外？</h2><p>对应课件第10页与讲义：居民储蓄与企业储蓄在世界多数国家负相关，中国却两者都高。</p><span class="tag">判断：面纱在中国戳得穿吗？</span></div></div>
+<div class="tool"><details class="boundaryQ"><summary>辨析　分红与投资负相关，谁影响谁？</summary><p>利润给定时两者可能此消彼长。企业也可能因投资机会减少而提高分红。要区分两种解释，可跟踪订单和投资计划的变化时间。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>剔除中国与石油输出国后，各国居民储蓄占GDP与企业储蓄占GDP明显负相关（钱在两个口袋间此消彼长）。中国是右上角异常点：两者都高，无明显负相关。</div></div>
+ <div class="grid2"><div class="panel"><h3>🌍 世界多数国家</h3><p>居民储蓄与企业储蓄<b>负相关</b>。企业面纱成立：钱放哪个口袋都是居民的钱。</p></div><div class="panel" style="border-color:var(--accent2)"><h3>🇨🇳 中国（异常点）</h3><p>两者<b>都高</b>且无明显负相关。次贷危机后企业储蓄占比下降约10个百分点，居民储蓄几乎没变——两个口袋不连通。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：中国面纱戳不穿，最可能的原因是什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-corr="thrift">中国人天生更爱储蓄</button><button class="choice" type="button" data-corr="ownership">企业所有权未普遍、直接握在居民手中</button></div><div class="feedback" id="corrFeedback" aria-live="polite"></div></div>
+ <div class="reveal" id="corrReveal">关键在于所有制结构：大量国有企业、股权高度集中的民营企业存在，企业所有权未直接、普遍地持有在居民手中。国有资产名义全民所有，却与老百姓的资产负债表和消费储蓄决策不直接相连——看不见、摸不着、用不上。</div>
+</div></div></section>
+
+<section id="t8"><div class="wrap"><div class="sec-head"><div class="sec-num">8</div><div><h2>分红数据看板 · 如何比较利润与分红</h2><p>对应课件第11—13页与讲义：财产性收入占比低、企业分红不足、国企占比过半。</p><span class="tag">数据看板：注意两组国企占比口径不同</span></div></div>
+<div class="tool"><div class="boundaryQ"><b>利润占GDP的12%，其中一半分红。分红占GDP多少？</b><br><button class="quickCheck" type="button" aria-expanded="false">查看解析 ＋</button><p hidden>6%。先把两个比率化为同一分母，再比较样本、年份和分红对象。</p></div><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>本讲提出一种解释，企业利润可能较少通过分红流向居民。以下为课件历史示例，需核对年份、企业样本及分红口径。美国企业利润约占GDP 12%、约一半分红；中国企业利润约占GDP 20%、分红长期不超过GDP的0.5%。</div></div>
+ <div class="stat-grid"><div class="stat"><div class="v">12% / ≈50%</div><div class="l">美国企业利润占GDP / 分红比例</div></div><div class="stat"><div class="v">20% / &lt;0.5%</div><div class="l">中国企业利润占GDP / 分红比例</div></div><div class="stat"><div class="v">很低</div><div class="l">中国居民财产性收入占GDP</div></div><div class="stat"><div class="v">≈0</div><div class="l">居民从企业获得的分红收入</div></div></div>
+ <div class="grid2" style="margin-top:16px"><div class="panel"><h3>课件口径（第13页）</h3><p>第三次经济普查（2011年）企业部门资产构成：国有企业54%、其他国内企业36%、外资港澳台企业10%。国有占据一半以上。</p></div><div class="panel"><h3>讲义口径</h3><p>2018年第四次全国经济普查：二三产业企业总资产约914万亿元，其中国有企业资产约475万亿元、占52%（未含土地与自然资源）。</p></div></div>
+ <div class="note warn"><b>口径差异：</b>课件与讲义的国企占比分别为54%（2011年第三次普查）与52%（2018年第四次普查），年份与口径不同，不能当作同一数字，也不能据此直接推断“占比下降”。数据源：CEIC、国家统计局。</div>
+</div></div></section>
+
+<section id="t9"><div class="wrap"><div class="sec-head"><div class="sec-num">9</div><div><h2>钱罐子实验 · “能分红”的预期如何支撑消费？</h2><p>对应讲义第一部分：关键不是实际分了多少红，而是“能不能分红”的预期。</p><span class="tag">切换预期状态，看居民敢花多少</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>衣服口袋有100元、钱罐子里还有100元，你敢把口袋的100元全花掉，甚至借5元花105元——因为知道需要时能从罐子里拿。企业分红预期支撑居民消费，预期来自居民对企业的所有权和支配力。</div></div>
+ <div class="jar-stage"><div class="jar-card" data-jar="with"><div style="font-size:13px;color:var(--muted)">有“能分红”的预期</div><div class="amount borrow" id="jarWith">105元</div><div class="cap">敢花：口袋100元 + 借5元</div></div><div class="jar-card active" data-jar="without"><div style="font-size:13px;color:var(--muted)">无“能分红”的预期</div><div class="amount" id="jarWithout">—</div><div class="cap">钱罐子的钥匙在别人手里</div></div></div>
+ <p class="small muted" style="margin-top:12px">点击左侧卡片切换，看居民的可支配信心如何变化：</p>
+ <div class="feedback" id="jarFeedback" aria-live="polite">“钱罐子的钥匙在别人手里，罐子里哪怕装着金山，你也不敢多花一分钱。”</div>
+ <div class="note good">推论：消费不足不只是“现在没拿到钱”，而是“预期拿不到钱”。因此出路不在于临时发钱，而在于建立让居民能支配资产、形成分红预期的机制。</div>
+</div></div></section>
+
+<section id="t10"><div class="wrap"><div class="sec-head"><div class="sec-num">10</div><div><h2>消费不足的定义辨析 · 占比低 ≠ 消费不足</h2><p>对应课件第14—15页与讲义：讲者的定义与萨伊定律的适用前提。</p><span class="tag">从“数字标准”转向“机制标准”</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>消费不足不是“消费占比低于某个外部标准”，而是“缺乏调节消费与储蓄的市场机制，且机制缺失的方向是减少居民消费”。是相对最有利于提升居民福利的最优比例而言不足。</div></div>
+ <div class="hypothesis" style="border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：“中国居民消费占比低于世界平均，所以存在消费不足”——这个推理成立吗？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-def="ratio">成立，占比低就是不足</button><button class="choice" type="button" data-def="mechanism">不成立，要看机制在不在、缺口朝哪个方向</button></div><div class="feedback" id="defFeedback" aria-live="polite"></div></div>
+ <div class="tabs" style="margin-top:16px"><button class="tab active" type="button" data-say="premise">萨伊定律的前提</button><button class="tab" type="button" data-say="china">中国为何不适用</button></div>
+ <div class="tab-panel active" id="say-premise"><div class="panel"><h3>萨伊定律：供给创造自己的需求</h3><p>它只在宏观层面成立，反映对市场效率的充分信任；<b>成立前提是调节消费与储蓄的市场机制存在</b>。在私有制、企业归居民所有的模型中它被内嵌：投资下降时消费会自动增加，总需求总等于产出能力，因此排除长期储蓄过剩。</p></div></div>
+ <div class="tab-panel" id="say-china"><div class="panel"><h3>中国不满足这个前提</h3><p>中国缺乏调节消费与储蓄的市场机制（或其作用发挥不充分），因此会长期存在储蓄过剩、消费不足。消费不足进一步发展为内需不足：企业有购买力，但回报率低不愿投资，又无法分红转给居民，有效需求就缺了。西方新古典综合深层基础仍是萨伊定律，简单套用会失真。</p></div></div>
+</div></div></section>
+
+<section id="t11"><div class="wrap"><div class="sec-head"><div class="sec-num">11</div><div><h2>国资委的困境 · “恰好”的比例谁能算出来？</h2><p>对应课件第19页与讲义：恰当分红比例取决于消费者时间偏好和企业投资回报率。</p><span class="tag">一刀切为什么行不通</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>传统国资委直管模式下，国资委怎么知道国企应投资和分红多少？恰当比例取决于消费者的时间偏好与投资回报率，这些信息分散在千千万万人心里，国资委不可能知道，一刀切无法个性化。</div></div>
+ <div class="grid2"><div class="panel"><h3>分红定得过高</h3><p>企业没钱投资，长期增长受损。</p></div><div class="panel"><h3>分红定得过低</h3><p>居民消费起不来，内需不足。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">这个“恰好”的比例，应该由谁找出来？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-sasac="calculate">由主管部门算出来</button><button class="choice" type="button" data-sasac="market">由连接消费者与企业的市场找出来</button></div><div class="feedback" id="sasacFeedback" aria-live="polite"></div></div>
+ <div class="note warn"><b>课堂追问：</b>分红比例过高伤增长、过低伤消费。为什么这个平衡该由市场而非某个部门算出？把“信息分散在无数人心里”这一点讲清楚，是理解改革方案的关键。</div>
+</div></div></section>
+
+<section id="t12"><div class="wrap"><div class="sec-head"><div class="sec-num">12</div><div><h2>改革方案 · 三级国资管理体制与所有权竞争市场</h2><p>对应课件第17—20页与讲义：构造国企所有权竞争市场，让消费者偏好约束国企。</p><span class="tag">讲者主张，属可讨论的规范性判断</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>板子不能只打在国企身上——国企占经济比重已下降很多。改革要兼顾内部人控制、政策性负担、国家与民间诉求、平稳过渡，目标是构造一个让消费者偏好能约束国企的市场。</div></div>
+ <div class="plan-flow" id="planFlow"><div class="plan-step"><span class="no">前提</span><b>不是让百姓掏钱买，而是无偿注入个人账户</b><span>类似社保个人账户，本金不能卖、分红可提现。</span></div><div class="plan-step"><span class="no">分配</span><b>人均平均分配（示例：国有资产/人口≈每人50万元）</b><span>对低收入阶层意义更大，也有缩小贫富差距作用。</span></div><div class="plan-step"><span class="no">竞争①</span><b>多个国有投资基金竞争居民的基金份额</b><span>基民可在基金间按市价转换，管不好就换。</span></div><div class="plan-step"><span class="no">竞争②</span><b>基金竞争国企所有权，把居民时间偏好传导到经营</b><span>基金有规模与专业能力调查企业真实价值。</span></div><div class="plan-step"><span class="no">结果</span><b>国企低效投资被纠正，转为分红</b><span>在可控范围内构造国企所有权竞争市场。</span></div></div>
+ <div style="text-align:center;margin-top:14px"><button class="btn secondary" type="button" id="revealPlan">展开方案的关键机制</button></div>
+ <div class="reveal" id="planReveal">关键在竞争链条：基民转换份额 → 基金争夺基民 → 基金竞争国企所有权 → 若某国企投资回报率低，持有它的基金增值慢、基民不满撤换份额，基金于是要求国企停止低效投资、把钱分红。这样消费者偏好第一次能约束国企行为，消费与投资的市场化调节得以实现。讲者认为这是其能想到的唯一可行方案。</div>
+ <div class="note warn"><b>立场与边界：</b>“全民国企持股计划”“无偿注入个人账户”“敌意并购是正常机制”“讲者认为是唯一可行方案”均为讲者主张或判断，不是已实施政策，也不是学界共识。每人50万元为示例测算。课堂宜呈现主张、理由与可能反驳，尤其要问：谁来保证基金之间真有竞争、而不是换个名字的行政分配？</div>
+</div></div></section>
+
+<section id="questions"><div class="wrap"><div class="sec-head"><div class="sec-num">?</div><div><h2>课堂讨论题抽题器 · 从机制到立场</h2><p>依据讲义配套讨论题（消费储蓄与企业治理部分）改编，一轮不重复。</p><span class="tag">建议：先讲机制，再谈你同意哪一环</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>抽题后给1分钟独立思考，按“观点—机制—证据—边界”四步回答。涉及立场的题，先说明你站在谁的处境。</div></div>
+ <div class="question-box"><div class="qno" id="questionNo">本轮尚未抽题</div><div class="qtext" id="questionText">点击下方按钮，抽取一道第5讲讨论题。</div><div class="hint" id="questionHint">抽题后将显示思考线索，不直接给出标准答案。</div></div>
+ <div class="choice-row" style="margin-top:14px"><button class="btn" type="button" id="drawQuestion">🎲 抽一道题</button><button class="btn secondary" type="button" id="shuffleQuestions">重新洗牌</button></div><div class="feedback" id="questionStatus" aria-live="polite">本轮共12题，抽过的题目不会重复。</div>
+</div></div></section>
+
+<section id="reflection"><div class="wrap"><div class="sec-head"><div class="sec-num">✍</div><div><h2>课堂反思 · 你被哪个判断改变了？</h2><p>对应讲义理论边界：跟随理论时追问出发点、潜在假设、是否必须接受、理论边界。</p><span class="tag">三句话完成学习闭环</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>本讲有两个反直觉点最值得反思——“越愿意储蓄回报越低”与“消费不足是机制问题不是数字问题”。连贯的逻辑有说服力，但说服力不等于前提正确。</div></div>
+ <div class="reflect-grid"><div><label for="beforeText">1. 我原来认为……</label><textarea id="beforeText" placeholder="写下课前对“储蓄回报”“国企分红”的直觉"></textarea></div><div><label for="afterText">2. 今天我发现……</label><textarea id="afterText" placeholder="写下被修正的认识或新学到的机制"></textarea></div><div><label for="evidenceText">3. 我还想追问的前提是……</label><textarea id="evidenceText" placeholder="写下理论出发点、假设或边界的疑问"></textarea></div></div><div class="choice-row" style="margin-top:12px"><button class="btn" type="button" id="makeReflection">生成反思摘要</button><button id="copyReflection" type="button">复制摘要</button><button id="saveNotes" type="button">下载摘要</button><button class="btn ghost" type="button" id="clearReflection">清空</button></div><span id="copyMsg" role="status"></span><div class="output" id="reflectionOutput" aria-live="polite"></div>
+</div></div></section>
+
+<section id="practice" data-n="5"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">练</div><div><h2>企业利润增加，居民消费就会同步增加吗？</h2><p>课后拓展 · 消费率、分红、收入分配</p></div></div>
+ <div class="tool"><div class="labColumns"><div><h3>从案例到模型</h3><p>一家企业盈利后可以留存利润更新设备，也可以向股东分红。即便利润总额相同，现金到达哪些家庭、这些家庭愿意花多少，都会改变当期消费。</p><p>若股东可自由借贷、完全知情且预见留存利润会提高未来收益，分红时点的作用可能较小。流动性约束、股权分布与未来收益的不确定性会改变判断。</p><p>假设新增利润100万元，分红直接归居民，家庭只对收到的现金作出当期反应。暂不计税收、财富效应和投资变化。</p></div>
+ <div class="labBox"><label for="caseX">分红比例（%）<output id="xVal"></output></label><input type="range" id="caseX" min="0" max="100" value="40" step="5"><label for="caseY">新增分红用于消费的比例（%）<output id="yVal"></output></label><input type="range" id="caseY" min="0" max="100" value="60" step="5"><div aria-live="polite">新增居民消费<br><b id="outCase"></b> 万元</div><div>100万元 × 分红比例 × 消费比例</div><small>模拟数据，仅用于比较情景。结果最多保留两位小数。</small></div></div>
+ <h3>检验你的判断</h3><div class="caseQ"><b>居民消费占GDP的比重下降，必然说明居民消费总量下降。</b><br><button data-ok="0" aria-pressed="false">正确</button><button data-ok="1" aria-pressed="false">错误</button><p class="answerCase" aria-live="polite" hidden><strong></strong>当GDP增长更快时，比重和总量可以反向变化。</p></div><div class="caseQ"><b>估算家庭收到分红后的即时消费反应，优先找哪组资料？</b><br><button data-ok="1" aria-pressed="false">同一家庭的到账时间和消费记录</button><button data-ok="0" aria-pressed="false">企业总资产排名</button><p class="answerCase" aria-live="polite" hidden><strong></strong>还需寻找可信的对照组，排除节假日等共同冲击。</p></div>
+ <details><summary>课堂追问 · 一家国有企业提高分红，哪些环节会影响居民最终受益？</summary><p>先看股权归属，再看国有资本收益的预算安排、支出对象与家庭消费反应。</p></details><p>查证线索　国家统计局资金流量表（实物交易）与财政部国有资本经营预算，区分部门和流量。</p>
+ <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
+ <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section>
+<section id="guide"><div class="wrap"><div class="sec-head"><div class="sec-num">教</div><div><h2>教师使用指南 · PPT对应关系与授课提醒</h2><p>工具箱不替代讲义和PPT，而是把关键概念转化为可操作的课堂任务。</p></div></div>
+<div class="tool"><div class="guide-grid">
+ <div class="guide-card"><h3>建议课堂使用顺序</h3><ul><li>理论回顾：时间偏好可变、储蓄与回报、谁来判断、企业治理。</li><li>案例：三大案例诊断台（注意立场）。</li><li>证据链：企业面纱、负相关异常、分红数据、钱罐子实验。</li><li>定义：消费不足定义辨析与萨伊定律前提。</li><li>方案：国资委困境、三级国资体制。</li><li>收尾：抽题器与三句话反思。</li></ul></div>
+ <div class="guide-card"><h3>PPT页码对应（共20页）</h3><ul><li>第3—4页：最优消费储蓄实现机制与一系列问题。</li><li>第5—7页：巴菲特、格力银隆、万科野蛮人三案例。</li><li>第8—10页：刺穿企业帷幕、面纱等式、储蓄负相关。</li><li>第11—13页：财产性收入、分红收入、企业部门资产构成。</li><li>第14—15页：消费不足成因、萨伊定律。</li><li>第17—20页：国企比重、改革问题、国资委直管困境、三级国资体制。</li></ul></div>
+ <div class="guide-card"><h3>主要来自讲义的内容</h3><ul><li>时间偏好不是固定常数、越愿意储蓄回报越低、凑钱买锅比喻。</li><li>企业治理两层约束、敌意收购的机制解读。</li><li>钱罐子比喻、“能分红”的预期、消费不足的讲者定义。</li><li>宏观分析必须有微观基础、追问五步、“不知道别人为什么做得对”。</li><li>全民国企持股计划的再说明（无偿注入、基金竞争）。</li></ul></div>
+ <div class="guide-card"><h3>授课前须注意</h3><ul><li>国企占比：课件54%（2011年第三次普查）与讲义52%（2018年第四次普查）口径不同，分别标注。</li><li>三案例的金额、比例、年份均为历史引用，标明年份。</li><li>“消费不足定义”“敌意并购正常”“唯一可行方案”为讲者立场，呈现理由与反驳。</li><li>讲义标题为《从内部失衡到外部失衡》，本工具只取其第一部分“消费储蓄决定机制回顾”；国际收支与危机属后续讲次。</li></ul></div>
+</div>
+<div class="note warn"><b>数据使用原则：</b>工具箱保留原始材料中的历史数据与讲者估算，不擅自把不同年份、不同口径的数据拼接。若用于公开课件、论文或政策报告，应回到CEIC、UNData、国家统计局及经济普查公报等原始来源复核。</div>
+<div class="note"><b>运行说明：</b>本工具箱为单文件HTML，无需联网、无需安装插件。下载后用Chrome、Edge等现代浏览器打开即可。刷新页面可恢复初始状态；模拟器与课堂输入均在当前页面内运行，不会上传或保存学生输入。</div>
+</div></div></section>
+<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="lecture-04.html">← 上一讲</a><a href="#reflection">课堂反思</a><a href="lecture-06.html">下一讲 →</a></div><footer><div class="wrap">西藏大学《宏观经济学：中国视角》· 第5讲互动教学工具箱｜教学辅助材料，概念和数据以正式课件、讲义及可核验来源为准</div></footer>
+<button id="backTop" type="button" aria-label="返回顶部">↑</button>
+
+<script>
+'use strict';
+const $ = (s,root=document)=>root.querySelector(s);
+const $$ = (s,root=document)=>Array.from(root.querySelectorAll(s));
+const setText=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=String(value)};
+
+/* Tool 1: time preference is not constant */
+const nature=$('#nature'),situation=$('#situation');
+function updateTP(){const n=Number(nature.value),s=Number(situation.value);setText('natureOut',n<35?'不耐心':n<70?'中':'耐心');setText('situationOut',s<35?'偏饿':s<70?'中':'偏撑');const tp=n+(s-50)*0.8;setText('tpBig',tp<35?'强烈偏好当前':tp<70?'较平衡':'偏好未来');}
+nature.addEventListener('input',updateTP);situation.addEventListener('input',updateTP);updateTP();
+
+/* Tool 2: more willing to save, lower equilibrium return */
+$$('[data-intuition]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-intuition]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.intuition==='low';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('intuitionFeedback',ok?'正确。利率是为克服人性不耐而存在的，越愿意储蓄的人越能接受较低回报。':'再想想：人天性不愿储蓄，回报率正是为了克服这种不情愿。');
+}));
+
+/* Tool 3: who judges */
+$$('[data-who]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-who]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.who==='resident';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('whoFeedback',ok?'正确。消费者（居民）是企业的最终所有者，通过市场与利率表达自己的偏好，消费/储蓄比例由市场发现。':'再想想：没有人知道“合适的消费占比”是多少，只有连接消费者与企业的市场知道。');
+}));
+
+/* Tool 4: corporate governance */
+$$('[data-gov]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-gov]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.gov==='discipline';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('govFeedback',ok?'正确。敌意收购是第二层约束：股票被低估时低价买入、改组管理层、把经营拉回P点，逼管理层对资本回报负责。':'再想想：从市场逻辑看，潜在股东的收购压力正是约束管理层的一种机制。');
+}));
+
+/* Tool 5: three cases tabs */
+$$('[data-case]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-case]').forEach(b=>b.classList.remove('active'));
+  $$('.tab-panel[id^="case-"]').forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');$('#case-'+btn.dataset.case).classList.add('active');
+}));
+
+/* Tool 6: corporate veil reveal */
+$('#revealVeil').addEventListener('click',()=>{const r=$('#veilReveal');const show=!r.classList.contains('show');r.classList.toggle('show',show);$('#revealVeil').textContent=show?'收起解释':'为什么相等？点击展开'});
+
+/* Tool 7: correlation anomaly */
+$$('[data-corr]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-corr]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.corr==='ownership';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('corrFeedback',ok?'正确。面纱成立需要企业归居民所有，中国大量国企与股权集中民企使这一前提不成立。':'再想想：面纱成立的前提是所有权普遍握在居民手里，中国缺的正是这个前提。');
+  $('#corrReveal').classList.add('show');
+}));
+
+/* Tool 8: data panel (static) — no interaction required */
+
+/* Tool 9: jar experiment */
+$$('[data-jar]').forEach(card=>card.addEventListener('click',()=>{
+  $$('[data-jar]').forEach(c=>c.classList.remove('active'));card.classList.add('active');
+  const withIt=card.dataset.jar==='with';
+  setText('jarWithout',withIt?'100元（不敢多花）':'100元（不敢多花）');
+  setText('jarFeedback',withIt?'有分红预期：口袋100元敢全花，甚至借5元花105元——因为知道需要时能从罐子里拿。':'钥匙在别人手里：罐子里哪怕有金山，你也不敢多花一分钱。国有资产名义全民所有，却打不开。');
+}));
+
+/* Tool 10: definition quiz + Say's law tabs */
+$$('[data-def]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-def]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.def==='mechanism';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('defFeedback',ok?'正确。讲者定义：缺乏调节消费与储蓄的市场机制，且缺失方向是减少居民消费——不是占比低于外部标准。':'再想想：从实然推不出应然，判断“足不足”要看机制在不在、缺口朝哪个方向。');
+}));
+$$('[data-say]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-say]').forEach(b=>b.classList.remove('active'));
+  $$('.tab-panel[id^="say-"]').forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');$('#say-'+btn.dataset.say).classList.add('active');
+}));
+
+/* Tool 11: SASAC dilemma */
+$$('[data-sasac]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-sasac]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.sasac==='market';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('sasacFeedback',ok?'正确。恰当比例取决于分散在无数人心里的偏好与回报率，只有连接两者的市场能发现它。':'再想想：主管部门不可能知道每个消费者的时间偏好，一刀切无法个性化。');
+}));
+
+/* Tool 12: reform plan reveal */
+$('#revealPlan').addEventListener('click',()=>{const r=$('#planReveal');const show=!r.classList.contains('show');r.classList.toggle('show',show);$('#revealPlan').textContent=show?'收起机制':'展开方案的关键机制'});
+
+/* Discussion question drawer: no repeats within a round */
+const questions=[
+ {q:'为什么均衡中越愿意储蓄的人越能接受较低的储蓄回报率？',h:'利率是为克服人性不耐而存在；越愿意储蓄越不需要高回报来激励。'},
+ {q:'市场如何让不同耐心程度的消费者最终具有一致的时间偏好？',h:'耐心者借出、不耐心者借入，互相交易直到偏好趋于一致且等于市场利率。'},
+ {q:'为什么企业应以最大化股票价值为目标？敌意并购如何约束管理层？',h:'企业归股东所有；股票被低估时收购者低价买入、改组、拉回P点获利。'},
+ {q:'为什么讲者说“不知道别人为什么做得对，就没有资格说别人做得不对”？',h:'先看局中人的目标函数与约束，有效建议来自理解处境而非外部空谈。'},
+ {q:'什么是“企业面纱”？为什么中国居民储蓄与企业储蓄同时高？',h:'面纱成立需企业归居民所有；中国国企与股权集中民企使所有权未普遍握在居民手中。'},
+ {q:'为什么“消费占比低”不等于“消费不足”？讲者如何定义消费不足？',h:'从实然推不出应然；定义是缺乏调节机制且缺口方向是减少居民消费。'},
+ {q:'巴菲特的高现金头寸为什么被部分股东称为“吮指之错”？你如何看待？',h:'现金是纪律还是低效？注意你站在股东还是管理者的立场。'},
+ {q:'格力收购银隆被股东大会否决，谁做这个决策最好、对谁最好？',h:'从股东效用与资本回报角度分析，注意区分管理者诉求与股东利益。'},
+ {q:'万科的“野蛮人”敌意收购，从市场逻辑看是好事还是坏事？',h:'说明你站的立场；联系股票低估、管理层约束与长期投资。'},
+ {q:'“能分红的预期”为什么比“实际分红”更能支撑居民消费？',h:'钱罐子比喻：预期来自所有权与支配力，决定居民敢不敢花。'},
+ {q:'萨伊定律为什么在中国不成立？这与消费不足有何关系？',h:'萨伊定律以调节消费储蓄的市场机制为前提；中国该机制不充分，故长期储蓄过剩。'},
+ {q:'全民国企持股计划为什么强调“基金竞争”而非国资委直接定分红比例？',h:'恰当比例取决于分散的偏好与回报率，只有市场能发现；注意这是讲者主张。'}
+];
+let bag=[],drawn=0;
+function shuffleQuestionBag(){bag=questions.map((_,i)=>i);for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}drawn=0;$('#drawQuestion').disabled=false;$('#drawQuestion').textContent='🎲 抽一道题';setText('questionNo','本轮尚未抽题');setText('questionText','点击下方按钮，抽取一道第5讲讨论题。');setText('questionHint','抽题后将显示思考线索，不直接给出标准答案。');setText('questionStatus','已重新洗牌。本轮共12题，抽过的题目不会重复。')}
+function drawQuestion(){if(!bag.length){setText('questionStatus','本轮12道题已全部抽完，请重新洗牌。');$('#drawQuestion').disabled=true;return}const i=bag.pop(),item=questions[i];drawn++;setText('questionNo','本轮第'+drawn+'/12题');setText('questionText',item.q);setText('questionHint','思考线索：'+item.h);setText('questionStatus','已抽取'+drawn+'题，剩余'+bag.length+'题。');if(!bag.length){$('#drawQuestion').disabled=true;$('#drawQuestion').textContent='本轮已抽完'}}
+$('#drawQuestion').addEventListener('click',drawQuestion);$('#shuffleQuestions').addEventListener('click',shuffleQuestionBag);shuffleQuestionBag();
+
+/* Reflection */
+$('#makeReflection').addEventListener('click',()=>{const a=$('#beforeText').value.trim(),b=$('#afterText').value.trim(),c=$('#evidenceText').value.trim();if(!a&&!b&&!c){$('#reflectionOutput').textContent='请至少填写一项，再生成反思摘要。';$('#reflectionOutput').classList.add('show');return}$('#reflectionOutput').textContent='第5讲课堂反思\n\n1. 我原来认为：\n'+(a||'（尚未填写）')+'\n\n2. 今天我发现：\n'+(b||'（尚未填写）')+'\n\n3. 我还想追问的前提：\n'+(c||'（尚未填写）');$('#reflectionOutput').classList.add('show')});
+
+$('#clearReflection').addEventListener('click',()=>{['#beforeText','#afterText','#evidenceText'].forEach(s=>$(s).value='');$('#reflectionOutput').textContent='';$('#reflectionOutput').classList.remove('show')});
+
+/* Back to top */
+const backTop=$('#backTop');window.addEventListener('scroll',()=>backTop.classList.toggle('show',window.scrollY>500),{passive:true});backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+</script>
+<script>;(()=>{
+ const get=id=>document.getElementById(id), panel=get('practice'), n=panel.dataset.n
+ const storeKey='macro.zh.v2:'+location.pathname.split('/chapters/')[0]+':'
+ function save(k,v){try{localStorage.setItem(storeKey+k,v);return true}catch{return false}}
+ function read(k){try{return localStorage.getItem(storeKey+k)}catch{return null}}
+ save('last',n)
+ const mark=get('lessonDone')
+ function refresh(){const done=read(n)==='1';mark.textContent=done?'已完成 ✓ · 撤销':'标记本讲已完成';mark.setAttribute('aria-pressed',done)}
+ refresh()
+ mark.onclick=()=>{if(save(n,read(n)==='1'?'0':'1'))refresh();else get('lessonMsg').textContent='浏览器未开放本地存储，无法保存进度。'}
+ const xInput=get('caseX'),yInput=get('caseY')
+ function update(){
+  const x=+xInput.value,y=+yInput.value
+  get('xVal').textContent=x;get('yVal').textContent=y
+  get('outCase').textContent=Number((x*y/100).toFixed(2)).toLocaleString('zh-CN')
+ }
+ xInput.oninput=yInput.oninput=update;update()
+ panel.querySelectorAll('[data-ok]').forEach(b=>b.onclick=()=>{
+  const row=b.parentElement
+  row.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',t===b))
+  row.querySelector('strong').textContent=b.dataset.ok==='1'?'回答正确。':'再想一想。'
+  row.lastElementChild.hidden=false
+ })
+ get('labResetAll').onclick=()=>{
+  for(const e of [xInput,yInput])e.value=e.defaultValue
+  update()
+  panel.querySelectorAll('[data-ok]').forEach(b=>b.setAttribute('aria-pressed','false'))
+  panel.querySelectorAll('.answerCase').forEach(e=>e.hidden=true)
+  panel.querySelectorAll('details').forEach(e=>e.open=false)
+ }
+ const msg=get('copyMsg'),out=get('reflectionOutput'),fields=['beforeText','afterText','evidenceText'].map(get)
+ function summary(){get('makeReflection').click();return fields.some(e=>e.value.trim())?out.textContent:''}
+ function clearMsg(){msg.textContent=''}
+ fields.forEach(e=>e.addEventListener('input',()=>{clearMsg();out.textContent='';out.classList.remove('show')}))
+ get('clearReflection').addEventListener('click',clearMsg)
+ get('makeReflection').addEventListener('click',clearMsg)
+ get('copyReflection').onclick=async()=>{
+  const s=summary();if(!s)return
+  try{await navigator.clipboard.writeText(s);msg.textContent='摘要已复制。'}catch{
+   const r=document.createRange();r.selectNodeContents(out);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r)
+   msg.textContent='已选中摘要，请按 Ctrl+C、⌘C 或长按复制。'
+  }
+ }
+ get('saveNotes').onclick=()=>{
+  const s=summary();if(!s)return
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',s],{type:'text/plain;charset=utf-8'}));a.download='第'+n+'讲课堂反思.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+ }
+ document.querySelectorAll('div.cone-card,.chain-step .top,div.jar-card,div.sys-card,div.money-card,div.regime-card,div.opt-card,div.shock-card,div.lever-card,div.scenario[data-sc],div.contra-card,div.school-card,div.para-card,div.worldview-card,div.boundary-card,div.three-card,div.evidence-card[data-window],div.account-card[data-acct],div.know-card,div.rung').forEach(el=>{
+  if(el.tabIndex>=0)return
+  el.tabIndex=0;el.setAttribute('role','button')
+  el.addEventListener('keydown',e=>{if(e.target===el&&['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+ })
+ document.querySelectorAll('input[type=range]').forEach(e=>{if(!e.labels.length&&!e.hasAttribute('aria-label'))e.setAttribute('aria-label',e.previousElementSibling?.textContent||e.closest('section').querySelector('h2').textContent)})
+ const nav=document.querySelector('nav.nav .wrap')
+ function align(){const a=Array.from(nav.querySelectorAll('a')).find(a=>a.hash===location.hash);if(a)nav.scrollLeft=a.offsetLeft-40}
+ window.addEventListener('hashchange',align);align()
+})()
+</script><script>;(()=>{
+ const n=+document.querySelector('#practice').dataset.n
+ function wire(selector,notes){
+  document.querySelectorAll(selector).forEach((el,j)=>{
+   const content=notes?document.createElement('div'):el.querySelector('p')
+   if(!content)return
+   if(notes){content.textContent=notes[j];el.append(content)}
+   content.classList.add('moreCase')
+   el.classList.add('caseExpand')
+   el.tabIndex=0;el.setAttribute('role','button')
+   const indicator=document.createElement('span')
+   indicator.className='caseToggle';el.append(indicator)
+   function show(open){
+    content.hidden=!open;el.setAttribute('aria-expanded',open)
+    indicator.textContent=open?'收起 −':notes?'展开辨析 ＋':'查看详情 ＋'
+   }
+   show(false)
+   el.addEventListener('click',()=>show(content.hidden))
+   el.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+  })
+ }
+ if(n===6||n===7)wire('.crisis-grid .crisis-card')
+ if(n>=10&&n<=13)wire('.tl-item')
+ if(n===10)wire('.road-step')
+ if(n===11){
+  wire('#t4 .gap-step',['实际产出98、潜在产出100，缺口为−2%。即使今年增长很快，也可能还没有补足过去的缺口。','订单回暖时，企业可能先增加工时再招聘。失业率与缺口的对应关系会随劳动参与率变化。','需求扩张可使产出与价格同向变化。若原材料涨价导致供给收缩，二者可能反向变化。','给定预期和供给条件，短期存在这种经验关系。预期调整后，曲线位置也会改变。'])
+  wire('#t7 .gap-step',['承诺能否影响工资谈判，取决于公众是否相信政策会兑现。','工资合同已确定时，意外的物价上涨可能暂时降低实际工资。','理性预期下，劳动者会把可预见的偏离提前计入合同。','讨论规则和信誉如何改变决策者事后偏离承诺的激励。'])
+  wire('.steril-card .chain>div',['商业银行买入客户外汇。若央行不参与，不必然新增基础货币。','央行买入外汇并增加商业银行准备金，资产负债表两侧同时扩大。','发行央票可吸收准备金。上调法定准备金率主要改变可用准备金结构，两种操作要区分。'])
+ }
+ if(n===12){
+  wire('.soft-step',['比较居民、企业和政府部门的储蓄，避免把总量当成单一主体的选择。','检查股权集中度、利润分配方案和小股东表决权。','低分红也可能源于高回报再投资，需结合未来可分配现金流估值。','资本利得可能反映盈利改善，不能全部归为投机。','比较不同市场的换手率、估值与新股融资规模。','股权和债务可以并存。抵押条件、税制和风险分担都会影响选择。'])
+  wire('.land-step',['核对政策针对的土地用途与实施日期。','地方政府还需权衡招商、就业与公共服务目标。','观察住宅用地成交、开工和竣工之间的时间差。','区分信贷收紧与供给调整，比较不同城市的人口流入和库存。'])
+ }
+ if(n===13)wire('.mirror-card',['查资金流量表，核对居民财产收入与企业留存收益的关系。','查社会融资与贷款投向。增量、存量和期限不能混作同一个指标。'])
+ if(n===14){wire('.dig-card');wire('.bond-card')}
+ if(n===15){
+  wire('#t5 .grid3 .panel')
+  wire('.rate-step',['先问原有利率限制是否造成资金错配。','若借款人预期有人兜底，报价就未必反映项目真实回报。','核对国发〔2014〕43号文件中政府债务与企业债务的界限。','区分维持在建项目与新开低回报项目的成本。','比较置换前后的付息负担、偿债期限和责任主体。'])
+ }
+})()
+document.querySelectorAll('.quickCheck').forEach(el=>el.addEventListener('click',()=>{
+ const p=el.nextElementSibling;p.hidden=!p.hidden
+ el.textContent=p.hidden?'查看解析 ＋':'收起解析 −'
+ el.setAttribute('aria-expanded',!p.hidden)
+}))
+</script></body>
+</html>

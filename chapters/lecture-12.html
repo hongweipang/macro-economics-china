@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1d376c">
+<title>宏观经济学：中国视角｜第12讲互动教学工具箱 · 西藏大学课程网站</title>
+<style>
+:root{--ink:#1a2744;--ink2:#33436a;--muted:#6b7894;--line:#e3e8f2;--bg:#f4f6fb;--card:#fff;--accent:#2f5fd0;--accent2:#e8663c;--gold:#c8912a;--teal:#12877a;--purple:#6a4bb5;--red:#c9372c;--green:#1f8a4c;--shadow:0 6px 22px rgba(26,39,68,.09);--shadow2:0 12px 34px rgba(26,39,68,.14);--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:78px}body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}button,input,textarea{font:inherit}[hidden]{display:none!important}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid rgba(47,95,208,.35);outline-offset:2px}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#16264c 0%,#274a8e 55%,#2f5fd0 100%);color:#fff;padding:56px 0 86px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-140px;top:-160px;background:radial-gradient(circle,rgba(232,102,60,.35),transparent 68%)}.hero:before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;left:-120px;bottom:-180px;background:radial-gradient(circle,rgba(200,145,42,.25),transparent 68%)}.hero .wrap{position:relative;z-index:1}.badge{display:inline-block;font-size:13px;letter-spacing:1px;padding:6px 15px;border:1px solid rgba(255,255,255,.4);border-radius:30px;margin-bottom:18px;background:rgba(255,255,255,.08)}.hero h1{font-size:clamp(29px,5vw,45px);font-weight:800;letter-spacing:1px;line-height:1.25}.hero h1 .hl{color:#ffd98a}.hero .sub{font-size:16px;opacity:.93;margin-top:14px;max-width:900px}.hero .meta{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:24px;font-size:13.5px;opacity:.95}.hero .meta b{color:#ffd98a}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.nav .wrap{display:flex;gap:5px;overflow-x:auto;padding:9px 20px;scrollbar-width:thin}.nav a{flex:0 0 auto;font-size:13px;font-weight:650;color:var(--ink2);text-decoration:none;padding:7px 11px;border-radius:20px;white-space:nowrap;transition:.2s}.nav a:hover,.nav a:focus-visible{background:#eaf0ff;color:var(--accent)}.nav a .n{color:var(--accent2);margin-right:3px}
+section{padding:44px 0 5px}.sec-head{display:flex;align-items:flex-start;gap:15px;margin-bottom:22px}.sec-num{flex:0 0 auto;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#5b86e5);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800;box-shadow:var(--shadow)}.sec-head h2{font-size:clamp(20px,3vw,25px);line-height:1.35}.sec-head p{color:var(--muted);font-size:14px;margin-top:4px}.sec-head .tag{display:inline-block;font-size:12px;color:var(--accent2);background:#fff1ea;border-radius:12px;padding:2px 10px;margin-top:8px;font-weight:650}
+.ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:8px}.ov .c{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);border-top:4px solid var(--accent)}.ov .c:nth-child(2){border-color:var(--accent2)}.ov .c:nth-child(3){border-color:var(--teal)}.ov .c h3{font-size:16px;margin-bottom:7px}.ov .c p{font-size:13px;color:var(--muted)}.ov .c .k{font-size:11.5px;color:var(--accent);font-weight:750;margin-bottom:5px}
+.tool{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:24px;margin-bottom:18px;overflow:hidden}.tool-tip{display:flex;gap:10px;align-items:flex-start;background:#f0f5ff;border-left:4px solid var(--accent);border-radius:8px;padding:11px 14px;font-size:13px;color:var(--ink2);margin-bottom:18px}.tool-tip .ic{flex:0 0 auto;font-size:16px}.tool-tip b{color:var(--accent)}.note{font-size:12.5px;color:var(--muted);background:#f8f9fc;border:1px solid var(--line);border-radius:9px;padding:10px 12px;margin-top:14px}.warn{background:#fff7e9;border-color:#f1d9a7;color:#805b16}.good{background:#effaf4;border-color:#c9ead5;color:#21633c}.muted{color:var(--muted)}.small{font-size:12px}.strong{font-weight:800;color:var(--accent)}
+.btn,.small-btn{border:0;border-radius:9px;padding:9px 14px;background:var(--accent);color:#fff;font-size:13px;font-weight:700;transition:.18s}.btn:hover,.small-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}.btn.secondary,.small-btn.secondary{background:#edf2ff;color:var(--accent);border:1px solid #d5e0ff}.btn.ghost{background:#fff;color:var(--ink2);border:1px solid var(--line)}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}.choice-row{display:flex;gap:8px;flex-wrap:wrap}.choice{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;padding:8px 11px;font-size:12.5px;font-weight:650}.choice:hover{border-color:var(--accent)}.choice.correct{border-color:var(--green);background:#eafaf0;color:#176b3a}.choice.incorrect{border-color:var(--red);background:#fdeeed;color:#a3281f}.feedback{min-height:22px;font-size:12.5px;color:var(--muted);margin-top:8px}.reveal{display:none;margin-top:12px;padding:12px;background:#f5f8ff;border-radius:9px;font-size:13px;color:var(--ink2)}.reveal.show{display:block;animation:fade .25s}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.panel{border:1px solid var(--line);border-radius:13px;padding:16px;background:linear-gradient(160deg,#fff,#f8faff)}.panel h3{font-size:15px;margin-bottom:7px}.panel p{font-size:13px;color:var(--muted)}.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}.stat{background:#f7f9fd;border:1px solid var(--line);border-radius:11px;padding:13px}.stat .v{font-size:21px;font-weight:850;color:var(--accent);line-height:1.2}.stat .l{font-size:11.5px;color:var(--muted);margin-top:5px}.range-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;margin:12px 0}.range-row label{font-size:13px;font-weight:650}.range-row output{font-size:13px;color:var(--accent);font-weight:800;min-width:64px;text-align:right}.range-row input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--accent)}.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0}.flow span{border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:#fff;font-size:12.5px;font-weight:650}.flow b{color:var(--accent2)}.formula{font-family:Georgia,"Times New Roman",serif;font-size:19px;color:var(--accent);font-weight:700;margin:8px 0}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 10px}.tab{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:9px;padding:8px 12px;font-size:12.5px;font-weight:700}.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}.tab-panel{display:none}.tab-panel.active{display:block;animation:fade .25s}
+/* tool-specific */
+.frame-box{background:linear-gradient(145deg,#f0f5ff,#e3ecff);border-radius:14px;padding:18px;text-align:center}.frame-box .eq{font-family:Georgia,serif;font-size:19px;color:var(--accent);font-weight:700}
+.funnel{display:grid;gap:10px}.funnel-step{border:1px solid var(--line);border-radius:11px;background:#fbfcff;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.funnel-step .amt{font-size:18px;font-weight:850;color:var(--accent2)}
+.soft-chain{display:grid;gap:8px}.soft-step{border:1px solid var(--line);border-radius:11px;background:#fbfcff;padding:12px 14px;font-size:12.5px}
+.lever-stage{display:grid;grid-template-columns:1fr 1fr;gap:14px}.lever-card{border:1px solid var(--line);border-radius:12px;padding:15px}.lever-card.active{border-color:var(--accent2);background:#fff6f1}.lever-card .tag{display:inline-block;font-size:11px;border-radius:20px;padding:3px 9px;font-weight:700;margin-bottom:7px;background:#eef3ff;color:var(--accent)}
+.cycle-box{background:#fafbfe;border:1px solid var(--line);border-radius:12px;padding:16px}.cycle-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:6px 0;font-size:12px}
+.invest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.invest-card{border:1px solid var(--line);border-radius:12px;padding:14px}.invest-card .ty{font-size:11px;color:var(--accent2);font-weight:800}.invest-card h3{font-size:13.5px;margin:4px 0}.invest-card p{font-size:11.5px;color:var(--muted)}
+.house-bars{display:grid;gap:8px}.house-row{display:grid;grid-template-columns:110px 1fr 54px;gap:8px;align-items:center;font-size:12px}.house-row .track{height:16px;background:#edf1f8;border-radius:5px;overflow:hidden}.house-row .fill{height:100%;border-radius:5px}
+.land-chain{display:grid;gap:8px}.land-step{border:1px solid var(--line);border-radius:11px;background:#fbfcff;padding:12px 14px;font-size:12.5px}
+.debt-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.debt-card{border:1px solid var(--line);border-radius:12px;padding:15px}.debt-card h3{font-size:14px}.debt-card.myth{border-color:#f1d9a7;background:#fff9ef}.debt-card.truth{border-color:#c9ead5;background:#f2fbf6}
+.scenario-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.scenario{border:1px solid var(--line);border-radius:11px;padding:13px}.scenario .lv{font-size:11px;font-weight:800}.scenario h3{font-size:12.5px;margin:4px 0}.scenario p{font-size:11px;color:var(--muted)}
+.timeline{position:relative;padding-left:26px;margin-top:8px}.timeline:before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--accent2))}.tl-item{position:relative;margin-bottom:13px}.tl-item:before{content:"";position:absolute;left:-22px;top:6px;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid var(--accent)}.tl-item .yr{font-size:11.5px;color:var(--accent2);font-weight:800}.tl-item h3{font-size:13px;margin:2px 0}.tl-item p{font-size:11.5px;color:var(--muted)}
+.question-box{background:linear-gradient(145deg,#1c2e58,#315aa7);color:#fff;border-radius:14px;padding:22px}.question-box .qno{font-size:12px;color:#ffd98a;font-weight:750}.question-box .qtext{font-size:18px;font-weight:750;line-height:1.5;margin:9px 0}.question-box .hint{font-size:13px;color:rgba(255,255,255,.82);border-top:1px solid rgba(255,255,255,.2);padding-top:11px}.question-box .btn{background:#ffd98a;color:#24365e}.reflect-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.reflect-grid label{display:block;font-size:12px;font-weight:750;margin-bottom:6px}.reflect-grid textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;resize:vertical;color:var(--ink)}.output{white-space:pre-wrap;background:#f7f9fd;border:1px solid var(--line);border-radius:10px;padding:13px;margin-top:12px;font-size:13px;display:none}.output.show{display:block}
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.guide-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fff}.guide-card h3{font-size:14px;margin-bottom:7px}.guide-card p,.guide-card li{font-size:12px;color:var(--muted)}.guide-card ul{padding-left:18px}.guide-card li+li{margin-top:4px}footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 42px}#backTop{position:fixed;right:20px;bottom:22px;z-index:60;width:44px;height:44px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:20px;box-shadow:var(--shadow2);display:none}#backTop.show{display:block;animation:fade .2s}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){.grid3,.scenario-grid,.reflect-grid{grid-template-columns:1fr 1fr}.guide-grid{grid-template-columns:1fr}.lever-stage,.debt-grid{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{padding:0 14px}.hero{padding:42px 0 68px}.hero .sub{font-size:14px}.tool{padding:17px}.grid2,.grid3,.lever-stage,.debt-grid,.scenario-grid,.reflect-grid{grid-template-columns:1fr}.sec-head{gap:10px}.sec-num{width:40px;height:40px;font-size:16px}.nav .wrap{padding-left:14px;padding-right:14px}.question-box .qtext{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<style>
+/* ===== 全站统一顶栏（由 build_chapters.py 注入，不改动原有工具样式） ===== */
+.site-topbar{background:#0f1d3d;color:#fff;position:relative;z-index:60;border-bottom:3px solid #e8663c}
+.site-topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.site-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.site-logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#e8663c,#c8912a);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:0 0 auto;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.site-brand-txt{display:flex;flex-direction:column;line-height:1.25}
+.site-brand-txt b{font-size:14px;letter-spacing:.3px}
+.site-brand-txt small{font-size:11px;color:#9fb3d9}
+.site-topnav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.site-topnav a{font-size:12.5px;color:#d4e0f7;text-decoration:none;padding:6px 10px;border-radius:7px;transition:.18s;white-space:nowrap}
+.site-topnav a:hover{background:rgba(255,255,255,.13);color:#fff}
+.site-sep{width:1px;height:18px;background:rgba(255,255,255,.22);margin:0 4px}
+.site-lecture{font-size:12px;color:#ffd98a;font-weight:700;padding:5px 9px;background:rgba(255,217,138,.12);border-radius:7px;white-space:nowrap}
+.site-topnav a.disabled{opacity:.32;pointer-events:none}
+@media(max-width:680px){.site-brand-txt b{font-size:12.5px}.site-topnav{gap:3px}.site-topnav a{font-size:11.5px;padding:5px 7px}.site-sep{display:none}}
+</style>
+
+<style>:focus-visible{outline:3px solid #ce6816!important;outline-offset:3px}
+html{scroll-padding-top:74px;overflow-wrap:anywhere}
+section[id]{scroll-margin-top:6px}
+.site-topbar .wrap{padding-block:12px}
+.site-topnav a{font-size:14px}
+.site-topnav a:last-child{background:#ffffff20}
+#practice .tool{line-height:1.85}
+#practice p{margin:.8em 0}
+#practice h3{font-size:19px;color:#173663}
+.labColumns{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.labBox{background:#edf5f7;border-radius:14px;padding:20px;min-width:0}
+.labBox label{display:block;font-weight:bold}
+.labBox output{float:right;color:#075b58}
+.labBox input{width:100%;margin:13px 0 20px;accent-color:#096965}
+#outCase{font-size:32px;color:#075b58}
+.caseQ{border-top:1px solid #cbd6e1;padding:14px 0}
+.caseQ button,#labResetAll,#lessonDone,#saveNotes,#copyReflection,.endLinks a{font:inherit;font-weight:600;font-size:14px;border:1px solid #c1d0de;background:#fff;color:#163964;padding:9px 14px;border-radius:9px;cursor:pointer;margin:4px 5px 4px 0;white-space:normal}
+.caseQ button[aria-pressed=true],#lessonDone,.endLinks a:last-child{background:#105451;color:white}
+.answerCase,#copyMsg,#lessonMsg{color:#095956}
+#practice summary{cursor:pointer;font-weight:bold;color:#135998}
+.endLinks{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-block:26px}
+.endLinks a{text-decoration:none}
+#copyMsg{display:block;flex-basis:100%}
+#reflectionOutput{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:740px){.labColumns{grid-template-columns:1fr}.site-topnav a{padding:6px 5px;font-size:13px}.site-topnav{gap:5px}.site-topbar .wrap{gap:6px}.site-sep{display:none}.site-brand-txt small{display:none}.tool,.panel,.sec-head>div{min-width:0}.nav .wrap{scrollbar-width:thin}}
+@media print{.endLinks,#labResetAll,#copyReflection,#saveNotes,.site-topbar,nav.nav{display:none}}
+.boundaryQ{border-left:3px solid #0e776e;padding:12px 15px;margin-bottom:16px;background:#eef7f6;color:#154c50;font-size:15px;line-height:1.8}
+.boundaryQ summary{font-weight:650;cursor:pointer}
+.boundaryQ p{margin-top:8px}
+.evidence-card:not([data-window]){cursor:default}
+.caseExpand{cursor:pointer;min-width:0}
+.caseExpand:hover{box-shadow:inset 0 0 0 2px #25847b}
+.caseExpand .moreCase[hidden]{display:none!important}
+.caseExpand[aria-expanded=true]{height:auto;max-height:none}
+.caseToggle{font-size:13px;display:block;width:fit-content;margin:8px 0 4px;padding:3px 9px;color:#14544e;background:#e3f1ef;border-radius:6px;line-height:1.55}
+.moreCase{font-weight:400;line-height:1.85;font-size:15px;margin-top:8px}
+.road-step.caseExpand{flex-wrap:wrap}.road-step.caseExpand>div:nth-child(2){flex:1;min-width:120px}
+.steril-card .chain>div{margin:12px 0}
+@media print{.caseExpand .moreCase[hidden]{display:block!important}.caseToggle{display:none}}
+.quickCheck{background:#155951;border:none;border-radius:6px;color:white;font:inherit;margin-top:10px;cursor:pointer;padding:6px 13px}
+</style></head>
+<body>
+
+<div class="site-topbar" role="region" aria-label="全站导航">
+  <div class="wrap">
+    <a class="site-brand" href="../index.html" title="返回课程首页">
+      <span class="site-logo">宏</span>
+      <span class="site-brand-txt"><b>宏观经济学：中国视角</b><small>西藏大学 · 庞洪伟教授</small></span>
+    </a>
+    <nav class="site-topnav" aria-label="站点导航">
+      <a href="../index.html">课程首页</a>
+      <a href="../index.html#course-map">课程地图</a>
+      <span class="site-sep"></span>
+      <a class="site-prev" href="lecture-11.html">← 上一讲</a>
+      <span class="site-lecture">第 12 / 15 讲</span>
+      <a class="site-next" href="lecture-13.html">下一讲 →</a>
+    <a href="#practice">课后练习</a></nav>
+  </div>
+</div>
+
+<header class="hero"><div class="wrap">
+  <span class="badge">宏观经济学：中国视角 · 第12讲</span>
+  <h1>理解中国的金融市场<br><span class="hl">互动教学工具箱</span></h1>
+  <p class="sub">把前面十一讲的零件装成一台机器：储蓄怎么变成投资、为什么只能靠借钱不能靠发股、为什么房子贵基建亏还要建。主线一句话——所有金融"怪现象"，都是消费不足、储蓄过剩、企业不分红这三类实体特征在金融这面镜子里的投影。改镜子没用，得改身体。</p>
+  <div class="meta"><span>🎯 <b>四大教学板块</b></span><span>🎮 <b>12个互动工具</b></span><span>💹 <b>分红三级漏斗</b></span><span>🪞 <b>实体与金融的镜像</b></span></div>
+</div></header>
+<nav class="nav" aria-label="页面导航"><div class="wrap">
+<a href="#overview"><span class="n">◎</span>总览</a><a href="#t1"><span class="n">1</span>金融总框架</a><a href="#t2"><span class="n">2</span>分红三级漏斗</a><a href="#t3"><span class="n">3</span>股票为何值钱</a><a href="#t4"><span class="n">4</span>股市炒作</a><a href="#t5"><span class="n">5</span>两种杠杆</a><a href="#t6"><span class="n">6</span>债务误解正解</a><a href="#t7"><span class="n">7</span>投资结构</a><a href="#t8"><span class="n">8</span>房地产供给</a><a href="#t9"><span class="n">9</span>土地制度</a><a href="#t10"><span class="n">10</span>城投账本</a><a href="#t11"><span class="n">11</span>金融乱象链</a><a href="#t12"><span class="n">12</span>四种情景</a><a href="#questions">讨论题</a><a href="#reflection">课堂反思</a><a href="#practice">课后练习</a><a href="#guide">教师指南</a>
+</div></nav>
+
+<section id="overview"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">◎</div><div><h2>本讲定位与互动工具总览</h2><p>议程四件事：基建融资与预算软约束、供给约束下的房地产、债务问题的误解与正解、后危机时代金融乱象的线索。</p><span class="tag">教学主线：储蓄→投资的总框架 → 分红与股市 → 两种杠杆 → 地产基建 → 金融乱象</span></div></div>
+ <div class="ov">
+  <div class="c"><div class="k">板块一 · 总框架与股市</div><h3>金融是储蓄向投资的转移</h3><p>国民收入恒等式出发；分红三级漏斗；股票价值来自股东话语权；A股为何靠炒作。</p></div>
+  <div class="c"><div class="k">板块二 · 债务与杠杆</div><h3>两种杠杆必须分清</h3><p>宏观杠杆率（实体债务）与金融杠杆交易；债务高的误解与正解；去杠杆为何压需求。</p></div>
+  <div class="c"><div class="k">板块三 · 地产基建与乱象</div><h3>实体结构决定金融表象</h3><p>消费型投资、土地供给、城投大账；四万亿到LPR改革的堵与绕完整链条。</p></div>
+ </div>
+ <div class="note"><b>材料使用说明：</b>本工具箱依据第12讲课件《理解中国的金融市场》（PPT共51页）与第12讲讲义《实体与金融相结合理解中国金融》制作，并吸收第6讲讲义（国际货币体系与全球失衡）、第7讲讲义（货币创造与货币超发辨误）的相关论述。课件覆盖基建融资与预算软约束、房地产供给、债务误解与正解、后危机金融乱象四条线；总框架、分红三级漏斗、股票话语权、两种杠杆、四种情景等来自讲义的展开讲授。</div>
+ <div class="note warn"><b>数据口径与立场提醒：</b>企业利润/分红占GDP比重、社融结构（贷款约60%、债券约40%、股票约0.7%）、债务/GDP约280%、储蓄率约43%、城投ROA约1.5%对利率约4.5%、房价收入比、土地出让收入等均为材料引用的特定年份数据（源Wind、BIS、CEIC、Numbeo、联合国）。"宏观杠杆率不该去""中国债务可持续非庞氏""房地产是供给不足""城投大账能打平"等均为讲者立场或判断，课堂宜呈现理由与反驳。</div>
+</div></section>
+
+<section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>金融总框架 · 储蓄的两个去处</h2><p>对应讲义第一部分：储蓄＝投资＋经常账户，金融的本质是储蓄向投资的转移。</p><span class="tag">判断：分析金融为什么要结合实体</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>支出法GDP＝消费＋投资＋经常账户，变形得储蓄＝投资＋经常账户。国内储蓄只有两个用途：转化为国内投资，或通过经常账户顺差借给外国人。金融的本质就是储蓄向投资的转移——分析金融必须把实体经济装进框架，不能就金融谈金融。</div></div>
+ <div class="frame-box"><div class="eq">GDP = C + I + CA　→　储蓄 S = 投资 I + 经常账户 CA</div><div class="cap" style="font-size:12px;color:var(--muted);margin-top:8px">储蓄像水库的水，投资是发电机组，经常账户是把水卖给下游；金融体系是输水管道。</div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：金融体系bugs（管道）再好，但"中国金融的怪现象"根源在哪？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-frame12="fin">金融体系自身设计有问题</button><button class="choice" type="button" data-frame12="real">实体结构（消费不足、储蓄过剩、不分红）的投影</button></div><div class="feedback" id="frame12Feedback" aria-live="polite"></div></div>
+ <div class="reveal" id="frame12Reveal">主线一句话：中国金融的所有"怪现象"，都是消费不足、储蓄过剩、企业不分红这三个实体特征在金融这面镜子里的投影。改镜子没用，得改身体。这也解释了为什么第八至十讲讲储蓄向投资的转化（国内金融体系），第十一讲讲储蓄向经常账户的转移（开放经济）。</div>
+</div></div></section>
+
+<section id="t2"><div class="wrap"><div class="sec-head"><div class="sec-num">2</div><div><h2>分红三级漏斗 · 企业赚的钱去哪了？</h2><p>对应讲义第二部分与课件分红数据：中国利润高、分红少、到居民更少。</p><span class="tag">动手算：GDP 100元，居民能拿到多少</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>中国资金流量表显示：企业可支配收入（分红后利润）接近GDP的25%，企业总分红约占GDP 3%多，真正流向居民的分红只占GDP 0.4%。美国企业分红前利润约占GDP 12%，分红加回购约占GDP 7%，绝大部分流向居民——赚得比中国少，分给居民却是十几倍。</div></div>
+ <div class="funnel"><div class="funnel-step"><span>企业分红前利润（示意GDP 100元）</span><span class="amt">28 元</span></div><div class="funnel-step"><span>企业总分红</span><span class="amt">≈3 元</span></div><div class="funnel-step" style="border-color:var(--accent2);background:#fff6f1"><span>真正流向居民（其中仅约12%到居民）</span><span class="amt">0.4 元</span></div></div>
+ <div class="stat-grid"><div class="stat"><div class="v">28% vs 12%</div><div class="l">中美企业分红前利润占GDP</div></div><div class="stat"><div class="v">7% vs 0.4%</div><div class="l">美中分红/回购流向居民占GDP</div></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：GDP 100元里居民只拿到0.4元分红，消费为什么起不来？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-funnel="income">居民没拿到企业赚的钱，只能存</button><button class="choice" type="button" data-funnel="taste">居民天生不爱消费</button></div><div class="feedback" id="funnelFeedback" aria-live="polite"></div></div>
+ <div class="note">原因在所有制结构：国企名义全民所有，但居民不直接持股，分红流不到居民手里；民企普遍一股独大，大股东也未必以消费为目标。居民不是不想花钱，是拿不到企业赚的钱——拿不到就只能存，都存利率就低，利率低投资就显得划算，于是越投越过剩。</div>
+</div></div></section>
+
+<section id="t3"><div class="wrap"><div class="sec-head"><div class="sec-num">3</div><div><h2>股票凭什么值钱 · 股东话语权比DDM更根本</h2><p>对应讲义：股票价值来自分红预期，而分红预期来自股东对企业的支配力。</p><span class="tag">判断：无话语权的股票值多少钱</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>普通股合同不承诺股息、也不承诺偿还股本；DDM说股票价值＝未来无穷期分红贴现和，但没回答"你凭什么能预期分红"——答案是股东对企业经营的话语权。买了股票却没有话语权，公司可以不分红，那股票就是一张废纸。</div></div>
+ <div class="grid2"><div class="panel"><h3>✅ 理性消费者股东</h3><p>消费有机会成本——把钱留给自己消费能获得效用。时间偏好可能高于市场回报率与企业回报率，因此会要求分红。</p></div><div class="panel"><h3>❌ 不消费的股东（国家、企业、大股东）</h3><p>对投资的机会成本主要是市场回报率；只要企业回报率不低于市场回报率，就不会要求分红。这是关键不对称。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：当银行利率5%、企业投资回报率3%时，理性股东应该？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-rights="continue">继续投资</button><button class="choice" type="button" data-rights="dividend">要求停止投资、把钱分回来</button></div><div class="feedback" id="rightsFeedback" aria-live="polite"></div></div>
+ <div class="note">若大量企业的主导股东都不在乎消费，全社会投资回报率会被压得很低，而这些股东仍接受（因为市场回报率同样低）——结果是过度投资、过少分红。回到消费者无差异曲线与分红可能性边界图，图上那个"过度投资"的点，就是大量企业不由消费者控股的后果。</div>
+</div></div></section>
+
+<section id="t4"><div class="wrap"><div class="sec-head"><div class="sec-num">4</div><div><h2>A股定价与投机交易 · 一种解释及其前提</h2><p>对应讲义：股票缺乏长期投资价值→靠炒作→融资承受力有限→股票融资做不大。</p><span class="tag">点击链条，看因果一步步展开</span></div></div>
+<div class="tool"><details class="boundaryQ"><summary>辨析　如何检验股价变化主要来自投机交易的判断？</summary><p>把课堂观点写成可检验假说。比较盈利预期、折现率、分红、回购和换手率的变化，分行业、时期和公司治理结构考察。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>国企有大量国有股东、民企一股独大，消费者小股东缺乏支配力，无法预期足够分红，股票缺乏长期投资价值。投资者要赚钱只能靠炒作价差——A股炒作之风盛行不是因为中国人天性爱炒，而是市场环境使不炒就没有收益。想获得长期回报的大钱进不来，炒作市场的融资承受力有限。</div></div>
+ <div class="soft-chain" id="stockChain"></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：新三板注册制下一年最多上市上万家企业，为何基本没有流动性？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-newboard="supply">股票供给太多，炒不起来，炒家不来</button><button class="choice" type="button" data-newboard="quality">企业质量太差</button></div><div class="feedback" id="newboardFeedback" aria-live="polite"></div></div>
+ <div class="note warn"><b>数据：</b>中国社融中约60%是银行贷款、40%是债券融资，股票融资过去八年约占3%，2024年前十个月仅约0.7%。债权型融资主导不是偶然状态，而是与消费不足、储蓄过剩的失衡结构密切相关的必然结果。</div>
+</div></div></section>
+
+<section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>两种"杠杆"必须区分 · 一个该警惕，一个不该硬去</h2><p>对应讲义第三部分：宏观杠杆率（实体债务）vs 金融杠杆交易。</p><span class="tag">点击卡片切换，看两种杠杆的不同逻辑</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>日常语言里"杠杆"混着用害处极大。宏观杠杆率是实体债务率——中国储蓄率高、债权融资主导，压债务等于压需求；金融杠杆交易是借钱放大资产持仓——危险在顺周期性，需要警惕和控制。很多人把"杠杆交易风险"偷换成"实体债务风险"，是概念偷换。</div></div>
+ <div class="lever-stage"><div class="lever-card active" data-lever="macro"><span class="tag">宏观杠杆率</span><h3>实体债务上升是必然</h3><p>债务/GDP约280%，但储蓄率约43%（世界约22%）；2024年社融约99%是债权融资。压债务→压社融→有效需求收缩→经济低迷。</p></div><div class="lever-card" data-lever="trade"><span class="tag" style="background:#fdeeed;color:var(--red)">金融杠杆交易</span><h3>顺周期性风险需控制</h3><p>借钱放大资产持仓。上涨时自我强化、下跌时踩踏。套期保值降低风险，投机放大风险——关键看是放大还是降低总资产波动。</p></div></div>
+ <div class="cycle-box" id="leverDetail"><div class="cycle-row"><span>压债务</span><b>→</b><span>压社融</span><b>→</b><span>融资需求不满足</span><b>→</b><span>有效需求收缩</span><b>→</b><span>经济低迷（下策）</span></div><div class="note" style="margin-top:6px">讲者立场：宏观杠杆率不该去。不是"债务高没关系"，而是"在储蓄率43%、只能靠债权融资的经济里，压债务等于压需求"。</div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：农场主做空粮价期货锁定售价，杠杆交易是放大还是降低风险？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-hedge="up">放大风险</button><button class="choice" type="button" data-hedge="down">降低风险（套期保值）</button></div><div class="feedback" id="hedgeFeedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t6"><div class="wrap"><div class="sec-head"><div class="sec-num">6</div><div><h2>中国债务问题 · 误解 vs 正解</h2><p>对应课件第28—29页：传统债务风险框架对中国不适用。</p><span class="tag">判断：为什么高债务与高储蓄不矛盾</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>传统认知只看债务方行为，隐含假设债权方在乎回报率。但中国的债务来自国内过剩储蓄——存在不在乎储蓄回报率的刚性储蓄者，债务流向低回报部门对他们是合理的。中国的债务累积不是庞氏骗局，是合理而可持续的。</div></div>
+ <div class="debt-grid"><div class="debt-card myth"><h3>❌ 常见误解</h3><p>①中国存在爆发债务危机的很大可能（债务太多、流向低回报部门＝庞氏）；②中国需要去杠杆来避免危机。</p></div><div class="debt-card truth"><h3>✅ 讲者正解</h3><p>①传统框架对中国不适用——有不在乎回报率的刚性储蓄者；②城投模式有合理性，把基建社会效益算进来回报率并不低；③金融扭曲是实体结构失衡的表象。</p></div></div>
+ <div class="stat-grid"><div class="stat"><div class="v">≈280%</div><div class="l">非金融部门债务/GDP（BIS）</div></div><div class="stat"><div class="v">≈43%</div><div class="l">中国储蓄率（世界约22%）</div></div><div class="stat"><div class="v">庞大</div><div class="l">中国对外净资产（债权国）</div></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：讨论中国债务时，只看负债端会漏掉什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-debt="liab">没漏，负债就是全部</button><button class="choice" type="button" data-debt="asset">中国还有庞大对外净资产，只看负债账是歪的</button></div><div class="feedback" id="debtFeedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t7"><div class="wrap"><div class="sec-head"><div class="sec-num">7</div><div><h2>投资结构 · 生产性投资 vs 消费型投资</h2><p>对应讲义第四部分：基建、地产、制造业三块投资性质完全不同。</p><span class="tag">判断：为什么制造业投资越拉越过剩</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>中国投资由基建、地产、制造业构成，合计约占总投资80%。制造业投资是生产性投资：建设时形成需求，建成后从需求转为供给——越拉产能越大。基建和地产是消费型投资：不直接扩张产能、还能改善生活——消费不足的经济体靠它拉需求有一定合理性。</div></div>
+ <div class="invest-grid"><div class="invest-card"><div class="ty">生产性投资</div><h3>🏭 制造业</h3><p>建成后变供给，越投越过剩。</p></div><div class="invest-card"><div class="ty">消费型投资</div><h3>🛣️ 基建</h3><p>不直接扩产能，改善生活条件。</p></div><div class="invest-card"><div class="ty">消费型投资</div><h3>🏠 地产</h3><p>不直接扩产能，改善居住条件。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：同样是投资，为什么基建地产更像"消费"？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-invest="supply">建成后扩张产能</button><button class="choice" type="button" data-invest="life">建成后变生活条件，不直接扩产能</button></div><div class="feedback" id="investFeedback" aria-live="polite"></div></div>
+ <div class="note good">一句话记住：一个建成后变供给，一个建成后变生活条件。前者越投越过剩，后者越投越像消费——这个区别，是理解中国投资政策的钥匙。</div>
+</div></div></section>
+
+<section id="t8"><div class="wrap"><div class="sec-head"><div class="sec-num">8</div><div><h2>房地产 · 供给不足而非需求饱和</h2><p>对应课件第15—18页与讲义：三组数据推翻"房子建够了"。</p><span class="tag">看数据：房屋建设跑输GDP和汽车</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>中国房价收入比2024年仍名列前茅。人口结构解释站不住：2000—2023年25—39岁人口增速与住宅销售增速相关系数仅约0.14。真正原因是土地供给制度——2004年"8·31大限"后地方政府垄断土地供应，有动力减少供给、推高价格。</div></div>
+ <p class="small muted">2000—2023年累计增长倍数（讲义示意）：</p>
+ <div class="house-bars"><div class="house-row"><span>汽车产量</span><div class="track"><div class="fill" style="width:100%;background:#2f5fd0"></div></div><span>≈14倍</span></div><div class="house-row"><span>实际GDP</span><div class="track"><div class="fill" style="width:43%;background:#e8663c"></div></div><span>≈6倍</span></div><div class="house-row"><span>房屋完工</span><div class="track"><div class="fill" style="width:29%;background:#c8912a"></div></div><span>≈4倍</span></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：房价高企的主因是什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-house="demand">人口老龄化导致需求饱和</button><button class="choice" type="button" data-house="supply">土地供给垄断造成供给不足</button></div><div class="feedback" id="houseFeedback" aria-live="polite"></div></div>
+ <div class="note">做研究和讲故事是两回事：研究要求真求实、用数据佐证。相关系数0.14意味着两个变量几乎各走各的——用人口结构解释房价长期趋势，等于用天气解释股价。一个供给过剩的经济体，唯独房地产是明显短板——这句话本身就是最强的证据。</div>
+</div></div></section>
+
+<section id="t9"><div class="wrap"><div class="sec-head"><div class="sec-num">9</div><div><h2>土地制度与调控怪圈 · 按住弹簧的上端</h2><p>对应讲义："8·31大限"、空间错配、土地供给缺乏价格弹性。</p><span class="tag">点击链条，看为什么只在需求面打转无效</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>2004年8月31日起经营性土地出让一律公开竞价，地方政府成为唯一垄断供应者，有动力减少供给、推高价格。土地供给缺乏价格弹性甚至反向：预算效应（价涨则少卖）、紧缩地根、空间错配（人口流入地土地少、流出地多）。</div></div>
+ <div class="land-chain" id="landChain"></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：房价涨→打需求→价量齐跌→稳不住→放松需求→房价再涨，问题出在哪？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-land="demand">需求调控力度还不够</button><button class="choice" type="button" data-land="supply">一直在需求面打转，供给阀门不开</button></div><div class="feedback" id="landFeedback" aria-live="polite"></div></div>
+ <div class="note">土地市场像一个只有一个卖家的菜市场：卖家既是市场管理员，又是财政收入受益者，还是唯一决定今天上多少菜的人。菜少、价高、收入多，三件事对他是同一件事。只在需求面打转，等于按住弹簧的上端——松手就弹回去，按太狠又怕压断。供给面的阀门不开，价格永远稳不住。</div>
+</div></div></section>
+
+<section id="t10"><div class="wrap"><div class="sec-head"><div class="sec-num">10</div><div><h2>城投账本 · 微观账打不平，政府大账能打平</h2><p>对应讲义：替"庞氏骗局"标签松绑，土地财政+融资平台是完整商业模式。</p><span class="tag">两层账本对照</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>2023年城投ROA约1.5%、城投债平均利率约4.5%，借100元亏3元，表面像庞氏。但ROA不是公允指标——城投做的是地铁、桥路、地下管廊等公益项目，微观现金回报低正是政府来做的原因。土地财政+融资平台是完整商业模式：社会效益体现在地价房价上涨，政府通过卖地变现。</div></div>
+ <div class="grid2"><div class="panel" style="border-color:#f1d9a7;background:#fff9ef"><h3>📒 微观账（融资平台）</h3><p>ROA约1.5% < 利率约4.5%，借100元亏3元——看似庞氏。</p></div><div class="panel" style="border-color:#c9ead5;background:#f2fbf6"><h3>📔 政府大账</h3><p>基建创造社会效益→地价房价上涨→政府卖地变现→大账往往能打平甚至盈利。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：用城投公司的单张报表判它"庞氏"，错在哪？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-city="right">没错，亏损就是亏损</button><button class="choice" type="button" data-city="wrong">看错了账本——应把土地财政的社会效益算进大账</button></div><div class="feedback" id="cityFeedback" aria-live="polite"></div></div>
+ <div class="note">上海1990年代最先成立地方融资平台、后推广全国，让中国成了"基建狂魔"；美国拜登三万亿美元基建计划最终大幅缩水，因为基建不挣钱、没人愿意干。同一个项目，两套制度，两种结果。讲者批评：学西方名词（庞氏骗局、去杠杆）到处乱套，好心办坏事。</div>
+</div></div></section>
+
+<section id="t11"><div class="wrap"><div class="sec-head"><div class="sec-num">11</div><div><h2>金融乱象线索 · 堵与绕的完整链条</h2><p>对应课件第32—51页：四万亿→票据→影子银行→钱荒→股灾→债市→强监管→LPR。</p><span class="tag">点击时间线节点，看"堵在哪、绕到哪"</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>把过去十几年的事件按时间排一遍，它们不是孤立的事，而是同一股力量在不同出口的冲撞。每个事件都是"堵"与"绕"的一次交锋——看堵在哪、钱绕到哪，就理解了金融运行的形状。逻辑起点：消费不足、储蓄过剩→债权型融资主导→可贷资金沉淀→实体债务率上升→地产基建成两大融资需求主体。</div></div>
+ <div class="timeline" id="tl12"></div>
+ <div class="hypothesis" style="margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：2014—2016年"经济差、股市泡沫"并存，根源是什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-chaos="isolated">两件孤立的事</button><button class="choice" type="button" data-chaos="dam">融资需求萎缩→流动性堰塞湖→金融资产泡沫</button></div><div class="feedback" id="chaosFeedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t12"><div class="wrap"><div class="sec-head"><div class="sec-num">12</div><div><h2>四种情景在金融层面的表现 · 镜像对照</h2><p>对应讲义第七部分：上策、外需、中策、下策各自在金融上长什么样。</p><span class="tag">点击情景卡片看金融表现</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>金融层面的逻辑与实体层面的逻辑完全匹配——很多金融现象只是实体经济现象的表象。上策靠调节收入分配打通资本市场；中策继续靠地产基建加杠杆；下策打压融资导致流动性泛滥与实体融资难并存、最终走向零利率；外需不是自己能选的对策。</div></div>
+ <div class="scenario-grid"><div class="scenario" data-sc="up"><div class="lv" style="color:var(--green)">上策 · 消费引领</div><h3>资本市场打通</h3><p>股市大发展、融资多样化、杠杆上升放缓、地产基建融资需求减少。</p></div><div class="scenario" data-sc="external"><div class="lv" style="color:var(--purple)">外需拉动</div><h3>不可选择</h3><p>外储累积、外汇占款投放、冲销与人民币升值压力。</p></div><div class="scenario" data-sc="mid"><div class="lv" style="color:var(--gold)">中策 · 走老路</div><h3>杠杆继续升</h3><p>地产基建持续为融资大户；讲者认为不会带来债务危机。</p></div><div class="scenario" data-sc="down"><div class="lv" style="color:var(--red)">下策 · 打压投资</div><h3>堰塞湖与零利率</h3><p>打击社融、传导阻塞、流动性泛滥与融资难并存、金融乱象、零利率。</p></div></div>
+ <div class="panel" id="scDetail" style="margin-top:14px"><h3 id="scTitle">点击情景卡片查看金融层面的完整表现</h3><p id="scText">金融层面的逻辑与实体层面的逻辑完全匹配：很多金融现象，只是实体经济现象的表象。</p></div>
+ <div class="note warn"><b>本讲结论（讲者立场）：</b>最终决定经济的是思想——政策为何去杠杆、为何打压房地产都有人讲道理，哪个道理更对决定中国经济能否平稳发展。完整逻辑请对照实体层面的四种情景（第6讲）与全民国企持股计划。课堂宜呈现不同道理与判断。</div>
+</div></div></section>
+
+<section id="questions"><div class="wrap"><div class="sec-head"><div class="sec-num">?</div><div><h2>课堂讨论题抽题器 · 镜像与机制</h2><p>综合讲义配套讨论题，一轮不重复。</p><span class="tag">第4、5题建议连做：算三级漏斗再问"你还愿意长期持有吗"</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>抽题后给1分钟独立思考，按"观点—机制—证据—边界"四步回答。涉及数据的题先算账，涉及立场的题先复述因果链再表态。</div></div>
+ <div class="question-box"><div class="qno" id="questionNo">本轮尚未抽题</div><div class="qtext" id="questionText">点击下方按钮，抽取一道第12讲讨论题。</div><div class="hint" id="questionHint">抽题后将显示思考线索，不直接给出标准答案。</div></div>
+ <div class="choice-row" style="margin-top:14px"><button class="btn" type="button" id="drawQuestion">🎲 抽一道题</button><button class="btn secondary" type="button" id="shuffleQuestions">重新洗牌</button></div><div class="feedback" id="questionStatus" aria-live="polite">本轮共12题，抽过的题目不会重复。</div>
+</div></div></section>
+
+<section id="reflection"><div class="wrap"><div class="sec-head"><div class="sec-num">✍</div><div><h2>课堂反思 · 你在看镜子，还是在看身体？</h2><p>对应讲义结论：金融是实体结构的镜像；做研究要求真求实，用数据佐证，不能就金融谈金融。</p><span class="tag">三句话完成学习闭环</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>本讲最值得反思的两点——"改镜子没用，得改身体"与"两种杠杆不能混淆"。遇到任何金融现象，先问它映照的是哪个实体结构；听到"去杠杆"，先问说的是哪个杠杆。</div></div>
+ <div class="reflect-grid"><div><label for="beforeText">1. 我原来认为……</label><textarea id="beforeText" placeholder="写下课前对“去杠杆”“房价高”“A股炒作”的直觉"></textarea></div><div><label for="afterText">2. 今天我发现……</label><textarea id="afterText" placeholder="写下被修正的认识或新学到的机制"></textarea></div><div><label for="evidenceText">3. 我还想追问的是……</label><textarea id="evidenceText" placeholder="写下需要核对的数据、证据或不同道理"></textarea></div></div><div class="choice-row" style="margin-top:12px"><button class="btn" type="button" id="makeReflection">生成反思摘要</button><button id="copyReflection" type="button">复制摘要</button><button id="saveNotes" type="button">下载摘要</button><button class="btn ghost" type="button" id="clearReflection">清空</button></div><span id="copyMsg" role="status"></span><div class="output" id="reflectionOutput" aria-live="polite"></div>
+</div></div></section>
+
+<section id="practice" data-n="12"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">练</div><div><h2>有社会效益的基建项目，为什么仍可能还不起贷款？</h2><p>课后拓展 · 城投、偿债覆盖率、土地、公共投资</p></div></div>
+ <div class="tool"><div class="labColumns"><div><h3>从案例到模型</h3><p>一条公路缩短了农牧产品进城时间，节约的运输费大部分归生产者和消费者。项目公司收到的通行费可能远低于社会节约的成本。</p><p>分别列出项目现金流、财政收支和社会成本收益。土地相关收入受市场变化影响，不能把一次性出让收入当作每年稳定可用的还款来源。</p><p>按年度计算可用于偿债的净现金流与应付本息之比。现金流已扣运维开支，未扣本息。忽略期初现金余额与新增融资。</p></div>
+ <div class="labBox"><label for="caseX">可用现金流（万元）<output id="xVal"></output></label><input type="range" id="caseX" min="0" max="500" value="180" step="10"><label for="caseY">当年应付本息（万元）<output id="yVal"></output></label><input type="range" id="caseY" min="10" max="500" value="200" step="10"><div aria-live="polite">偿债覆盖率<br><b id="outCase"></b> 倍</div><div>可用现金流 ÷ 当年应付本息</div><small>模拟数据，仅用于比较情景。结果最多保留两位小数。</small></div></div>
+ <h3>检验你的判断</h3><div class="caseQ"><b>覆盖率低于1意味着在本模型中当年现金流存在缺口。</b><br><button data-ok="1" aria-pressed="false">正确</button><button data-ok="0" aria-pressed="false">错误</button><p class="answerCase" aria-live="polite" hidden><strong></strong>当年可用资金少于到期本息，仍需查其他资金来源。</p></div><div class="caseQ"><b>把旅客节约的时间价值计入哪张表更合适？</b><br><button data-ok="0" aria-pressed="false">项目银行账户流水</button><button data-ok="1" aria-pressed="false">社会成本收益表</button><p class="answerCase" aria-live="polite" hidden><strong></strong>时间价值属于社会收益，项目公司未必取得这笔现金。</p></div>
+ <details><summary>课堂追问 · 若项目收益覆盖不了债务，应直接取消项目吗？</summary><p>应另算社会净效益、替代方案与预算承受能力，再讨论收费、补助和债务期限。</p></details><p>查证线索　财政部地方政府债券信息公开资料，查看项目收益与融资自求平衡专项评价。</p>
+ <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
+ <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section>
+<section id="guide"><div class="wrap"><div class="sec-head"><div class="sec-num">教</div><div><h2>教师使用指南 · 材料对应与授课提醒</h2><p>工具箱不替代课件和讲义，而是把关键概念转化为可操作的课堂任务。</p></div></div>
+<div class="tool"><div class="guide-grid">
+ <div class="guide-card"><h3>建议课堂使用顺序</h3><ul><li>总框架：金融是储蓄向投资转移、分红三级漏斗、股票话语权、股市炒作链。</li><li>两种杠杆：宏观杠杆率vs金融杠杆交易、债务误解与正解。</li><li>实体结构：投资结构、房地产供给、土地制度、城投账本。</li><li>金融乱象时间线、四种情景镜像。</li><li>收尾：抽题器与三句话反思。</li></ul></div>
+ <div class="guide-card"><h3>课件PPT页码对应（共51页）</h3><ul><li>第3—13页：投资构成、分税制、预算软约束、城投与金融体系扭曲。</li><li>第15—18页：房地产供给与土地财政。</li><li>第20—30页：储蓄率、债权融资、债务误解与正解、挖坑理论。</li><li>第32—38页：四万亿、票据、影子银行、钱荒。</li><li>第39—51页：43号文、堰塞湖、股灾、债市杠杆、强监管、LPR改革。</li></ul></div>
+ <div class="guide-card"><h3>来自三份讲义</h3><ul><li>第12讲：总框架、分红三级漏斗、股票话语权、两种杠杆、房地产供给、城投大账、四种情景（主体）。</li><li>第7讲：货币创造、货币超发辨误、M2/GDP是储蓄累积（支撑债务讨论）。</li><li>第6讲：国际货币体系、全球失衡、顺差国特殊地位（支撑对外净资产讨论）。</li></ul></div>
+ <div class="guide-card"><h3>授课前须注意</h3><ul><li>"改镜子没用得改身体"是整讲主线，务必在总框架处立住。</li><li>宏观杠杆率不该去、中国债务非庞氏、房地产供给不足、城投大账能平——均为讲者立场，呈现理由与反驳。</li><li>两种杠杆必须分清；听到"去杠杆"先问是哪个杠杆。</li><li>所有数字为特定年份历史数据（Wind/BIS/CEIC/Numbeo/联合国），标明年份。</li></ul></div>
+</div>
+<div class="note warn"><b>数据使用原则：</b>工具箱保留原始材料中的历史数据与讲者判断，不擅自把不同年份、不同口径的数据拼接。若用于公开课件、论文或政策报告，应回到Wind（万得）、BIS、CEIC、Numbeo、联合国等原始来源复核。</div>
+<div class="note"><b>运行说明：</b>本工具箱为单文件HTML，无需联网、无需安装插件。下载后用Chrome、Edge等现代浏览器打开即可。刷新页面可恢复初始状态；模拟器与课堂输入均在当前页面内运行，不会上传或保存学生输入。</div>
+</div></div></section>
+<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="lecture-11.html">← 上一讲</a><a href="#reflection">课堂反思</a><a href="lecture-13.html">下一讲 →</a></div><footer><div class="wrap">西藏大学《宏观经济学：中国视角》· 第12讲互动教学工具箱｜教学辅助材料，概念和数据以正式课件、讲义及可核验来源为准</div></footer>
+<button id="backTop" type="button" aria-label="返回顶部">↑</button>
+
+<script>
+'use strict';
+const $ = (s,root=document)=>root.querySelector(s);
+const $$ = (s,root=document)=>Array.from(root.querySelectorAll(s));
+const setText=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=String(value)};
+
+/* Tool 1: overall framework */
+$$('[data-frame12]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-frame12]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.frame12==='real';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('frame12Feedback',ok?'正确。所有金融怪现象都是实体结构（消费不足、储蓄过剩、不分红）的投影——改镜子没用，得改身体。':'再想想：金融是储蓄向投资的转移，管道设计再好，水库的结构才决定水流。');
+  $('#frame12Reveal').classList.add('show');
+}));
+
+/* Tool 2: dividend funnel */
+$$('[data-funnel]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-funnel]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.funnel==='income';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('funnelFeedback',ok?'正确。居民拿不到企业赚的钱只能存，都存利率就低，利率低投资显得划算，于是越投越过剩。':'再想想：GDP 100元居民只拿到0.4元分红——不是不想消费，是拿不到钱。');
+}));
+
+/* Tool 3: shareholder rights */
+$$('[data-rights]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-rights]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.rights==='dividend';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('rightsFeedback',ok?'正确。回报率3%低于市场5%，理性股东应要求停止投资、把钱分回来。':'再想想：钱留在企业只能赚3%，存银行有5%——股东当然要求分红。');
+}));
+
+/* Tool 4: stock chain + new board */
+const stockChainData=[
+ '① 实体：消费不足、储蓄过剩、所有制结构',
+ '② 企业分红少、居民小股东无话语权',
+ '③ 股票缺乏长期投资价值',
+ '④ 市场靠炒作价差（不炒没收益）',
+ '⑤ 炒作市场融资承受力有限（标的不能太多）',
+ '⑥ 股票融资做不大 → 只能走债权型融资'
+];
+const sc=$('#stockChain');stockChainData.forEach((t,i)=>{const el=document.createElement('div');el.className='soft-step';el.innerHTML='<b>'+(i+1)+'</b> · '+t.replace(/^\d+ · /,'');sc.appendChild(el)});
+$$('[data-newboard]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-newboard]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.newboard==='supply';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('newboardFeedback',ok?'正确。注册制下股票供给太多，炒不起来、炒家不来，市场基本没有流动性——从反面证明融资承受力有限。':'再想想：能被炒的标的不能太多，供给一万多家就炒不动了。');
+}));
+
+/* Tool 5: two leverages */
+const leverDetail={macro:'压力顺着传导链传到实体：压债务→压社融→融资需求不满足→有效需求收缩→经济低迷（下策）。讲者立场：宏观杠杆率不该去——不是债务高没关系，而是压债务等于压需求。',trade:'危险在顺周期性：上涨时资产涨→净资产增→借更多→继续涨；下跌时净资产缩→强制平仓→卖资产还债→继续跌。同一机制两个方向都自我强化（2015股灾、8·11贬值均为踩踏）。'};
+$$('[data-lever]').forEach(card=>card.addEventListener('click',()=>{
+  $$('[data-lever]').forEach(c=>c.classList.remove('active'));card.classList.add('active');
+  $('#leverDetail').querySelector('.note').textContent=leverDetail[card.dataset.lever];
+}));
+$$('[data-hedge]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-hedge]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.hedge==='down';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('hedgeFeedback',ok?'正确。农场主做空粮价期货锁定售价，现货与期货盈亏抵消，总风险降低——这是套期保值。':'再想想：区分投机者、投资者与套期保值者，关键看杠杆是放大还是降低总资产波动。');
+}));
+
+/* Tool 6: debt */
+$$('[data-debt]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-debt]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.debt==='asset';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('debtFeedback',ok?'正确。中国仍拥有规模庞大的对外净资产，是债权国——只看负债不看资产，账永远是歪的。':'再想想：讨论中国债务时别忘了中国也借了很多钱给外国。');
+}));
+
+/* Tool 7: investment structure */
+$$('[data-invest]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-invest]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.invest==='life';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('investFeedback',ok?'正确。基建地产建成后变生活条件、不直接扩张产能，所以更像消费——越投越像消费。':'再想想：制造业建成后变供给、越投越过剩；基建地产改善生活，更像消费。');
+}));
+
+/* Tool 8: housing */
+$$('[data-house]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-house]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.house==='supply';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('houseFeedback',ok?'正确。房价高主要因土地供给垄断（8·31后地方垄断供应、减少供给推高价），不是人口需求饱和。':'再想想：人口结构相关系数仅0.14；房屋完工增长跑输GDP和汽车——是供给短板。');
+}));
+
+/* Tool 9: land chain + regulation */
+const landData=[
+ '2004.3 "71号文" → 8.31大限：经营性土地一律公开竞价',
+ '地方政府成为唯一垄断供应者 → 有动力减少供给、推高价格',
+ '土地供给缺乏价格弹性甚至反向（预算效应、紧缩地根、空间错配）',
+ '调控怪圈：房价涨→打需求→价量齐跌→稳不住→放松→房价再涨'
+];
+const lc=$('#landChain');landData.forEach((t,i)=>{const el=document.createElement('div');el.className='land-step';el.innerHTML='<b>第'+(i+1)+'环</b> · '+t;lc.appendChild(el)});
+$$('[data-land]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-land]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.land==='supply';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('landFeedback',ok?'正确。问题在于一直在需求面打转、供给阀门不开——等于按住弹簧的上端，松手就弹回去。':'再想想：只在需求面调控，价跌量涨的目标永远达不到——要从供给面解决。');
+}));
+
+/* Tool 10: city investment */
+$$('[data-city]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-city]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.city==='wrong';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('cityFeedback',ok?'正确。城投做公益项目、微观回报低正是政府来做的原因；把土地财政的社会效益算进大账，往往能打平——用单张报表判"庞氏"是看错了账本。':'再想想：这像一家人自己修路，修路不赚钱但路通后地价涨、生意好，算总账是赚的。');
+}));
+
+/* Tool 11: chaos timeline */
+const tlData=[
+ {yr:'2009 · 四万亿',h:'新增信贷倍增至约9.6万亿',p:'房价飙涨、通胀上升，引发随后的信贷紧缩。'},
+ {yr:'2010—2011 · 票据',h:'未贴现票据占社融比重攀升',p:'信贷紧缩下银行绕额度；2011下半年清查农信社"倒票"，票据利率飙至历史高位。'},
+ {yr:'2012—2013 · 影子银行',h:'非标融资快速增长，社融过快扩张',p:'商行用存贷款外的资产业务投放资金，绕开监管。'},
+ {yr:'2013.6 · 钱荒',h:'央行为遏制社融过快增长发动钱荒',p:'总量超储不少但相互不拆借——不是没钱，是钱不流动。'},
+ {yr:'2014—2015 · 堰塞湖与股灾',h:'43号文创城投融资、地产调控令融资需求萎缩',p:'流动性进不了实体→金融资产泡沫→A股大牛市与股灾；融资余额约4000亿→2万亿。'},
+ {yr:'2016 · 债市杠杆',h:'回购养券加杠杆、广义基金债券头寸爆发',p:'央行结束利率走廊尝试、推债市去杠杆，2016Q4债市转熊。'},
+ {yr:'2017—2018 · 强监管',h:'金融强监管打击社融，民企经营困难',p:'地方正规融资扩张难对冲非正规融资收缩；基建从稳定器变成2018下行压力来源。'},
+ {yr:'2019.8 · LPR改革',h:'打通货币政策传导路径的又一次尝试',p:'七天逆回购→MLF→LPR→贷款利率，另开一条更直接的小路。'}
+];
+const tl=document.getElementById('tl12');
+tlData.forEach((d)=>{const el=document.createElement('div');el.className='tl-item';el.innerHTML='<div class="yr">'+d.yr+'</div><h3>'+d.h+'</h3><p>'+d.p+'</p>';tl.appendChild(el)});
+$$('[data-chaos]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-chaos]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.chaos==='dam';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('chaosFeedback',ok?'正确。融资需求萎缩→流动性堰塞湖→金融资产价格泡沫→股市泡沫——同一股资金势能的不同出口。':'再想想：经济差反而股市泡沫，正是因为钱进不了实体、在金融市场形成堰塞湖。');
+}));
+
+/* Tool 12: four scenarios */
+const scData={up:{h:'上策 · 消费引领的金融表现',p:'调节收入分配、推进全民国企持股；国内杠杆率上升放缓，股票真正有长期投资价值；国有投资基金竞争国企所有权、再竞争居民份额，居民时间偏好传导到国企；资本市场打通、股市大发展、融资多样化、地产基建融资需求减少。'},external:{h:'外需拉动 · 金融表现',p:'不是自己能选择的对策；表现为外汇储备累积、外汇占款投放、冲销与人民币升值压力。'},mid:{h:'中策 · 走老路的金融表现',p:'继续靠地产基建投资创造需求；国内杠杆率持续上升，地产基建持续是融资需求大户；讲者认为这种杠杆上升不会带来债务危机（下一讲分析）。'},down:{h:'下策 · 打压投资的金融表现',p:'打压融资、打压社融，货币政策传导路径阻塞；金融市场流动性泛滥与实体融资难并存（2014—2016经济差、股市泡沫为典型）；有形之手持续干预、金融乱象频出，最终走向零利率。'}};
+$$('[data-sc]').forEach(card=>card.addEventListener('click',()=>{
+  $$('[data-sc]').forEach(c=>c.classList.remove('active'));card.classList.add('active');
+  const d=scData[card.dataset.sc];setText('scTitle',d.h);setText('scText',d.p);
+}));
+
+/* Discussion question drawer: no repeats within a round */
+const questions=[
+ {q:'为什么金融的本质是储蓄向投资转移？分析金融为何必须结合实体？',h:'储蓄=投资+经常账户；管道设计再好，水库结构才决定水流——改镜子没用得改身体。'},
+ {q:'为什么中国股票融资占比低而美国高？请用三级漏斗说明。',h:'GDP100→利润28→分红3→居民0.4；居民拿不到钱只能存，债权融资主导。'},
+ {q:'股票价值为什么来自股东话语权，而不只是未来分红？',h:'普通股不承诺股息；DDM没回答"凭什么预期分红"——答案是股东对经营的话语权。'},
+ {q:'为什么理性消费者股东可能要求分红，而不消费的大股东不会？',h:'消费有机会成本（时间偏好）；不消费股东只看市场回报率，只要企业回报率不低于市场就不要求分红。'},
+ {q:'为什么A股缺乏长期投资价值会导致炒作盛行？新三板说明什么？',h:'无法预期分红→只能炒价差；供给太多炒不起来→融资承受力有限→股票融资做不大。'},
+ {q:'宏观杠杆率与金融杠杆交易有何区别？为什么不能混淆？',h:'前者实体债务（压债务=压需求，不该去）；后者借钱放大持仓（顺周期踩踏，需控制）。'},
+ {q:'为什么中国债务率高与储蓄率高并不矛盾？',h:'债务来自国内过剩储蓄，存在不在乎回报率的刚性储蓄者；传统框架假设债权方在乎回报，对中国不适用。'},
+ {q:'杠杆交易什么时候降低风险、什么时候放大风险？',h:'套期保值降低（农场主做空期货锁定售价），投机放大——看是放大还是降低总资产波动。'},
+ {q:'制造业投资与基建地产投资有何不同？为什么后者更像消费？',h:'制造业建成变供给越投越过剩；基建地产建成变生活条件、不直接扩产能。'},
+ {q:'为什么说中国房价高主要是供给问题而非需求饱和？',h:'人口相关系数仅0.14；8·31后地方垄断土地供应、减少供给；房屋完工跑输GDP和汽车。'},
+ {q:'土地财政与城投模式为什么是完整商业模式？',h:'融资平台借债做基建→社会效益体现在地价房价→政府卖地变现→微观账不平、大账能平（基建狂魔）。'},
+ {q:'四种情景在金融层面分别表现为什么？为什么说金融是实体的镜像？',h:'上策打通资本市场、中策杠杆升、下策堰塞湖与零利率、外需是外汇占款冲销；金融逻辑与实体完全匹配。'}
+];
+let bag=[],drawn=0;
+function shuffleQuestionBag(){bag=questions.map((_,i)=>i);for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}drawn=0;$('#drawQuestion').disabled=false;$('#drawQuestion').textContent='🎲 抽一道题';setText('questionNo','本轮尚未抽题');setText('questionText','点击下方按钮，抽取一道第12讲讨论题。');setText('questionHint','抽题后将显示思考线索，不直接给出标准答案。');setText('questionStatus','已重新洗牌。本轮共12题，抽过的题目不会重复。')}
+function drawQuestion(){if(!bag.length){setText('questionStatus','本轮12道题已全部抽完，请重新洗牌。');$('#drawQuestion').disabled=true;return}const i=bag.pop(),item=questions[i];drawn++;setText('questionNo','本轮第'+drawn+'/12题');setText('questionText',item.q);setText('questionHint','思考线索：'+item.h);setText('questionStatus','已抽取'+drawn+'题，剩余'+bag.length+'题。');if(!bag.length){$('#drawQuestion').disabled=true;$('#drawQuestion').textContent='本轮已抽完'}}
+$('#drawQuestion').addEventListener('click',drawQuestion);$('#shuffleQuestions').addEventListener('click',shuffleQuestionBag);shuffleQuestionBag();
+
+/* Reflection */
+$('#makeReflection').addEventListener('click',()=>{const a=$('#beforeText').value.trim(),b=$('#afterText').value.trim(),c=$('#evidenceText').value.trim();if(!a&&!b&&!c){$('#reflectionOutput').textContent='请至少填写一项，再生成反思摘要。';$('#reflectionOutput').classList.add('show');return}$('#reflectionOutput').textContent='第12讲课堂反思\n\n1. 我原来认为：\n'+(a||'（尚未填写）')+'\n\n2. 今天我发现：\n'+(b||'（尚未填写）')+'\n\n3. 我还想追问的是：\n'+(c||'（尚未填写）');$('#reflectionOutput').classList.add('show')});
+
+$('#clearReflection').addEventListener('click',()=>{['#beforeText','#afterText','#evidenceText'].forEach(s=>$(s).value='');$('#reflectionOutput').textContent='';$('#reflectionOutput').classList.remove('show')});
+
+/* Back to top */
+const backTop=$('#backTop');window.addEventListener('scroll',()=>backTop.classList.toggle('show',window.scrollY>500),{passive:true});backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+</script>
+<script>;(()=>{
+ const get=id=>document.getElementById(id), panel=get('practice'), n=panel.dataset.n
+ const storeKey='macro.zh.v2:'+location.pathname.split('/chapters/')[0]+':'
+ function save(k,v){try{localStorage.setItem(storeKey+k,v);return true}catch{return false}}
+ function read(k){try{return localStorage.getItem(storeKey+k)}catch{return null}}
+ save('last',n)
+ const mark=get('lessonDone')
+ function refresh(){const done=read(n)==='1';mark.textContent=done?'已完成 ✓ · 撤销':'标记本讲已完成';mark.setAttribute('aria-pressed',done)}
+ refresh()
+ mark.onclick=()=>{if(save(n,read(n)==='1'?'0':'1'))refresh();else get('lessonMsg').textContent='浏览器未开放本地存储，无法保存进度。'}
+ const xInput=get('caseX'),yInput=get('caseY')
+ function update(){
+  const x=+xInput.value,y=+yInput.value
+  get('xVal').textContent=x;get('yVal').textContent=y
+  get('outCase').textContent=Number((x/y).toFixed(2)).toLocaleString('zh-CN')
+ }
+ xInput.oninput=yInput.oninput=update;update()
+ panel.querySelectorAll('[data-ok]').forEach(b=>b.onclick=()=>{
+  const row=b.parentElement
+  row.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',t===b))
+  row.querySelector('strong').textContent=b.dataset.ok==='1'?'回答正确。':'再想一想。'
+  row.lastElementChild.hidden=false
+ })
+ get('labResetAll').onclick=()=>{
+  for(const e of [xInput,yInput])e.value=e.defaultValue
+  update()
+  panel.querySelectorAll('[data-ok]').forEach(b=>b.setAttribute('aria-pressed','false'))
+  panel.querySelectorAll('.answerCase').forEach(e=>e.hidden=true)
+  panel.querySelectorAll('details').forEach(e=>e.open=false)
+ }
+ const msg=get('copyMsg'),out=get('reflectionOutput'),fields=['beforeText','afterText','evidenceText'].map(get)
+ function summary(){get('makeReflection').click();return fields.some(e=>e.value.trim())?out.textContent:''}
+ function clearMsg(){msg.textContent=''}
+ fields.forEach(e=>e.addEventListener('input',()=>{clearMsg();out.textContent='';out.classList.remove('show')}))
+ get('clearReflection').addEventListener('click',clearMsg)
+ get('makeReflection').addEventListener('click',clearMsg)
+ get('copyReflection').onclick=async()=>{
+  const s=summary();if(!s)return
+  try{await navigator.clipboard.writeText(s);msg.textContent='摘要已复制。'}catch{
+   const r=document.createRange();r.selectNodeContents(out);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r)
+   msg.textContent='已选中摘要，请按 Ctrl+C、⌘C 或长按复制。'
+  }
+ }
+ get('saveNotes').onclick=()=>{
+  const s=summary();if(!s)return
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',s],{type:'text/plain;charset=utf-8'}));a.download='第'+n+'讲课堂反思.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+ }
+ document.querySelectorAll('div.cone-card,.chain-step .top,div.jar-card,div.sys-card,div.money-card,div.regime-card,div.opt-card,div.shock-card,div.lever-card,div.scenario[data-sc],div.contra-card,div.school-card,div.para-card,div.worldview-card,div.boundary-card,div.three-card,div.evidence-card[data-window],div.account-card[data-acct],div.know-card,div.rung').forEach(el=>{
+  if(el.tabIndex>=0)return
+  el.tabIndex=0;el.setAttribute('role','button')
+  el.addEventListener('keydown',e=>{if(e.target===el&&['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+ })
+ document.querySelectorAll('input[type=range]').forEach(e=>{if(!e.labels.length&&!e.hasAttribute('aria-label'))e.setAttribute('aria-label',e.previousElementSibling?.textContent||e.closest('section').querySelector('h2').textContent)})
+ const nav=document.querySelector('nav.nav .wrap')
+ function align(){const a=Array.from(nav.querySelectorAll('a')).find(a=>a.hash===location.hash);if(a)nav.scrollLeft=a.offsetLeft-40}
+ window.addEventListener('hashchange',align);align()
+})()
+</script><script>;(()=>{
+ const n=+document.querySelector('#practice').dataset.n
+ function wire(selector,notes){
+  document.querySelectorAll(selector).forEach((el,j)=>{
+   const content=notes?document.createElement('div'):el.querySelector('p')
+   if(!content)return
+   if(notes){content.textContent=notes[j];el.append(content)}
+   content.classList.add('moreCase')
+   el.classList.add('caseExpand')
+   el.tabIndex=0;el.setAttribute('role','button')
+   const indicator=document.createElement('span')
+   indicator.className='caseToggle';el.append(indicator)
+   function show(open){
+    content.hidden=!open;el.setAttribute('aria-expanded',open)
+    indicator.textContent=open?'收起 −':notes?'展开辨析 ＋':'查看详情 ＋'
+   }
+   show(false)
+   el.addEventListener('click',()=>show(content.hidden))
+   el.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+  })
+ }
+ if(n===6||n===7)wire('.crisis-grid .crisis-card')
+ if(n>=10&&n<=13)wire('.tl-item')
+ if(n===10)wire('.road-step')
+ if(n===11){
+  wire('#t4 .gap-step',['实际产出98、潜在产出100，缺口为−2%。即使今年增长很快，也可能还没有补足过去的缺口。','订单回暖时，企业可能先增加工时再招聘。失业率与缺口的对应关系会随劳动参与率变化。','需求扩张可使产出与价格同向变化。若原材料涨价导致供给收缩，二者可能反向变化。','给定预期和供给条件，短期存在这种经验关系。预期调整后，曲线位置也会改变。'])
+  wire('#t7 .gap-step',['承诺能否影响工资谈判，取决于公众是否相信政策会兑现。','工资合同已确定时，意外的物价上涨可能暂时降低实际工资。','理性预期下，劳动者会把可预见的偏离提前计入合同。','讨论规则和信誉如何改变决策者事后偏离承诺的激励。'])
+  wire('.steril-card .chain>div',['商业银行买入客户外汇。若央行不参与，不必然新增基础货币。','央行买入外汇并增加商业银行准备金，资产负债表两侧同时扩大。','发行央票可吸收准备金。上调法定准备金率主要改变可用准备金结构，两种操作要区分。'])
+ }
+ if(n===12){
+  wire('.soft-step',['比较居民、企业和政府部门的储蓄，避免把总量当成单一主体的选择。','检查股权集中度、利润分配方案和小股东表决权。','低分红也可能源于高回报再投资，需结合未来可分配现金流估值。','资本利得可能反映盈利改善，不能全部归为投机。','比较不同市场的换手率、估值与新股融资规模。','股权和债务可以并存。抵押条件、税制和风险分担都会影响选择。'])
+  wire('.land-step',['核对政策针对的土地用途与实施日期。','地方政府还需权衡招商、就业与公共服务目标。','观察住宅用地成交、开工和竣工之间的时间差。','区分信贷收紧与供给调整，比较不同城市的人口流入和库存。'])
+ }
+ if(n===13)wire('.mirror-card',['查资金流量表，核对居民财产收入与企业留存收益的关系。','查社会融资与贷款投向。增量、存量和期限不能混作同一个指标。'])
+ if(n===14){wire('.dig-card');wire('.bond-card')}
+ if(n===15){
+  wire('#t5 .grid3 .panel')
+  wire('.rate-step',['先问原有利率限制是否造成资金错配。','若借款人预期有人兜底，报价就未必反映项目真实回报。','核对国发〔2014〕43号文件中政府债务与企业债务的界限。','区分维持在建项目与新开低回报项目的成本。','比较置换前后的付息负担、偿债期限和责任主体。'])
+ }
+})()
+document.querySelectorAll('.quickCheck').forEach(el=>el.addEventListener('click',()=>{
+ const p=el.nextElementSibling;p.hidden=!p.hidden
+ el.textContent=p.hidden?'查看解析 ＋':'收起解析 −'
+ el.setAttribute('aria-expanded',!p.hidden)
+}))
+</script></body>
+</html>

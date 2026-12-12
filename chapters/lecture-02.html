@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1d376c">
+<title>宏观经济学：中国视角｜第2讲互动教学工具箱 · 西藏大学课程网站</title>
+<style>
+:root{--ink:#1a2744;--ink2:#33436a;--muted:#6b7894;--line:#e3e8f2;--bg:#f4f6fb;--card:#fff;--accent:#2f5fd0;--accent2:#e8663c;--gold:#c8912a;--teal:#12877a;--purple:#6a4bb5;--red:#c9372c;--green:#1f8a4c;--shadow:0 6px 22px rgba(26,39,68,.09);--shadow2:0 12px 34px rgba(26,39,68,.14);--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:78px}body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}button,input,textarea{font:inherit}[hidden]{display:none!important}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid rgba(47,95,208,.35);outline-offset:2px}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#16264c 0%,#274a8e 55%,#2f5fd0 100%);color:#fff;padding:56px 0 86px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-140px;top:-160px;background:radial-gradient(circle,rgba(232,102,60,.35),transparent 68%)}.hero:before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;left:-120px;bottom:-180px;background:radial-gradient(circle,rgba(200,145,42,.25),transparent 68%)}.hero .wrap{position:relative;z-index:1}.badge{display:inline-block;font-size:13px;letter-spacing:1px;padding:6px 15px;border:1px solid rgba(255,255,255,.4);border-radius:30px;margin-bottom:18px;background:rgba(255,255,255,.08)}.hero h1{font-size:clamp(29px,5vw,45px);font-weight:800;letter-spacing:1px;line-height:1.25}.hero h1 .hl{color:#ffd98a}.hero .sub{font-size:16px;opacity:.93;margin-top:14px;max-width:860px}.hero .meta{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:24px;font-size:13.5px;opacity:.95}.hero .meta b{color:#ffd98a}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.nav .wrap{display:flex;gap:5px;overflow-x:auto;padding:9px 20px;scrollbar-width:thin}.nav a{flex:0 0 auto;font-size:13px;font-weight:650;color:var(--ink2);text-decoration:none;padding:7px 11px;border-radius:20px;white-space:nowrap;transition:.2s}.nav a:hover,.nav a:focus-visible{background:#eaf0ff;color:var(--accent)}.nav a .n{color:var(--accent2);margin-right:3px}
+section{padding:44px 0 5px}.sec-head{display:flex;align-items:flex-start;gap:15px;margin-bottom:22px}.sec-num{flex:0 0 auto;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#5b86e5);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800;box-shadow:var(--shadow)}.sec-head h2{font-size:clamp(20px,3vw,25px);line-height:1.35}.sec-head p{color:var(--muted);font-size:14px;margin-top:4px}.sec-head .tag{display:inline-block;font-size:12px;color:var(--accent2);background:#fff1ea;border-radius:12px;padding:2px 10px;margin-top:8px;font-weight:650}
+.ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:8px}.ov .c{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);border-top:4px solid var(--accent)}.ov .c:nth-child(2){border-color:var(--accent2)}.ov .c:nth-child(3){border-color:var(--teal)}.ov .c h3{font-size:16px;margin-bottom:7px}.ov .c p{font-size:13px;color:var(--muted)}.ov .c .k{font-size:11.5px;color:var(--accent);font-weight:750;margin-bottom:5px}
+.tool{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:24px;margin-bottom:18px;overflow:hidden}.tool-tip{display:flex;gap:10px;align-items:flex-start;background:#f0f5ff;border-left:4px solid var(--accent);border-radius:8px;padding:11px 14px;font-size:13px;color:var(--ink2);margin-bottom:18px}.tool-tip .ic{flex:0 0 auto;font-size:16px}.tool-tip b{color:var(--accent)}.note{font-size:12.5px;color:var(--muted);background:#f8f9fc;border:1px solid var(--line);border-radius:9px;padding:10px 12px;margin-top:14px}.warn{background:#fff7e9;border-color:#f1d9a7;color:#805b16}.good{background:#effaf4;border-color:#c9ead5;color:#21633c}.muted{color:var(--muted)}.small{font-size:12px}.strong{font-weight:800;color:var(--accent)}
+.btn,.small-btn{border:0;border-radius:9px;padding:9px 14px;background:var(--accent);color:#fff;font-size:13px;font-weight:700;transition:.18s}.btn:hover,.small-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}.btn.secondary,.small-btn.secondary{background:#edf2ff;color:var(--accent);border:1px solid #d5e0ff}.btn.ghost{background:#fff;color:var(--ink2);border:1px solid var(--line)}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}.choice-row{display:flex;gap:8px;flex-wrap:wrap}.choice{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;padding:8px 11px;font-size:12.5px;font-weight:650}.choice:hover{border-color:var(--accent)}.choice.correct{border-color:var(--green);background:#eafaf0;color:#176b3a}.choice.incorrect{border-color:var(--red);background:#fdeeed;color:#a3281f}.feedback{min-height:22px;font-size:12.5px;color:var(--muted);margin-top:8px}.reveal{display:none;margin-top:12px;padding:12px;background:#f5f8ff;border-radius:9px;font-size:13px;color:var(--ink2)}.reveal.show{display:block;animation:fade .25s}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.panel{border:1px solid var(--line);border-radius:13px;padding:16px;background:linear-gradient(160deg,#fff,#f8faff)}.panel h3{font-size:15px;margin-bottom:7px}.panel p{font-size:13px;color:var(--muted)}.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}.stat{background:#f7f9fd;border:1px solid var(--line);border-radius:11px;padding:13px}.stat .v{font-size:25px;font-weight:850;color:var(--accent);line-height:1.2}.stat .l{font-size:11.5px;color:var(--muted);margin-top:5px}.range-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;margin:12px 0}.range-row label{font-size:13px;font-weight:650}.range-row output{font-size:13px;color:var(--accent);font-weight:800;min-width:60px;text-align:right}.range-row input{grid-column:1/-1;width:100%;accent-color:var(--accent)}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:15px}.tab{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:10px;padding:9px 13px;font-size:13px;font-weight:700}.tab.active{border-color:var(--accent);background:#eaf0ff;color:var(--accent)}.tab-panel{display:none}.tab-panel.active{display:block;animation:fade .2s}.flow{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;margin:14px 0}.flow span{padding:8px 11px;border-radius:9px;background:#eef3ff;color:var(--ink2);font-size:12.5px;font-weight:700;border:1px solid #dbe5fb}.flow b{color:var(--accent);font-size:17px}.table-wrap{overflow-x:auto}.data-table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:540px}.data-table th,.data-table td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right}.data-table th:first-child,.data-table td:first-child{text-align:left}.data-table th{background:#f3f6fc;color:var(--ink2);font-weight:750}.data-table tr.highlight{background:#fff7e9}.bar-list{display:grid;gap:9px;margin-top:12px}.bar-row{display:grid;grid-template-columns:minmax(105px,1.1fr) 3fr 45px;gap:9px;align-items:center;font-size:12px}.bar-track{height:11px;background:#edf1f8;border-radius:20px;overflow:hidden}.bar-fill{height:100%;background:linear-gradient(90deg,#2f5fd0,#7b9de9);border-radius:20px}.bar-row .val{text-align:right;font-weight:800;color:var(--ink2)}
+/* tool 1 */.method-chain{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.chain-step{background:#f5f8ff;border:1px solid #dfe7f7;border-radius:12px;padding:14px;text-align:center}.chain-step .no{font-size:11px;color:var(--accent);font-weight:800}.chain-step b{display:block;font-size:14px;margin:3px 0}.chain-step span{font-size:11.5px;color:var(--muted)}.hypothesis{margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:16px}.hypothesis .statement{font-weight:750;font-size:14px;margin-bottom:11px}
+/* tool 2 */.billiards-stage{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.score-card{background:#f8faff;border:1px solid var(--line);border-radius:12px;padding:15px}.score-card .big{font-size:30px;font-weight:850;color:var(--accent)}.score-card .caption{font-size:12px;color:var(--muted)}.mini-bars{display:flex;align-items:end;gap:4px;height:92px;margin-top:12px;border-bottom:1px solid #ccd5e5;padding:0 2px}.mini-bars span{flex:1;min-width:3px;background:#9bb3eb;border-radius:4px 4px 0 0}.mini-bars span.winner{background:var(--accent2)}
+/* tool 3 */.equilibrium-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.eq-card{border:1px solid var(--line);border-radius:13px;padding:16px}.eq-card .symbol{font-size:24px;font-weight:850;color:var(--accent)}.eq-card p{font-size:12.5px;color:var(--muted);margin:5px 0 10px}
+/* tool 4 */.reality-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:9px}.reality-item{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px;text-align:left;color:var(--ink);font-size:13px;font-weight:700}.reality-item:hover{border-color:var(--accent);background:#f8faff}.reality-item small{display:block;font-size:11px;font-weight:400;color:var(--muted);margin-top:4px}.reality-item.done{border-color:var(--green);background:#effaf4}
+/* tool 5 */.gdp-cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:10px}.gdp-case{border:1px solid var(--line);border-radius:11px;padding:13px;background:#fff}.gdp-case h4{font-size:13px;margin-bottom:7px}.gdp-case p{font-size:11.5px;color:var(--muted);margin-bottom:9px}
+/* tool 6 */.account-visual{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}.account-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fbfcff}.account-card .num{font-size:27px;font-weight:850;color:var(--accent)}.account-card .label{font-size:12px;font-weight:750}.account-card p{font-size:11.5px;color:var(--muted);margin-top:5px}
+/* tool 7 */.data-case{border:1px solid var(--line);border-radius:12px;padding:16px}.data-equation{font-family:ui-monospace,Consolas,monospace;font-size:13px;background:#f7f9fd;border-radius:8px;padding:10px;margin:10px 0;color:var(--ink2)}
+/* tool 8 */.capacity-visual{display:grid;grid-template-columns:1fr 1fr;gap:15px;align-items:center}.capacity-bar{height:28px;border-radius:20px;background:#edf1f8;overflow:hidden;display:flex}.capacity-used{background:linear-gradient(90deg,#2f5fd0,#6e90df);height:100%;transition:width .2s}.capacity-idle{background:repeating-linear-gradient(135deg,#f2dcae,#f2dcae 6px,#faedcf 6px,#faedcf 12px);height:100%;flex:1}.svgbox{background:#fafbfe;border:1px solid var(--line);border-radius:12px;padding:8px}.svgbox svg{width:100%;height:auto;display:block}
+/* tool 9 */.say-card{border-radius:12px;padding:16px;border:1px solid var(--line)}.say-card h3{font-size:15px}.say-card .assumption{display:inline-block;border-radius:20px;background:#eef3ff;color:var(--accent);font-size:11px;padding:3px 9px;margin:7px 0}.say-card p{font-size:12.5px;color:var(--muted)}
+/* tool 10 */.growth-box{border:1px solid var(--line);border-radius:13px;padding:16px;background:#fbfcff}.formula{font-family:Georgia,serif;font-size:20px;color:var(--accent);font-weight:700;margin:7px 0}.growth-svg{width:100%;height:auto;display:block}
+/* tool 11 */.contrib{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.contrib .metric{border-radius:11px;padding:14px;background:#f6f8fc;border:1px solid var(--line)}.contrib .metric b{display:block;font-size:23px;color:var(--accent)}.contrib .metric span{font-size:11.5px;color:var(--muted)}
+/* tool 12 */.timeline{display:grid;grid-template-columns:1fr 1fr;gap:12px}.time-card{border:1px solid var(--line);border-radius:12px;padding:15px}.time-card .year{font-size:12px;color:var(--accent);font-weight:800}.time-card h3{font-size:14px;margin:4px 0}.time-card p{font-size:12px;color:var(--muted)}
+/* questions/reflection */.question-box{background:linear-gradient(145deg,#1c2e58,#315aa7);color:#fff;border-radius:14px;padding:22px}.question-box .qno{font-size:12px;color:#ffd98a;font-weight:750}.question-box .qtext{font-size:18px;font-weight:750;line-height:1.5;margin:9px 0}.question-box .hint{font-size:13px;color:rgba(255,255,255,.82);border-top:1px solid rgba(255,255,255,.2);padding-top:11px}.question-box .btn{background:#ffd98a;color:#24365e}.reflect-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.reflect-grid label{display:block;font-size:12px;font-weight:750;margin-bottom:6px}.reflect-grid textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;resize:vertical;color:var(--ink)}.output{white-space:pre-wrap;background:#f7f9fd;border:1px solid var(--line);border-radius:10px;padding:13px;margin-top:12px;font-size:13px;display:none}.output.show{display:block}
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.guide-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fff}.guide-card h3{font-size:14px;margin-bottom:7px}.guide-card p,.guide-card li{font-size:12px;color:var(--muted)}.guide-card ul{padding-left:18px}.guide-card li+li{margin-top:4px}footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 42px}#backTop{position:fixed;right:20px;bottom:22px;z-index:60;width:44px;height:44px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:20px;box-shadow:var(--shadow2);display:none}#backTop.show{display:block;animation:fade .2s}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){.grid3,.account-visual,.reflect-grid{grid-template-columns:1fr 1fr}.method-chain{grid-template-columns:repeat(2,1fr)}.capacity-visual{grid-template-columns:1fr}.guide-grid{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{padding:0 14px}.hero{padding:42px 0 68px}.hero .sub{font-size:14px}.tool{padding:17px}.grid2,.grid3,.billiards-stage,.equilibrium-pair,.account-visual,.timeline,.reflect-grid,.contrib{grid-template-columns:1fr}.sec-head{gap:10px}.sec-num{width:40px;height:40px;font-size:16px}.bar-row{grid-template-columns:100px 1fr 40px}.nav .wrap{padding-left:14px;padding-right:14px}.question-box .qtext{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<style>
+/* ===== 全站统一顶栏（由 build_chapters.py 注入，不改动原有工具样式） ===== */
+.site-topbar{background:#0f1d3d;color:#fff;position:relative;z-index:60;border-bottom:3px solid #e8663c}
+.site-topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.site-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.site-logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#e8663c,#c8912a);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:0 0 auto;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.site-brand-txt{display:flex;flex-direction:column;line-height:1.25}
+.site-brand-txt b{font-size:14px;letter-spacing:.3px}
+.site-brand-txt small{font-size:11px;color:#9fb3d9}
+.site-topnav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.site-topnav a{font-size:12.5px;color:#d4e0f7;text-decoration:none;padding:6px 10px;border-radius:7px;transition:.18s;white-space:nowrap}
+.site-topnav a:hover{background:rgba(255,255,255,.13);color:#fff}
+.site-sep{width:1px;height:18px;background:rgba(255,255,255,.22);margin:0 4px}
+.site-lecture{font-size:12px;color:#ffd98a;font-weight:700;padding:5px 9px;background:rgba(255,217,138,.12);border-radius:7px;white-space:nowrap}
+.site-topnav a.disabled{opacity:.32;pointer-events:none}
+@media(max-width:680px){.site-brand-txt b{font-size:12.5px}.site-topnav{gap:3px}.site-topnav a{font-size:11.5px;padding:5px 7px}.site-sep{display:none}}
+</style>
+
+<style>:focus-visible{outline:3px solid #ce6816!important;outline-offset:3px}
+html{scroll-padding-top:74px;overflow-wrap:anywhere}
+section[id]{scroll-margin-top:6px}
+.site-topbar .wrap{padding-block:12px}
+.site-topnav a{font-size:14px}
+.site-topnav a:last-child{background:#ffffff20}
+#practice .tool{line-height:1.85}
+#practice p{margin:.8em 0}
+#practice h3{font-size:19px;color:#173663}
+.labColumns{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.labBox{background:#edf5f7;border-radius:14px;padding:20px;min-width:0}
+.labBox label{display:block;font-weight:bold}
+.labBox output{float:right;color:#075b58}
+.labBox input{width:100%;margin:13px 0 20px;accent-color:#096965}
+#outCase{font-size:32px;color:#075b58}
+.caseQ{border-top:1px solid #cbd6e1;padding:14px 0}
+.caseQ button,#labResetAll,#lessonDone,#saveNotes,#copyReflection,.endLinks a{font:inherit;font-weight:600;font-size:14px;border:1px solid #c1d0de;background:#fff;color:#163964;padding:9px 14px;border-radius:9px;cursor:pointer;margin:4px 5px 4px 0;white-space:normal}
+.caseQ button[aria-pressed=true],#lessonDone,.endLinks a:last-child{background:#105451;color:white}
+.answerCase,#copyMsg,#lessonMsg{color:#095956}
+#practice summary{cursor:pointer;font-weight:bold;color:#135998}
+.endLinks{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-block:26px}
+.endLinks a{text-decoration:none}
+#copyMsg{display:block;flex-basis:100%}
+#reflectionOutput{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:740px){.labColumns{grid-template-columns:1fr}.site-topnav a{padding:6px 5px;font-size:13px}.site-topnav{gap:5px}.site-topbar .wrap{gap:6px}.site-sep{display:none}.site-brand-txt small{display:none}.tool,.panel,.sec-head>div{min-width:0}.nav .wrap{scrollbar-width:thin}}
+@media print{.endLinks,#labResetAll,#copyReflection,#saveNotes,.site-topbar,nav.nav{display:none}}
+.boundaryQ{border-left:3px solid #0e776e;padding:12px 15px;margin-bottom:16px;background:#eef7f6;color:#154c50;font-size:15px;line-height:1.8}
+.boundaryQ summary{font-weight:650;cursor:pointer}
+.boundaryQ p{margin-top:8px}
+.evidence-card:not([data-window]){cursor:default}
+.caseExpand{cursor:pointer;min-width:0}
+.caseExpand:hover{box-shadow:inset 0 0 0 2px #25847b}
+.caseExpand .moreCase[hidden]{display:none!important}
+.caseExpand[aria-expanded=true]{height:auto;max-height:none}
+.caseToggle{font-size:13px;display:block;width:fit-content;margin:8px 0 4px;padding:3px 9px;color:#14544e;background:#e3f1ef;border-radius:6px;line-height:1.55}
+.moreCase{font-weight:400;line-height:1.85;font-size:15px;margin-top:8px}
+.road-step.caseExpand{flex-wrap:wrap}.road-step.caseExpand>div:nth-child(2){flex:1;min-width:120px}
+.steril-card .chain>div{margin:12px 0}
+@media print{.caseExpand .moreCase[hidden]{display:block!important}.caseToggle{display:none}}
+.quickCheck{background:#155951;border:none;border-radius:6px;color:white;font:inherit;margin-top:10px;cursor:pointer;padding:6px 13px}
+</style></head>
+<body>
+
+<div class="site-topbar" role="region" aria-label="全站导航">
+  <div class="wrap">
+    <a class="site-brand" href="../index.html" title="返回课程首页">
+      <span class="site-logo">宏</span>
+      <span class="site-brand-txt"><b>宏观经济学：中国视角</b><small>西藏大学 · 庞洪伟教授</small></span>
+    </a>
+    <nav class="site-topnav" aria-label="站点导航">
+      <a href="../index.html">课程首页</a>
+      <a href="../index.html#course-map">课程地图</a>
+      <span class="site-sep"></span>
+      <a class="site-prev" href="lecture-01.html">← 上一讲</a>
+      <span class="site-lecture">第 2 / 15 讲</span>
+      <a class="site-next" href="lecture-03.html">下一讲 →</a>
+    <a href="#practice">课后练习</a></nav>
+  </div>
+</div>
+
+<header class="hero"><div class="wrap">
+  <span class="badge">宏观经济学：中国视角 · 第2讲</span>
+  <h1>经济学的方法、数据与中国经济供给面<br><span class="hl">互动教学工具箱</span></h1>
+  <p class="sub">从“经济学凭什么成为科学”出发，理解经济数据如何被定义和检验，再用供给面框架分析中国经济增长。通过实验、辨析、模拟和讨论，把结论变成可检验的判断。</p>
+  <div class="meta"><span>🧭 <b>三大教学板块</b></span><span>🎮 <b>12个互动工具</b></span><span>📊 <b>历史数据口径提示</b></span><span>✍️ <b>课堂反思与抽题</b></span></div>
+</div></header>
+<nav class="nav" aria-label="页面导航"><div class="wrap">
+<a href="#overview"><span class="n">◎</span>总览</a><a href="#t1"><span class="n">1</span>科学方法</a><a href="#t2"><span class="n">2</span>台球赌局</a><a href="#t3"><span class="n">3</span>理性人与均衡</a><a href="#t4"><span class="n">4</span>想象现实</a><a href="#t5"><span class="n">5</span>GDP边界</a><a href="#t6"><span class="n">6</span>三种核算</a><a href="#t7"><span class="n">7</span>数据侦探</a><a href="#t8"><span class="n">8</span>供需与产能</a><a href="#t9"><span class="n">9</span>萨伊与凯恩斯</a><a href="#t10"><span class="n">10</span>增长实验</a><a href="#t11"><span class="n">11</span>增长计量</a><a href="#t12"><span class="n">12</span>人口与刘易斯</a><a href="#questions">讨论题</a><a href="#reflection">课堂反思</a><a href="#practice">课后练习</a><a href="#guide">教师指南</a>
+</div></nav>
+
+<section id="overview"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">◎</div><div><h2>本讲定位与互动工具总览</h2><p>三个板块形成一条教学链：方法论提供判断标准，数据分析提供事实基础，供给面分析提供解释框架。</p><span class="tag">教学主线：提出问题 → 检验理论 → 读懂数据 → 分析增长</span></div></div>
+ <div class="ov">
+  <div class="c"><div class="k">第一部分 · 方法论</div><h3>经济学如何成为一门科学</h3><p>从科学方法、证伪与预测力，进入理性人假设、竞争筛选、均衡和工具性假设。</p></div>
+  <div class="c"><div class="k">第二部分 · 数据</div><h3>如何理解经济数据</h3><p>从想象现实到GDP边界，从生产、收入和支出三种核算到数据质量与交叉验证。</p></div>
+  <div class="c"><div class="k">第三部分 · 供给面</div><h3>中国经济增长的源泉</h3><p>从生产能力、资本边际回报递减和技术进步，到增长计量、人口结构与刘易斯拐点。</p></div>
+ </div>
+ <div class="note"><b>材料使用说明：</b>本工具箱同时依据第2讲PPT和配套讲义制作。PPT主要呈现GDP核算、数据质量和供给面增长图表；科学方法、台球赌局、想象现实、生产可能性边界、萨伊定律与凯恩斯、刘易斯拐点等内容主要来自讲义的扩展讲授。教师可用工具箱补足口头讲解，但不要误认为每个模块都对应独立PPT页。</div>
+ <div class="note warn"><b>数据口径提醒：</b>课件图表涉及2015年、2018年及更早时期的历史数据，讲义中也有其他时期的估算。工具箱均标明相应年份或“课堂示意”，不应将历史数字作为当前经济数据引用。</div>
+</div></section>
+
+<section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>科学方法检验台 · 一个理论怎样才算科学？</h2><p>对应讲义第一部分：现象、规律、预测、检验与修正。</p><span class="tag">课堂用法：先判断，再讨论什么证据能推翻它</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>经济学理论不因“听起来合理”就成为科学。关键是它能否提出清晰、可观察、可能被事实推翻的预测。</div></div>
+ <div class="method-chain"><div class="chain-step"><span class="no">STEP 01</span><b>观察现象</b><span>现实中发生了什么？</span></div><div class="chain-step"><span class="no">STEP 02</span><b>提出规律</b><span>哪些变量存在关系？</span></div><div class="chain-step"><span class="no">STEP 03</span><b>推出预测</b><span>如果理论成立，会看到什么？</span></div><div class="chain-step"><span class="no">STEP 04</span><b>检验修正</b><span>事实不支持时如何处理？</span></div></div>
+ <div class="hypothesis"><div class="statement">判断下面的说法是否具有可检验性：</div><p style="font-size:13px;color:var(--ink2);margin-bottom:10px">“只要经济增长放缓，政府采取某种措施后，经济最终总会好转。”</p><div class="choice-row"><button class="choice" type="button" data-science="testable">具有明确可检验性</button><button class="choice" type="button" data-science="vague">表述过于宽泛，难以证伪</button></div><div class="feedback" id="scienceFeedback" aria-live="polite"></div>
+ <div class="reveal" id="scienceReveal">要让它可检验，至少要明确：采取什么措施、在什么时间范围内、观察哪些指标、与什么反事实情形比较。比如“在其他条件相近时，降低融资成本会提高部分受融资约束企业的投资概率”，就可以设计数据和识别策略进行检验。</div></div>
+ <div class="note">海王星发现的教学链条：长期观测 → 总结轨道规律 → 建立理论解释 → 根据理论预测新行星位置 → 观测验证。科学的关键不是数据多，而是规律可检验、预测可被事实挑战。</div>
+</div></div></section>
+
+<section id="t2"><div class="wrap"><div class="sec-head"><div class="sec-num">2</div><div><h2>台球赌局模拟器 · 个体难预测，群体为何可能呈现规律？</h2><p>对应讲义的台球赌局、竞争筛选与理性人假设。</p><span class="tag">互动实验：改变竞争人数，观察胜出者成绩</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>单个球手的成绩受技术、状态和临场选择影响，难以准确预测。讲义通过“竞争筛选”说明：群体竞争可能让表现更好的行为方式留下来。</div></div>
+ <div class="range-row"><label for="players">参与竞争的球手人数</label><output id="playersOut">20人</output><input id="players" type="range" min="1" max="50" step="1" value="20"></div>
+ <div class="choice-row"><button class="btn" type="button" id="runBilliards">重新模拟20轮</button><button class="btn secondary" type="button" id="presetSmall">5人</button><button class="btn secondary" type="button" id="presetLarge">50人</button></div>
+ <div class="billiards-stage"><div class="score-card"><div class="caption">单个球手 · 每轮随机发挥</div><div class="big" id="soloAvg">—</div><div class="caption">20轮平均成绩（分）</div><div class="mini-bars" id="soloBars" aria-label="单个球手20轮成绩分布"></div><div class="small muted" id="soloRange">成绩区间：—</div></div><div class="score-card"><div class="caption">竞争群体 · 每轮选出最高成绩</div><div class="big" id="winnerAvg">—</div><div class="caption">20轮胜出者平均成绩（分）</div><div class="mini-bars" id="winnerBars" aria-label="竞争群体20轮胜出成绩"></div><div class="small muted" id="winnerRange">胜出成绩区间：—</div></div></div>
+ <div class="note good" id="billiardsTakeaway" aria-live="polite">点击“重新模拟”，观察竞争人数增加时，群体中胜出者的成绩是否更接近147分。</div>
+ <div class="note warn"><b>模型边界：</b>这是帮助理解“竞争筛选”的课堂玩具模型：成绩在60—147分之间随机抽取，群体选择当轮最高成绩。它不是对真实市场的实证检验，也不能证明所有市场都会自动达到最优。现实中还存在信息不完全、市场势力、制度约束和外部性。</div>
+</div></div></section>
+
+<section id="t3"><div class="wrap"><div class="sec-head"><div class="sec-num">3</div><div><h2>理性人与均衡拼图 · 假设不必真实到每个人</h2><p>对应讲义：理性人、工具性假设、一般均衡的两个条件。</p><span class="tag">核心辨析：个体最优化 ≠ 自动实现整体均衡</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>理性人不是说现实中每个人都拿着计算器精确计算，而是一种模型化处理。讲义借助弗里德曼的工具性假设强调理论的解释力和预测力。</div></div>
+ <div class="equilibrium-pair"><div class="eq-card"><div class="symbol">① 个体最优化</div><h3>每个主体在约束下选择</h3><p>消费者追求效用最大化，企业追求利润最大化。模型把复杂选择压缩成可分析的决策规则。</p><button class="btn secondary" type="button" data-eq="individual" aria-expanded="false">展开例子</button><div class="reveal" id="eqIndividual">一个家庭在收入、价格和偏好约束下安排消费；一家企业在成本、技术和市场需求约束下决定产量。模型不要求每个人真的写出优化方程，而是用这一假设推导可检验的行为含义。</div></div>
+ <div class="eq-card"><div class="symbol">② 行为相容</div><h3>不同主体的选择能够彼此协调</h3><p>市场出清是典型条件：在均衡价格下，计划购买量与计划销售量相容。</p><button class="btn secondary" type="button" data-eq="compat" aria-expanded="false">展开例子</button><div class="reveal" id="eqCompat">如果消费者想买的数量大于企业愿意卖的数量，市场存在超额需求，价格或数量会发生调整。均衡要求各主体的计划相互兼容，而不仅是每个人单独“觉得自己最优”。</div></div></div>
+ <div class="hypothesis"><b style="font-size:14px">快速判断：下面哪一项单独就足以证明市场已经达到一般均衡？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-eqquiz="opt">每个消费者都在做最优选择</button><button class="choice" type="button" data-eqquiz="clear">供求计划相互兼容，市场出清</button><button class="choice" type="button" data-eqquiz="both">个体最优化与行为相容同时成立</button></div><div class="feedback" id="eqQuizFeedback" aria-live="polite"></div></div>
+ <div class="note">理论提示：这是一般均衡框架中的典型条件，不代表现实市场总能达到均衡，也不意味着均衡一定公平或社会福利最大。不同模型对竞争、信息、市场完备性等条件有不同要求。</div>
+</div></div></section>
+
+<section id="t4"><div class="wrap"><div class="sec-head"><div class="sec-num">4</div><div><h2>想象现实识别器 · 人造的概念，为什么会产生真实影响？</h2><p>对应讲义：共同想象、社会事实与经济数据的特殊性。</p><span class="tag">课堂用法：点击卡片，区分物理事实与制度性社会事实</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>货币、企业、国家和GDP都离不开共同规则与社会认可，但“由人建构”不等于“虚假”。它们会通过制度和行为真实地影响生活。</div></div>
+ <div class="reality-grid" id="realityGrid">
+  <button class="reality-item" type="button" data-reality="physical" data-explain="河流的物理存在不依赖人们是否相信它。它属于客观自然现实。">河流<small>自然物理存在</small></button>
+  <button class="reality-item" type="button" data-reality="social" data-explain="人民币的购买力依赖货币制度、法律和社会信任，但它能真实地约束交易和生活。">人民币<small>货币制度与共同信任</small></button>
+  <button class="reality-item" type="button" data-reality="social" data-explain="企业依赖法律、产权、契约和组织规则而存在；它不是一块自然岩石，却能真实地组织生产。">企业<small>制度与组织关系</small></button>
+  <button class="reality-item" type="button" data-reality="social" data-explain="GDP是按照统一核算规则对一定时期生产活动进行的数量刻画。定义由制度约定，但测量必须受真实生产活动和数据约束。">GDP<small>社会核算概念</small></button>
+  <button class="reality-item" type="button" data-reality="physical" data-explain="树木的生长是物理、生物过程，不因人们对它的命名或制度认定而改变。">树木<small>自然生物存在</small></button>
+  <button class="reality-item" type="button" data-reality="social" data-explain="所有权是一种制度关系。同一瓶水，付款、赠与或盗窃会产生不同的权利与行为后果。">所有权<small>法律与制度关系</small></button>
+ </div><div class="feedback" id="realityFeedback" aria-live="polite">点击任意卡片，查看它为什么属于这一类现实。</div>
+ <div class="note warn"><b>重要边界：</b>GDP概念具有制度约定性，不意味着GDP可以任意编造。核算规则、统计调查、行政记录和实际生产活动共同约束其测量结果。</div>
+</div></div></section>
+
+<section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>GDP边界审判 · 什么活动会进入GDP？</h2><p>对应PPT第3—7页及讲义GDP定义、“吃烂苹果”讨论。</p><span class="tag">互动判断：当期生产、最终产品与避免重复计算</span></div></div>
+<div class="tool"><details class="boundaryQ"><summary>辨析　二手房交易与经纪服务应怎样分开核算？</summary><p>房屋原有价值不重复计入本期产出，本期提供的中介服务另计。新建住宅属于资本形成，自有住房还涉及住房服务产出的估算。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>GDP不是把所有交易金额简单相加。判断关键是：是否发生了当期生产活动，是否属于最终产品或服务，是否已经通过中间投入或增加值核算。</div></div>
+ <div class="gdp-cases" id="gdpCases"></div>
+ <div class="stat-grid"><div class="stat"><div class="v" id="gdpCorrect">0</div><div class="l">正确判断</div></div><div class="stat"><div class="v" id="gdpDone">0/8</div><div class="l">已完成案例</div></div><div class="stat"><div class="v" id="gdpPercent">0%</div><div class="l">当前正确率</div></div></div>
+ <div class="choice-row" style="margin-top:13px"><button class="btn secondary" type="button" id="resetGDP">重置全部案例</button></div>
+ <div class="note">GDP的规范定义：按市场价格计算，一个国家（或地区）所有常住单位在一定时期内生产活动的最终成果。官方核算定义以国家统计局国民经济核算规则为准。讲义用“降低资源稀缺性的生产活动”帮助理解GDP的经济含义，这是解释性表述，不应替代正式统计定义。家庭无偿服务通常不纳入核心GDP边界，但其社会价值并不因此消失。</div>
+</div></div></section>
+
+<section id="t6"><div class="wrap"><div class="sec-head"><div class="sec-num">6</div><div><h2>GDP三种核算镜像 · 同一经济循环的三本账</h2><p>对应PPT第8—15页：生产、收入分配、消费与投资。</p><span class="tag">互动目标：理解三种方法为什么理论上相等</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>生产创造增加值，增加值形成各类收入，收入通过消费、投资、政府支出和净出口转化为最终需求。三种核算方法是从同一循环的不同环节观察GDP。</div></div>
+ <div class="grid2"><div class="panel"><h3>国民财富：存量（Stock）</h3><p>一个时点拥有的资产、资源和能够支持未来生产的能力。定义边界较复杂，统计和估值也更困难。</p></div><div class="panel"><h3>GDP：流量（Flow）</h3><p>一定时期内新生产的最终产品和服务价值。概念和核算边界相对清晰，是观察经济活动规模的重要指标。</p></div></div><div class="flow"><span>生产</span><b>→</b><span>收入分配</span><b>→</b><span>支出形成需求</span><b>→</b><span>新一轮生产</span></div>
+ <div class="tabs" role="tablist" aria-label="GDP核算视角"><button class="tab active" type="button" data-account="production" aria-selected="true">生产法</button><button class="tab" type="button" data-account="expenditure" aria-selected="false">支出法</button><button class="tab" type="button" data-account="income" aria-selected="false">收入法</button></div>
+ <div class="account-visual">
+  <div class="account-card"><div class="label" id="accountTitle">生产法：看增加值</div><div class="num" id="accountTotal">60</div><p id="accountFormula">总产出100 − 中间投入40 = 增加值60</p></div>
+  <div class="account-card"><div class="label">同一经济体GDP</div><div class="num">60</div><p>课堂示意经济：三种方法理论上核算的是同一时期的同一份生产成果。</p></div>
+  <div class="account-card"><div class="label">核算提醒</div><div class="num" style="color:var(--teal)">=</div><p id="accountInsight">中间投入不能重复计入最终产出；各产业增加值加总形成GDP。</p></div>
+ </div>
+ <div class="note" id="accountDetail">生产法：总产出100 − 中间投入40 = 增加值60。</div>
+ <div class="note"><b>课堂示意数据：</b>支出法：居民最终消费60；收入法：劳动者报酬30 + 生产税净额5 + 固定资产折旧5 + 营业盈余20 = 60。为展示三种核算关系，假设这是一个没有政府消费、投资和净出口的简化经济体。</div>
+ <h3 style="font-size:15px;margin-top:20px">课件历史结构图 · 不同年份、不同核算角度</h3>
+ <div class="tabs" role="tablist" aria-label="历史GDP结构"><button class="tab active" type="button" data-structure="prod2018">2018年生产法</button><button class="tab" type="button" data-structure="exp2018">2018年支出法</button><button class="tab" type="button" data-structure="income2015">2015年收入法</button></div>
+ <div id="structureTitle" class="small strong">2018年生产法GDP构成（课件图示，约数）</div><div class="bar-list" id="structureBars"></div>
+ <div class="note">结构图数据来自PPT图示（来源标注为Wind），为历史年度且存在四舍五入。2018年生产法、2018年支出法和2015年收入法并非同一年数据，不可直接横向相加或作同期比较。</div>
+</div></div></section>
+
+<section id="t7"><div class="wrap"><div class="sec-head"><div class="sec-num">7</div><div><h2>数据质量侦探 · 有水分的数据还能不能用？</h2><p>对应PPT第16—19页：统计质量、1998年“保八”、克强指数与贸易镜像数据。</p><span class="tag">互动目标：区分水平误差、趋势误差与局部异常</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>数据有误差，不等于所有数据都没有信息。先判断误差的性质，再决定能否分析水平、增速或趋势；任何单一交叉指标都不能代替完整证据链。</div></div>
+ <div class="tabs"><button class="tab active" type="button" data-datacase="system">稳定比例误差</button><button class="tab" type="button" data-datacase="local">局部异常与交叉验证</button><button class="tab" type="button" data-datacase="triangulate">多源数据三角验证</button></div>
+ <div class="tab-panel active" id="data-system"><div class="data-case"><h3>假设统计口径连续两年都高估5%</h3><p class="muted small">如果误差是稳定的比例误差，水平会偏高，但同比增速可能仍然保持。</p><div class="data-equation">真实产出：100 → 110（增长10%）<br>统计值：105 → 115.5（增长仍为10%）</div><div class="stat-grid"><div class="stat"><div class="v">10%</div><div class="l">真实增速</div></div><div class="stat"><div class="v">10%</div><div class="l">稳定比例误差下的统计增速</div></div></div><div class="note good">结论：在“连续、同比例、稳定”的特定假设下，增速信息可能保留。若误差随年份变化、存在局部高报或统计口径调整，增速也会被扭曲。</div></div></div>
+ <div class="tab-panel" id="data-local"><div class="data-case"><h3>2012—2015年大陆与香港贸易镜像数据出现异常差异</h3><p class="muted">讲义将其作为出口高报及人民币升值预期背景下外汇流动的历史分析线索。</p><div class="flow"><span>大陆海关出口记录</span><b>≠</b><span>香港对应进口记录</span></div><p style="font-size:13px;margin-top:8px">当两个贸易伙伴对同一贸易流的统计差异持续扩大，应进一步检查统计口径、转口贸易、计价方式、时间差和申报行为。</p><div class="choice-row" style="margin-top:12px"><button class="choice" type="button" data-local="prove">差异本身足以证明造假</button><button class="choice" type="button" data-local="signal">差异是异常信号，需要进一步核验</button></div><div class="feedback" id="localFeedback" aria-live="polite"></div></div></div>
+ <div class="tab-panel" id="data-triangulate"><div class="data-case"><h3>交叉验证：不要让一个指标独自讲完整个故事</h3><div class="grid3"><div class="panel"><h3>官方核算数据</h3><p>GDP、工业增加值、居民收入、消费和投资等，提供统一核算框架。</p></div><div class="panel"><h3>高频运行指标</h3><p>用电量、铁路货运量、港口吞吐、企业调查和PMI等，观察局部经济活动。</p></div><div class="panel"><h3>外部镜像数据</h3><p>贸易伙伴数据、国际收支、企业财报和行业数据，检查异常与口径差异。</p></div></div><div class="note">克强指数常被用于观察用电量、铁路货运量等实体活动指标，但它不是GDP的替代品。指标覆盖范围、行业结构和统计方法不同，必须结合使用。</div></div></div>
+</div></div></section>
+
+<section id="t8"><div class="wrap"><div class="sec-head"><div class="sec-num">8</div><div><h2>供给能力与有效需求 · D、Y、Y*怎样区分？</h2><p>对应讲义第三部分：供给面、需求面、生产可能性边界与潜在产出。</p><span class="tag">互动模拟：需求不足时，实际产出可能低于生产能力</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>供给面回答“经济有能力生产多少”，需求面回答“生产出来的东西能否形成足够购买”。区分潜在产出与实际产出，是理解需求不足的关键。</div></div>
+ <div class="range-row"><label for="demand">有效需求（以潜在产出为100的指数）</label><output id="demandOut">70</output><input id="demand" type="range" min="30" max="100" step="1" value="70"></div>
+ <div class="capacity-visual"><div><div class="small muted">产能利用示意</div><div class="capacity-bar"><div class="capacity-used" id="capacityUsed" style="width:70%"></div><div class="capacity-idle" id="capacityIdle"></div></div><div class="small muted" style="margin-top:6px">已实现产出 <b id="actualY">70</b> / 潜在产出 <b>100</b></div><div class="stat-grid"><div class="stat"><div class="v" id="gapY">30</div><div class="l">未利用产能空间</div></div><div class="stat"><div class="v" id="utilY">70%</div><div class="l">示意产能利用率</div></div></div></div>
+ <div class="panel"><div class="formula">D = Y ≤ Y*</div><p>在这个简化的需求约束情形中，商品市场实现均衡，实际产出Y由有效需求D支撑，但不超过潜在产出Y*。</p><div class="note" id="demandInterpret">当前：D=Y=70，低于Y*=100，经济存在闲置产能。</div></div></div>
+ <div class="svgbox" style="margin-top:16px"><svg viewBox="0 0 620 260" role="img" aria-label="生产可能性边界示意图，边界上代表资源充分利用，边界内代表资源未充分利用"><line x1="68" y1="214" x2="560" y2="214" stroke="#9aa8bf" stroke-width="2"/><line x1="68" y1="214" x2="68" y2="26" stroke="#9aa8bf" stroke-width="2"/><path d="M70 40 C150 65 220 105 300 145 C390 185 475 204 545 211" fill="none" stroke="#2f5fd0" stroke-width="4"/><path d="M70 214 L545 211" stroke="#cbd5e6" stroke-width="1" stroke-dasharray="4 5"/><circle id="ppfPoint" cx="330" cy="165" r="7" fill="#e8663c" stroke="#fff" stroke-width="3"/><text x="310" y="18" font-size="13" fill="#33436a" text-anchor="middle">生产可能性边界（PPF）</text><text x="545" y="235" font-size="12" fill="#6b7894" text-anchor="end">产品X</text><text x="22" y="28" font-size="12" fill="#6b7894">产品Y</text><text x="350" y="164" font-size="12" fill="#c65a36" id="ppfLabel">边界内：产能未充分利用</text></svg></div>
+ <div class="note warn"><b>模型边界：</b>这里将D理解为能够实现的实际需求水平，并假设短期价格调整有限。若计划需求超过潜在产出，现实中还会出现价格上涨、进口增加或产能扩张等调整，不能简单把实际产出无限推高到Y*以上。PPF图仅作资源利用状态的概念示意。</div>
+</div></div></section>
+
+<section id="t9"><div class="wrap"><div class="sec-head"><div class="sec-num">9</div><div><h2>萨伊定律与凯恩斯 · 生产出来的东西一定卖得掉吗？</h2><p>对应讲义：古典宏观的市场有效性假设、名义刚性与有效需求不足。</p><span class="tag">情境比较：市场灵活调整 vs 价格工资调整受限</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>萨伊定律是关于总量层面的理论命题，不是说每一家企业生产的每件商品都必然卖出。凯恩斯关注的是储蓄、投资、收入分配和价格工资调整不充分时，有效需求可能不足。</div></div>
+ <div class="tabs"><button class="tab active" type="button" data-say="classical">萨伊定律 / 古典视角</button><button class="tab" type="button" data-say="keynes">凯恩斯 / 有效需求视角</button></div>
+ <div class="tab-panel active" id="say-classical"><div class="say-card"><h3>核心假设：价格和工资能够灵活调整，市场机制协调供需</h3><span class="assumption">市场出清倾向</span><p>生产活动创造收入，收入可以转化为对产品的需求；储蓄通过利率机制转化为投资。在这一理论框架中，持续的总量需求不足不容易发生。</p><div class="flow"><span>生产与供给</span><b>→</b><span>收入形成</span><b>→</b><span>消费 / 储蓄</span><b>→</b><span>消费 / 投资需求</span></div></div></div>
+ <div class="tab-panel" id="say-keynes"><div class="say-card"><h3>核心问题：收入不一定立即转化为当期购买，价格工资也未必迅速调整</h3><span class="assumption">有效需求可能不足</span><p>居民可能增加储蓄、企业可能因预期悲观而减少投资；工资和价格存在黏性时，需求不足可能通过减产、裁员和收入下降持续传导。</p><div class="flow"><span>收入分配不均 / 预期转弱</span><b>→</b><span>消费投资不足</span><b>→</b><span>销售下降</span><b>→</b><span>减产与就业下降</span></div></div></div>
+ <div class="hypothesis"><b style="font-size:14px">情境判断：面包厂有能力生产1000个面包，但居民购买力只支持购买700个；工资和价格短期难以下调。最直接的宏观风险是什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-sayquiz="capacity">生产能力自动全部转化为销售</button><button class="choice" type="button" data-sayquiz="demand">库存增加、减产压力和就业风险</button><button class="choice" type="button" data-sayquiz="none">只要降低利率就一定解决</button></div><div class="feedback" id="sayQuizFeedback" aria-live="polite"></div></div>
+ <div class="note">教学提醒：不要把萨伊定律和凯恩斯之争简化成“供给派对、需求派错”。关键在于各自的前提条件、调整机制和适用场景。现实分析要识别经济处于何种状态。</div>
+</div></div></section>
+
+<section id="t10"><div class="wrap"><div class="sec-head"><div class="sec-num">10</div><div><h2>增长实验室 · 复利、资本边际回报递减与技术进步</h2><p>对应PPT第21—28页：长期增长、复利效应、生产函数和资本边际回报递减。</p><span class="tag">两个实验：微小增速差异如何累积，资本与技术如何影响产出</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>长期增长既取决于资本和劳动等要素投入，也取决于技术与组织效率。资本积累可以推动增长，但边际回报递减意味着仅靠不断增加资本难以无限维持人均产出增长。</div></div>
+ <div class="grid3" style="margin-bottom:15px"><div class="panel"><h3>劳动 L</h3><p>数量：总人口、劳动年龄人口与劳动参与率；质量：教育、技能和人力资本。</p></div><div class="panel"><h3>资本 K</h3><p>厂房、设备和基础设施等资本投入；投资与储蓄影响资本积累速度。</p></div><div class="panel"><h3>技术 A</h3><p>生产技术、组织方式和资源配置效率，影响既定要素投入能创造多少产出。</p></div></div><div class="formula">Y* = A · F(K, L)</div><div class="tabs"><button class="tab active" type="button" data-growth="compound">实验A · 复利的威力</button><button class="tab" type="button" data-growth="capital">实验B · 资本边际回报递减</button></div>
+ <div class="tab-panel active" id="growth-compound"><div class="grid2"><div class="growth-box"><div class="range-row"><label for="rateA">情景A：年均增长率</label><output id="rateAOut">3.0%</output><input id="rateA" type="range" min="1" max="10" step="0.5" value="3"></div><div class="range-row"><label for="rateB">情景B：年均增长率</label><output id="rateBOut">4.0%</output><input id="rateB" type="range" min="1" max="10" step="0.5" value="4"></div><div class="range-row"><label for="years">持续年数</label><output id="yearsOut">25年</output><input id="years" type="range" min="5" max="50" step="1" value="25"></div><div class="formula">Yₜ = Y₀ × (1 + g)ᵗ</div><p class="small muted">以初始指数100为例，比较两种年均增长率的长期累积结果。</p></div><div class="growth-box"><div class="stat-grid"><div class="stat"><div class="v" id="compoundA">—</div><div class="l">情景A期末指数</div></div><div class="stat"><div class="v" id="compoundB">—</div><div class="l">情景B期末指数</div></div><div class="stat"><div class="v" id="compoundGap">—</div><div class="l">两种情景相差</div></div></div><svg class="growth-svg" id="compoundSvg" viewBox="0 0 480 180" role="img" aria-label="两种增长率下的复利增长曲线"></svg></div></div><div class="note">复利实验是数学示意，不是对中国未来GDP的预测。增长率差异看似不大，长期累积后会显著改变收入水平。PPT第26页的历史图表显示，课件所用时期资本投入增速明显高于劳动投入增速；具体数值应以CEIC原始序列和图表口径为准。</div></div>
+ <div class="tab-panel" id="growth-capital"><div class="grid2"><div class="growth-box"><div class="range-row"><label for="capitalK">人均资本存量 K（示意指数）</label><output id="capitalKOut">50</output><input id="capitalK" type="range" min="5" max="100" step="1" value="50"></div><div class="range-row"><label for="techA">技术与组织效率 A（示意指数）</label><output id="techAOut">1.0</output><input id="techA" type="range" min="0.8" max="2" step="0.1" value="1"></div><div class="formula">y = A × K⁰·⁴</div><p class="small muted">固定劳动投入，用简化凹函数演示资本边际产出递减；参数仅为课堂示意。</p><div class="stat-grid"><div class="stat"><div class="v" id="outputY">—</div><div class="l">人均产出示意值</div></div><div class="stat"><div class="v" id="marginalY">—</div><div class="l">资本边际产出示意值</div></div></div></div><div class="growth-box"><svg class="growth-svg" id="capitalSvg" viewBox="0 0 480 250" role="img" aria-label="资本投入增加时产出上升但边际回报递减的示意曲线"></svg><div class="note">沿同一条曲线增加K，产出继续增加但曲线斜率下降；提高A会使曲线整体上移。技术进步和组织效率提升，是长期增长的重要来源。</div></div></div></div>
+</div></div></section>
+
+<section id="t11"><div class="wrap"><div class="sec-head"><div class="sec-num">11</div><div><h2>增长计量拆黑箱 · 增速换挡究竟来自哪里？</h2><p>对应PPT第29页：资本、劳动与技术贡献的历史估算。</p><span class="tag">重点训练：读懂分解结果，也要知道残差不等于纯技术</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>增长核算把产出增长分解为资本、劳动和全要素生产率等部分。它帮助我们组织证据，但不是自动生成因果解释的机器。</div></div>
+ <div class="tabs"><button class="tab active" type="button" data-estimate="nonfarm">非农就业人口估算</button><button class="tab" type="button" data-estimate="total">总就业人口估算</button></div>
+ <div class="small strong" id="estimateTitle">非农就业人口估算（课件原表）</div>
+ <div class="table-wrap" style="margin-top:10px"><table class="data-table"><thead><tr><th>时期</th><th>GDP增速</th><th>资本贡献</th><th>劳动贡献</th><th>技术贡献</th></tr></thead><tbody id="growthRows"></tbody></table></div>
+ <div class="contrib" style="margin-top:14px"><div class="metric"><b id="capitalChange">+0.4</b><span>资本贡献变化（2001—08至2009—18）</span></div><div class="metric"><b id="laborChange">−0.3</b><span>劳动贡献变化</span></div><div class="metric"><b id="techChange">−2.6</b><span>技术贡献变化</span></div></div>
+ <div class="note" id="growthReadout">课件非农就业人口估算显示：2001—2008年至2009—2018年，技术贡献下降约2.6个百分点，劳动贡献下降约0.3个百分点，资本贡献有所上升。分项合计与GDP增速变化存在四舍五入差异。</div>
+ <div class="note warn"><b>必须说明的数据口径差异：</b>PPT第29页列示2009—2018年GDP平均增速为8.0%，讲义正文另写“次贷危机后平均增速7.0%”，并使用了另一组贡献估算（资本3.9→4.0、劳动+0.4→−0.1、技术6.5→3.0）。两者时期、口径或版本并不一致，不能拼接为同一张分解表。本工具以PPT第29页原表为主，并保留两种就业口径供课堂辨析；正式授课前建议核对原始估算底表。</div>
+ <div class="note">方法论边界：TFP通常是增长核算中的残差，不等于狭义技术创新。它还可能包含资源配置效率、产能利用率、劳动质量、模型设定和数据测量误差。说“技术贡献下降”是研究线索，不是已经完成的因果解释。</div>
+</div></div></section>
+
+<section id="t12"><div class="wrap"><div class="sec-head"><div class="sec-num">12</div><div><h2>人口结构与刘易斯拐点 · 人口红利如何影响增长？</h2><p>对应PPT第30—31页及讲义人口结构、劳动力转移与刘易斯二元增长模型。</p><span class="tag">课堂辨析：周期性放缓与结构性拐点不能混为一谈</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>人口数量、年龄结构、劳动参与率、人力资本和劳动力配置共同影响潜在增长。不能用“人口老龄化”一个变量解释所有增速变化。</div></div>
+ <div class="timeline"><div class="time-card"><div class="year">1997—2002年 · 周期性冲击</div><h3>农村劳动力转移速度放缓</h3><p>讲义将这一阶段与亚洲金融危机及随后通缩、经济低迷联系起来。需求不足会降低非农部门用工需求，不能直接把它认定为刘易斯拐点。</p><button class="choice" type="button" data-lewis="cyclical">判断：更接近周期性因素</button></div><div class="time-card"><div class="year">2015—2016年前后 · 结构性变化线索</div><h3>农民工工资较快上涨、非农就业增幅放缓</h3><p>当农村富余劳动力逐渐减少，非农部门需要提高工资才能吸引劳动者，符合刘易斯拐点的典型机制。</p><button class="choice" type="button" data-lewis="structural">判断：更接近结构性因素</button></div></div>
+ <div class="feedback" id="lewisFeedback" aria-live="polite"></div>
+ <div class="grid2" style="margin-top:14px"><div class="panel"><h3>人口红利不只是人口总量</h3><p>劳动年龄人口占比、劳动参与率、教育技能、健康水平、城乡和区域流动效率，都会影响有效劳动供给。</p></div><div class="panel"><h3>老龄化是慢变量</h3><p>生育率变化不会立即转化为劳动供给变化；人口结构调整有明显时间滞后。农村与城市人口年龄结构也可能存在差异。</p></div></div>
+ <div class="note warn"><b>结论边界：</b>课件强调人口老龄化对GDP增速的直接贡献可能较小，讲义强调劳动贡献不足以解释全部增速放缓。不能据此推断人口变化不重要；人口结构还会影响储蓄、消费、财政、养老、劳动质量和长期潜在增长。</div>
+</div></div></section>
+
+<section id="questions"><div class="wrap"><div class="sec-head"><div class="sec-num">?</div><div><h2>课堂讨论题抽题器 · 从知识点走向机制解释</h2><p>依据讲义配套讨论题改编，10道题一轮不重复，适合个人思考、小组讨论或课堂随机提问。</p><span class="tag">建议：回答必须包含一个机制和一条证据</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>抽题后先给学生1分钟独立思考，再请小组用“观点—机制—证据—边界”四步回答。</div></div>
+ <div class="question-box"><div class="qno" id="questionNo">本轮尚未抽题</div><div class="qtext" id="questionText">点击下方按钮，抽取一道第2讲讨论题。</div><div class="hint" id="questionHint">抽题后将显示思考线索，不直接给出标准答案。</div></div>
+ <div class="choice-row" style="margin-top:14px"><button class="btn" type="button" id="drawQuestion">🎲 抽一道题</button><button class="btn secondary" type="button" id="shuffleQuestions">重新洗牌</button></div><div class="feedback" id="questionStatus" aria-live="polite">本轮共10题，抽过的题目不会重复。</div>
+</div></div></section>
+
+<section id="reflection"><div class="wrap"><div class="sec-head"><div class="sec-num">✍</div><div><h2>课堂反思 · 今天哪个判断被改变了？</h2><p>对应讲义的课程总结：经济学的标准是预测力，数据要交叉验证，供给与需求要辨别适用条件。</p><span class="tag">三句话完成学习闭环</span></div></div>
+<div class="tool"><div class="reflect-grid"><div><label for="beforeText">1. 我原来认为……</label><textarea id="beforeText" placeholder="写下课前或学习前的直觉判断"></textarea></div><div><label for="afterText">2. 今天我发现……</label><textarea id="afterText" placeholder="写下被修正的认识或新学到的机制"></textarea></div><div><label for="evidenceText">3. 我还需要什么证据？</label><textarea id="evidenceText" placeholder="写下需要的数据、比较或反例"></textarea></div></div><div class="choice-row" style="margin-top:12px"><button class="btn" type="button" id="makeReflection">生成反思摘要</button><button id="copyReflection" type="button">复制摘要</button><button id="saveNotes" type="button">下载摘要</button><button class="btn ghost" type="button" id="clearReflection">清空</button></div><span id="copyMsg" role="status"></span><div class="output" id="reflectionOutput" aria-live="polite"></div></div></div></section>
+
+<section id="practice" data-n="2"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">练</div><div><h2>奶价上涨，牧场的实际产出也增加了吗？</h2><p>课后拓展 · GDP、增加值、不变价</p></div></div>
+ <div class="tool"><div class="labColumns"><div><h3>从案例到模型</h3><p>牧户把鲜奶卖给加工厂，加工厂制成酸奶出售。把鲜奶销售额和酸奶销售额相加，会把同一批鲜奶算两次。</p><p>生产法加总增加值，支出法追踪最终用途，收入法记录劳动报酬、生产税净额、固定资产折旧和营业盈余。三种口径对应同一生产过程。</p><p>假设只生产一种最终产品，质量不变。名义销售额同时受价格和数量影响。把销售额指数除以价格指数，得到数量指数。</p></div>
+ <div class="labBox"><label for="caseX">名义销售额增速（%）<output id="xVal"></output></label><input type="range" id="caseX" min="-20" max="40" value="10" step="1"><label for="caseY">价格涨幅（%）<output id="yVal"></output></label><input type="range" id="caseY" min="-10" max="30" value="10" step="1"><div aria-live="polite">实际产出增速<br><b id="outCase"></b> %</div><div>(1 + 名义增速) ÷ (1 + 价格涨幅) − 1</div><small>模拟数据，仅用于比较情景。结果最多保留两位小数。</small></div></div>
+ <h3>检验你的判断</h3><div class="caseQ"><b>名义销售额与价格都上涨10%，实际产出不变。</b><br><button data-ok="1" aria-pressed="false">正确</button><button data-ok="0" aria-pressed="false">错误</button><p class="answerCase" aria-live="polite" hidden><strong></strong>两个指数均为110，相除得到1。</p></div><div class="caseQ"><b>加工厂采购鲜奶40万元，产出100万元，无其他中间投入。该厂增加值是多少？</b><br><button data-ok="0" aria-pressed="false">140万元</button><button data-ok="1" aria-pressed="false">60万元</button><p class="answerCase" aria-live="polite" hidden><strong></strong>产出减中间投入。鲜奶生产环节另计。</p></div>
+ <details><summary>课堂追问 · 把牧户自用的鲜奶也计入产出，需要补充哪些信息？</summary><p>记录自用数量并寻找可比市场价格，核实统计边界，避免与出售部分重复。</p></details><p>查证线索　国家统计局《中国统计年鉴》国民经济核算篇，核对现价总量与不变价指数。</p>
+ <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
+ <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section>
+<section id="guide"><div class="wrap"><div class="sec-head"><div class="sec-num">教</div><div><h2>教师使用指南 · PPT对应关系与授课提醒</h2><p>工具箱不替代讲义和PPT，而是把关键概念转化为可操作的课堂任务。</p></div></div>
+<div class="tool"><div class="guide-grid">
+ <div class="guide-card"><h3>建议课堂使用顺序</h3><ul><li>开场：科学方法检验台、台球赌局、理性人与均衡。</li><li>讲GDP：想象现实识别器、GDP边界审判、三种核算镜像。</li><li>讲数据：数据质量侦探，强调多源交叉验证。</li><li>讲供给面：D—Y—Y*模拟、萨伊与凯恩斯。</li><li>讲长期增长：复利与生产函数、增长计量、人口与刘易斯。</li><li>收尾：抽题器与三句话课堂反思。</li></ul></div>
+ <div class="guide-card"><h3>PPT页码对应</h3><ul><li>PPT第3—7页：国民财富、GDP定义与GDP边界。</li><li>PPT第8—15页：市场循环、三种核算及历史结构。</li><li>PPT第16—19页：数据质量、1998年数据与贸易镜像。</li><li>PPT第21—23页：长期增长、增速变化与复利效应。</li><li>PPT第25—28页：生产函数、资本劳动投入、边际回报递减与技术。</li><li>PPT第29页：增长计量分解；第30—31页：劳动年龄人口与人口影响。</li></ul></div>
+ <div class="guide-card"><h3>主要来自讲义的扩展内容</h3><ul><li>科学方法、证伪、台球赌局、理性人和工具性假设。</li><li>想象现实与社会事实。</li><li>生产可能性边界、D=Y≤Y*、萨伊定律与凯恩斯。</li><li>刘易斯拐点及1997—2002年与2015—2016年前后的区分。</li></ul><p style="margin-top:7px">当前PPT没有为上述每个主题提供独立页面，建议用互动模块辅助口头讲授，或后续在课件中补充简图。</p></div>
+ <div class="guide-card"><h3>授课前必须核对的材料差异</h3><ul><li>增长计量：PPT第29页列示2009—2018年GDP增速8.0%；讲义正文写7.0%，且分解数字不同。不要混用。</li><li>PPT第29页有“总就业人口估算”和“非农就业人口估算”两组结果；第一组2001—2008年分项加总与GDP增速存在差异，建议核对原始底表。</li><li>GDP结构图分别使用2018年生产法、2018年支出法和2015年收入法，必须保留年份标签。</li><li>居民消费占比、劳动报酬占比等讲义数字应补充明确统计年份和来源后再作定量引用。</li></ul></div>
+</div>
+<div class="note warn"><b>数据使用原则：</b>工具箱保留原始材料中的历史数据和作者估算，不擅自把不同年份、不同模型口径的数据拼接。若用于公开课件、论文或政策报告，应回到Wind、CEIC、UNPD及国家统计局等原始来源复核。</div>
+<div class="note"><b>运行说明：</b>本工具箱为单文件HTML，无需联网、无需安装插件。下载后使用Chrome、Edge等现代浏览器打开即可。刷新页面可恢复初始状态；抽题器、模拟器和课堂输入均在当前页面内运行，不会上传或保存学生输入。</div>
+</div></div></section>
+<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="lecture-01.html">← 上一讲</a><a href="#reflection">课堂反思</a><a href="lecture-03.html">下一讲 →</a></div><footer><div class="wrap">宏观经济学：中国视角 · 第2讲互动教学工具箱｜教学辅助材料，概念和数据以正式课件、讲义及可核验来源为准</div></footer>
+<button id="backTop" type="button" aria-label="返回顶部">↑</button>
+
+<script>
+'use strict';
+const $ = (s,root=document)=>root.querySelector(s);
+const $$ = (s,root=document)=>Array.from(root.querySelectorAll(s));
+const setText=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=String(value)};
+
+/* Tool 1: falsifiability */
+$$('[data-science]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-science]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.science==='vague';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('scienceFeedback',ok?'判断正确。说法没有明确措施、期限和衡量指标，几乎任何结果都能被解释成“最终会好转”，因此难以证伪。':'再想一想：如果没有明确的政策、期限和可观察指标，什么事实能够推翻它？');
+  $('#scienceReveal').classList.add('show');
+}));
+
+/* Tool 2: billiards competition toy model */
+const players=$('#players');
+function makeBars(target,values,winner=false){const el=$(target);el.replaceChildren();const max=Math.max(147,...values);values.forEach((v,i)=>{const bar=document.createElement('span');bar.style.height=`${Math.max(4,v/max*100)}%`;bar.title=`第${i+1}轮：${v}分`;if(winner)bar.classList.add('winner');el.appendChild(bar)})}
+function simulateBilliards(){const n=Number(players.value),rounds=20,solo=[],wins=[];for(let r=0;r<rounds;r++){solo.push(Math.round(60+Math.random()*87));let best=0;for(let j=0;j<n;j++)best=Math.max(best,Math.round(60+Math.random()*87));wins.push(best)}const avg=a=>a.reduce((s,x)=>s+x,0)/a.length;setText('playersOut',`${n}人`);setText('soloAvg',avg(solo).toFixed(1));setText('winnerAvg',avg(wins).toFixed(1));setText('soloRange',`成绩区间：${Math.min(...solo)}—${Math.max(...solo)}分`);setText('winnerRange',`胜出成绩区间：${Math.min(...wins)}—${Math.max(...wins)}分`);makeBars('#soloBars',solo,false);makeBars('#winnerBars',wins,true);setText('billiardsTakeaway',`本次模拟：${n}人竞争时，胜出者平均成绩为${avg(wins).toFixed(1)}分；单个球手平均成绩为${avg(solo).toFixed(1)}分。增加竞争人数，群体中出现高水平表现的机会通常会上升。`)}
+players.addEventListener('input',()=>setText('playersOut',`${players.value}人`));$('#runBilliards').addEventListener('click',simulateBilliards);$('#presetSmall').addEventListener('click',()=>{players.value='5';setText('playersOut','5人');simulateBilliards()});$('#presetLarge').addEventListener('click',()=>{players.value='50';setText('playersOut','50人');simulateBilliards()});simulateBilliards();
+
+/* Tool 3: equilibrium cards and quiz */
+$$('[data-eq]').forEach(btn=>btn.addEventListener('click',()=>{const key=btn.dataset.eq,el=$(`#eq${key==='individual'?'Individual':'Compat'}`),open=!el.classList.contains('show');el.classList.toggle('show',open);btn.setAttribute('aria-expanded',String(open));btn.textContent=open?'收起例子':'展开例子'}));
+$$('[data-eqquiz]').forEach(btn=>btn.addEventListener('click',()=>{$$('[data-eqquiz]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});const ok=btn.dataset.eqquiz==='both';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');setText('eqQuizFeedback',ok?'正确。一般均衡的典型条件既包括个体最优化，也包括不同主体的选择相互兼容。':'还不完整。个体最优化不能保证市场出清；市场出清也不能单独说明每个主体都在给定约束下最优化。')}));
+
+/* Tool 4: imagined/social reality */
+$$('[data-reality]').forEach(btn=>btn.addEventListener('click',()=>{$$('.reality-item').forEach(b=>b.classList.remove('done'));btn.classList.add('done');const type=btn.dataset.reality==='physical'?'客观自然现实':'制度性社会现实';setText('realityFeedback',`${type}。${btn.dataset.explain}`)}));
+
+/* Tool 5: GDP boundary judgement */
+const gdpCases=[
+ {title:'本年生产并卖给家庭的新电视机',desc:'电视机在本期生产，作为最终消费品出售。',correct:'include',why:'计入当期GDP：这是本期生产的最终产品，按市场价格计入最终消费。'},
+ {title:'面包店购买面粉用于制作面包',desc:'面粉作为中间投入，最终面包卖给消费者。',correct:'value',why:'面粉不能再与最终面包价值重复相加。生产法通过面包店增加值核算，中间投入已被扣除。'},
+ {title:'居民把一辆使用过的旧车卖给另一居民',desc:'旧车并非本期新生产的产品。',correct:'exclude',why:'旧车本身不再次计入当期GDP；若交易产生经纪、维修等当期服务，服务增加值可以计入。'},
+ {title:'投资者在二级市场买卖股票',desc:'股票所有权在投资者之间转移。',correct:'value',why:'股票本身是金融资产，不属于当期新生产的最终产品；证券经纪、交易服务等当期服务增加值可以计入。'},
+ {title:'两名学生互相转账，并声称“互请吃烂苹果”创造了巨额GDP',desc:'没有发生新的生产活动，只是资金转移或虚构交易。',correct:'exclude',why:'不计入GDP：单纯转账或虚构交易不构成当期生产。若苹果曾在此前生产，其生产已在相应时期核算，不能靠重复付款再创造GDP。'},
+ {title:'本年支付费用请家政公司提供保洁服务',desc:'服务由市场主体在本期提供并收取报酬。',correct:'include',why:'计入当期GDP：这是本期市场化生产的服务。'},
+ {title:'家庭成员无偿照看自家老人和孩子',desc:'劳动有真实价值，但没有发生市场交易。',correct:'exclude',why:'通常不纳入核心GDP的市场生产边界，但不代表这项照护没有社会价值。部分自有住房服务等存在特殊核算规则。'},
+ {title:'本年新建并交付一套住宅',desc:'住宅属于本期形成的固定资产。',correct:'include',why:'计入GDP：新建住宅作为固定资本形成的一部分纳入支出法核算。'}
+];
+let gdpDone=new Set(),gdpCorrect=0;
+function updateGDPScore(){setText('gdpCorrect',gdpCorrect);setText('gdpDone',`${gdpDone.size}/8`);setText('gdpPercent',gdpDone.size?`${Math.round(gdpCorrect/gdpDone.size*100)}%`:'0%')}
+function renderGDPCases(){const root=$('#gdpCases');root.replaceChildren();gdpCases.forEach((item,i)=>{const card=document.createElement('article');card.className='gdp-case';const h=document.createElement('h4');h.textContent=`案例${i+1} · ${item.title}`;const p=document.createElement('p');p.textContent=item.desc;const choices=document.createElement('div');choices.className='choice-row';[['include','计入当期GDP（最终产出）'],['value','只计新增增加值 / 配套服务'],['exclude','不计入或不重复计入']].forEach(([value,label])=>{const b=document.createElement('button');b.type='button';b.className='choice';b.dataset.gdpAnswer=value;b.textContent=label;b.addEventListener('click',()=>answerGDP(i,value,card));choices.appendChild(b)});const fb=document.createElement('div');fb.className='feedback';fb.id=`gdpFb${i}`;fb.setAttribute('aria-live','polite');card.append(h,p,choices,fb);root.appendChild(card)})}
+function answerGDP(i,value,card){if(gdpDone.has(i))return;const item=gdpCases[i],ok=value===item.correct;gdpDone.add(i);if(ok)gdpCorrect++;$$('[data-gdp-answer]',card).forEach(b=>{b.disabled=true;if(b.dataset.gdpAnswer===item.correct)b.classList.add('correct')});const fb=$(`#gdpFb${i}`);fb.textContent=(ok?'✓ 判断正确。':'参考判断：'+(item.correct==='include'?'计入当期GDP':item.correct==='value'?'计入增加值 / 服务':'不计入或避免重复计入')+'。')+item.why;updateGDPScore()}
+$('#resetGDP').addEventListener('click',()=>{gdpDone=new Set();gdpCorrect=0;renderGDPCases();updateGDPScore()});renderGDPCases();updateGDPScore();
+
+/* Tool 6: GDP accounts and historical composition */
+const accountInfo={production:{title:'生产法：看增加值',formula:'总产出100 − 中间投入40 = 增加值60',insight:'中间投入不能重复计入最终产出；各产业增加值加总形成GDP。',detail:'生产法从生产端核算：各常住单位创造的增加值之和。课堂示意中，面包店产出100，使用面粉等中间投入40，增加值为60。'},expenditure:{title:'支出法：看最终使用',formula:'最终消费60 + 资本形成0 + 政府消费0 + 净出口0 = GDP 60',insight:'只统计最终使用，避免把中间产品重复加总。',detail:'支出法从最终需求端核算：最终消费、资本形成总额、政府消费和净出口。课堂示意经济体只有居民最终消费60，因此GDP为60。'},income:{title:'收入法：看初次分配',formula:'劳动者报酬30 + 生产税净额5 + 折旧5 + 营业盈余20 = GDP 60',insight:'生产活动创造的增加值，最终会以不同形式形成初次分配收入。',detail:'收入法从收入分配端核算：劳动者报酬、生产税净额、固定资产折旧和营业盈余。课堂示意中四项合计60。'}};
+$$('[data-account]').forEach(btn=>btn.addEventListener('click',()=>{$$('[data-account]').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-selected','false')});btn.classList.add('active');btn.setAttribute('aria-selected','true');const a=accountInfo[btn.dataset.account];setText('accountTitle',a.title);setText('accountFormula',a.formula);setText('accountInsight',a.insight);setText('accountDetail',a.detail)}));
+const structures={prod2018:{title:'2018年生产法GDP构成（课件图示，约数）',items:[['农业',7],['工业',34],['建筑业',7],['交通运输、仓储和邮政业',4],['批发和零售业',11],['金融业',8],['房地产业',7],['其他',22]]},exp2018:{title:'2018年支出法GDP构成（课件图示，约数）',items:[['城镇居民消费',31],['农村居民消费',8],['政府消费',15],['固定资产形成',43],['净出口',1]]},income2015:{title:'2015年收入法GDP构成（课件图示，约数）',items:[['劳动者报酬',52],['营业盈余',23],['固定资产折旧',13],['生产税净额',12]]}};
+function renderStructure(key){const data=structures[key];setText('structureTitle',data.title);const root=$('#structureBars');root.replaceChildren();data.items.forEach(([name,val])=>{const row=document.createElement('div');row.className='bar-row';const label=document.createElement('span');label.textContent=name;const track=document.createElement('span');track.className='bar-track';const fill=document.createElement('span');fill.className='bar-fill';fill.style.width=`${val}%`;track.appendChild(fill);const num=document.createElement('span');num.className='val';num.textContent=`${val}%`;row.append(label,track,num);root.appendChild(row)})}
+$$('[data-structure]').forEach(btn=>btn.addEventListener('click',()=>{$$('[data-structure]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');renderStructure(btn.dataset.structure)}));renderStructure('prod2018');
+
+/* Tool 7: data detective */
+$$('[data-datacase]').forEach(btn=>btn.addEventListener('click',()=>{$$('[data-datacase]').forEach(b=>b.classList.remove('active'));$$('.tab-panel[id^="data-"]').forEach(p=>p.classList.remove('active'));btn.classList.add('active');$(`#data-${btn.dataset.datacase}`).classList.add('active')}));
+$$('[data-local]').forEach(btn=>btn.addEventListener('click',()=>{$$('[data-local]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});const ok=btn.dataset.local==='signal';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');setText('localFeedback',ok?'正确。镜像差异是需要解释的异常信号，可能涉及高报，也可能受到转口贸易、统计口径、计价方式和时间差影响，必须进一步核验。':'不能仅凭差异就作出造假结论。统计差异首先是线索，需要排除口径、时间和转口贸易等因素。')}));
+
+/* Tool 8: demand and potential output */
+const demand=$('#demand');function updateDemand(){const d=Number(demand.value),y=d,gap=100-y;setText('demandOut',d);setText('actualY',y);setText('gapY',gap);setText('utilY',`${y}%`);$('#capacityUsed').style.width=`${y}%`;$('#capacityIdle').style.flex=`${gap} 1 0`;setText('demandInterpret',`当前：D=Y=${y}，Y*=100；产能利用率示意为${y}%，闲置空间为${gap}。`);const px=300,py=190-(d-30)/70*45;$('#ppfPoint').setAttribute('cx',String(px));$('#ppfPoint').setAttribute('cy',String(py));setText('ppfLabel',gap===0?'接近边界：资源充分利用':'边界内：产能未充分利用')}
+demand.addEventListener('input',updateDemand);updateDemand();
+
+/* Tool 9: Say-Keynes */
+$$('[data-say]').forEach(btn=>btn.addEventListener('click',()=>{$$('[data-say]').forEach(b=>b.classList.remove('active'));$$('.tab-panel[id^="say-"]').forEach(p=>p.classList.remove('active'));btn.classList.add('active');$(`#say-${btn.dataset.say}`).classList.add('active')}));
+$$('[data-sayquiz]').forEach(btn=>btn.addEventListener('click',()=>{$$('[data-sayquiz]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});const ok=btn.dataset.sayquiz==='demand';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');setText('sayQuizFeedback',ok?'正确。在价格工资短期黏性的设定下，购买力不足会使产品销售受阻，企业可能增加库存、减产并减少用工。':'再想一想：题目已经说明购买力不足且价格工资短期难以调整，需求不足会如何影响企业销售和生产？')}));
+
+/* Tool 10: compound interest and production function */
+$$('[data-growth]').forEach(btn=>btn.addEventListener('click',()=>{$$('[data-growth]').forEach(b=>b.classList.remove('active'));$$('.tab-panel[id^="growth-"]').forEach(p=>p.classList.remove('active'));btn.classList.add('active');$(`#growth-${btn.dataset.growth}`).classList.add('active')}));
+const rateA=$('#rateA'),rateB=$('#rateB'),years=$('#years');
+function drawCompound(){const a=Number(rateA.value)/100,b=Number(rateB.value)/100,n=Number(years.value),va=100*Math.pow(1+a,n),vb=100*Math.pow(1+b,n);setText('rateAOut',`${(a*100).toFixed(1)}%`);setText('rateBOut',`${(b*100).toFixed(1)}%`);setText('yearsOut',`${n}年`);setText('compoundA',va.toFixed(0));setText('compoundB',vb.toFixed(0));setText('compoundGap',`${Math.abs(vb-va).toFixed(0)}`);const max=Math.max(va,vb),x0=42,y0=145,w=405,h=112;let pa='',pb='';for(let i=0;i<=n;i++){const x=x0+w*i/n,ya=y0-h*(100*Math.pow(1+a,i)/max),yb=y0-h*(100*Math.pow(1+b,i)/max);pa+=(i?'L':'M')+x.toFixed(1)+' '+ya.toFixed(1)+' ';pb+=(i?'L':'M')+x.toFixed(1)+' '+yb.toFixed(1)+' '}$('#compoundSvg').innerHTML=`<line x1="${x0}" y1="${y0}" x2="${x0+w}" y2="${y0}" stroke="#aebbd0"/><path d="${pa}" fill="none" stroke="#2f5fd0" stroke-width="3"/><path d="${pb}" fill="none" stroke="#e8663c" stroke-width="3"/><text x="${x0}" y="168" font-size="10" fill="#6b7894">0年</text><text x="${x0+w}" y="168" text-anchor="end" font-size="10" fill="#6b7894">${n}年</text><text x="${x0+6}" y="15" font-size="11" fill="#2f5fd0">A ${(a*100).toFixed(1)}%</text><text x="${x0+100}" y="15" font-size="11" fill="#e8663c">B ${(b*100).toFixed(1)}%</text>`}
+[rateA,rateB,years].forEach(el=>el.addEventListener('input',drawCompound));drawCompound();
+const capitalK=$('#capitalK'),techA=$('#techA');
+function drawCapital(){const k=Number(capitalK.value),a=Number(techA.value),y=a*Math.pow(k,.4),mp=.4*a*Math.pow(k,-.6);setText('capitalKOut',k);setText('techAOut',a.toFixed(1));setText('outputY',y.toFixed(2));setText('marginalY',mp.toFixed(3));const x0=44,y0=205,w=400,h=165,maxY=2*Math.pow(100,.4);let path='';for(let i=5;i<=100;i+=2){const x=x0+w*i/100,yy=y0-h*(a*Math.pow(i,.4)/maxY);path+=(i===5?'M':'L')+x.toFixed(1)+' '+yy.toFixed(1)+' '}const px=x0+w*k/100,py=y0-h*y/maxY;$('#capitalSvg').innerHTML=`<line x1="${x0}" y1="${y0}" x2="${x0+w}" y2="${y0}" stroke="#aebbd0"/><line x1="${x0}" y1="${y0}" x2="${x0}" y2="35" stroke="#aebbd0"/><path d="${path}" fill="none" stroke="#2f5fd0" stroke-width="3"/><line x1="${px}" y1="${py}" x2="${px}" y2="${y0}" stroke="#e8663c" stroke-dasharray="4 4"/><circle cx="${px}" cy="${py}" r="6" fill="#e8663c"/><text x="${x0+w}" y="230" text-anchor="end" font-size="11" fill="#6b7894">资本K</text><text x="12" y="38" font-size="11" fill="#6b7894">产出y</text><text x="${Math.min(px+8,390)}" y="${Math.max(py-8,22)}" font-size="11" fill="#c65a36">当前K</text>`}
+[capitalK,techA].forEach(el=>el.addEventListener('input',drawCapital));drawCapital();
+
+/* Tool 11: growth accounting table */
+const growthData={
+ nonfarm:{title:'非农就业人口估算（课件原表）',rows:[['1965—1977',6.9,2.6,3.4,.8],['1978—1990',9.3,3.3,4.1,1.9],['1991—2000',9.9,3.5,2.0,4.4],['2001—2008',10.7,4.1,1.8,4.7],['2009—2018',8.0,4.5,1.5,2.1]],changes:[.4,-.3,-2.6],read:'按非农就业人口估算，2001—2008年至2009—2018年，资本贡献约增加0.4个百分点，劳动贡献约下降0.3个百分点，技术贡献约下降2.6个百分点。三项变化合计与GDP增速下降2.7个百分点之间存在约0.2个百分点的四舍五入差异。'},
+ total:{title:'总就业人口估算（课件原表）',rows:[['1965—1977',6.9,3.0,1.5,2.4],['1978—1990',9.3,3.9,2.1,3.3],['1991—2000',9.9,4.0,.6,5.2],['2001—2008',10.7,4.8,-.3,5.6],['2009—2018',8.0,5.0,.1,2.8]],changes:[.2,.4,-2.8],read:'按总就业人口估算，2001—2008年至2009—2018年，资本贡献约增加0.2个百分点，劳动贡献约增加0.4个百分点，技术贡献约下降2.8个百分点。注意：课件原表中2001—2008年三项贡献合计为10.1，与GDP增速10.7相差约0.6个百分点，需回到原始估算底表核验，不宜直接强行加总。'}
+};
+function renderGrowth(key){const d=growthData[key];setText('estimateTitle',d.title+'（单位：对GDP增速的百分点贡献，CEIC、作者估算）');const body=$('#growthRows');body.replaceChildren();d.rows.forEach((r,i)=>{const tr=document.createElement('tr');if(i>=3)tr.className='highlight';r.forEach((v,j)=>{const td=document.createElement('td');td.textContent=j===0?v:Number(v).toFixed(1);tr.appendChild(td)});body.appendChild(tr)});setText('capitalChange',`${d.changes[0]>0?'+':''}${d.changes[0].toFixed(1)}`);setText('laborChange',`${d.changes[1]>0?'+':''}${d.changes[1].toFixed(1)}`);setText('techChange',`${d.changes[2]>0?'+':''}${d.changes[2].toFixed(1)}`);setText('growthReadout',d.read)}
+$$('[data-estimate]').forEach(btn=>btn.addEventListener('click',()=>{$$('[data-estimate]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');renderGrowth(btn.dataset.estimate)}));renderGrowth('nonfarm');
+
+/* Tool 12: Lewis turning point */
+$$('[data-lewis]').forEach(btn=>btn.addEventListener('click',()=>{$$('[data-lewis]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});btn.classList.add('correct');btn.setAttribute('aria-pressed','true');setText('lewisFeedback',btn.dataset.lewis==='cyclical'?'判断正确。1997—2002年的劳动力转移放缓，讲义强调亚洲金融危机和通缩、需求疲弱的周期性影响，不能仅凭转移速度下降就认定农村剩余劳动力耗尽。':'判断正确。2015—2016年前后农民工工资上涨、非农就业增幅放缓，更符合劳动力供给结构变化的线索；仍需结合工资、迁移、岗位空缺和行业数据综合判断。')}));
+
+/* Discussion question drawer: no repeats */
+const questions=[
+ {q:'台球赌局为什么难以直接预测单个球手的行为？引入竞争筛选后，群体为什么可能呈现规律？',h:'区分个体自由意志与群体筛选；说明模型类比的前提和局限。'},
+ {q:'理性人假设为什么不要求现实中真的存在完全理性的人？',h:'联系竞争筛选与工具性假设；进一步讨论预测力能否成为唯一评价标准。'},
+ {q:'为什么说经济数据是“想象现实”的数量刻画，却又真实地影响生活？',h:'从货币、企业、GDP等制度性社会事实入手，区分概念建构与任意编造。'},
+ {q:'“两个研究生互请吃烂苹果创造GDP”为什么不成立？',h:'从当期生产、最终产品、中间投入、重复计算和GDP统计边界解释。'},
+ {q:'生产法、支出法和收入法分别对应经济循环的哪个环节？为什么理论上应当相等？',h:'画出生产—收入—支出的循环，并说明增加值与最终使用的对应关系。'},
+ {q:'为什么系统性比例误差有时不妨碍分析增速？怎样识别局部数据失真？',h:'注意误差必须稳定；结合贸易伙伴镜像数据、高频指标和官方核算数据交叉验证。'},
+ {q:'请解释D=Y≤Y*中三个符号的含义，以及需求不足为什么会使实际产出低于潜在产出。',h:'区分有效需求、实际产出和潜在产出；说明闲置产能与价格调整的条件。'},
+ {q:'萨伊定律为什么认为总量供给能够创造相应需求？凯恩斯的反驳是什么？',h:'比较价格工资灵活性、储蓄—投资协调、收入分配和有效需求。'},
+ {q:'为什么资本投入增加不一定能长期维持同样的增长速度？技术进步发挥什么作用？',h:'联系资本边际回报递减、生产函数和技术/组织效率。'},
+ {q:'为什么不能简单用人口老龄化解释中国经济增速变化？刘易斯拐点如何识别？',h:'区分人口数量、劳动质量、周期性冲击和劳动力供给结构变化。'}
+];
+let bag=[],drawn=0;
+function shuffleQuestionBag(){bag=questions.map((_,i)=>i);for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}drawn=0;$('#drawQuestion').disabled=false;$('#drawQuestion').textContent='🎲 抽一道题';setText('questionNo','本轮尚未抽题');setText('questionText','点击下方按钮，抽取一道第2讲讨论题。');setText('questionHint','抽题后将显示思考线索，不直接给出标准答案。');setText('questionStatus','已重新洗牌。本轮共10题，抽过的题目不会重复。')}
+function drawQuestion(){if(!bag.length){setText('questionStatus','本轮10道题已全部抽完，请重新洗牌。');$('#drawQuestion').disabled=true;return}const i=bag.pop(),item=questions[i];drawn++;setText('questionNo',`本轮第${drawn}/10题`);setText('questionText',item.q);setText('questionHint',`思考线索：${item.h}`);setText('questionStatus',`已抽取${drawn}题，剩余${bag.length}题。`);if(!bag.length){$('#drawQuestion').disabled=true;$('#drawQuestion').textContent='本轮已抽完'}}
+$('#drawQuestion').addEventListener('click',drawQuestion);$('#shuffleQuestions').addEventListener('click',shuffleQuestionBag);shuffleQuestionBag();
+
+/* Reflection */
+$('#makeReflection').addEventListener('click',()=>{const a=$('#beforeText').value.trim(),b=$('#afterText').value.trim(),c=$('#evidenceText').value.trim();if(!a&&!b&&!c){$('#reflectionOutput').textContent='请至少填写一项，再生成反思摘要。';$('#reflectionOutput').classList.add('show');return}$('#reflectionOutput').textContent=`第2讲课堂反思\n\n1. 我原来认为：\n${a||'（尚未填写）'}\n\n2. 今天我发现：\n${b||'（尚未填写）'}\n\n3. 我还需要什么证据：\n${c||'（尚未填写）'}`;$('#reflectionOutput').classList.add('show')});
+
+$('#clearReflection').addEventListener('click',()=>{['#beforeText','#afterText','#evidenceText'].forEach(s=>$(s).value='');$('#reflectionOutput').textContent='';$('#reflectionOutput').classList.remove('show')});
+
+/* Back to top */
+const backTop=$('#backTop');window.addEventListener('scroll',()=>backTop.classList.toggle('show',window.scrollY>500),{passive:true});backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+</script>
+<script>;(()=>{
+ const get=id=>document.getElementById(id), panel=get('practice'), n=panel.dataset.n
+ const storeKey='macro.zh.v2:'+location.pathname.split('/chapters/')[0]+':'
+ function save(k,v){try{localStorage.setItem(storeKey+k,v);return true}catch{return false}}
+ function read(k){try{return localStorage.getItem(storeKey+k)}catch{return null}}
+ save('last',n)
+ const mark=get('lessonDone')
+ function refresh(){const done=read(n)==='1';mark.textContent=done?'已完成 ✓ · 撤销':'标记本讲已完成';mark.setAttribute('aria-pressed',done)}
+ refresh()
+ mark.onclick=()=>{if(save(n,read(n)==='1'?'0':'1'))refresh();else get('lessonMsg').textContent='浏览器未开放本地存储，无法保存进度。'}
+ const xInput=get('caseX'),yInput=get('caseY')
+ function update(){
+  const x=+xInput.value,y=+yInput.value
+  get('xVal').textContent=x;get('yVal').textContent=y
+  get('outCase').textContent=Number((100*((100+x)/(100+y)-1)).toFixed(2)).toLocaleString('zh-CN')
+ }
+ xInput.oninput=yInput.oninput=update;update()
+ panel.querySelectorAll('[data-ok]').forEach(b=>b.onclick=()=>{
+  const row=b.parentElement
+  row.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',t===b))
+  row.querySelector('strong').textContent=b.dataset.ok==='1'?'回答正确。':'再想一想。'
+  row.lastElementChild.hidden=false
+ })
+ get('labResetAll').onclick=()=>{
+  for(const e of [xInput,yInput])e.value=e.defaultValue
+  update()
+  panel.querySelectorAll('[data-ok]').forEach(b=>b.setAttribute('aria-pressed','false'))
+  panel.querySelectorAll('.answerCase').forEach(e=>e.hidden=true)
+  panel.querySelectorAll('details').forEach(e=>e.open=false)
+ }
+ const msg=get('copyMsg'),out=get('reflectionOutput'),fields=['beforeText','afterText','evidenceText'].map(get)
+ function summary(){get('makeReflection').click();return fields.some(e=>e.value.trim())?out.textContent:''}
+ function clearMsg(){msg.textContent=''}
+ fields.forEach(e=>e.addEventListener('input',()=>{clearMsg();out.textContent='';out.classList.remove('show')}))
+ get('clearReflection').addEventListener('click',clearMsg)
+ get('makeReflection').addEventListener('click',clearMsg)
+ get('copyReflection').onclick=async()=>{
+  const s=summary();if(!s)return
+  try{await navigator.clipboard.writeText(s);msg.textContent='摘要已复制。'}catch{
+   const r=document.createRange();r.selectNodeContents(out);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r)
+   msg.textContent='已选中摘要，请按 Ctrl+C、⌘C 或长按复制。'
+  }
+ }
+ get('saveNotes').onclick=()=>{
+  const s=summary();if(!s)return
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',s],{type:'text/plain;charset=utf-8'}));a.download='第'+n+'讲课堂反思.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+ }
+ document.querySelectorAll('div.cone-card,.chain-step .top,div.jar-card,div.sys-card,div.money-card,div.regime-card,div.opt-card,div.shock-card,div.lever-card,div.scenario[data-sc],div.contra-card,div.school-card,div.para-card,div.worldview-card,div.boundary-card,div.three-card,div.evidence-card[data-window],div.account-card[data-acct],div.know-card,div.rung').forEach(el=>{
+  if(el.tabIndex>=0)return
+  el.tabIndex=0;el.setAttribute('role','button')
+  el.addEventListener('keydown',e=>{if(e.target===el&&['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+ })
+ document.querySelectorAll('input[type=range]').forEach(e=>{if(!e.labels.length&&!e.hasAttribute('aria-label'))e.setAttribute('aria-label',e.previousElementSibling?.textContent||e.closest('section').querySelector('h2').textContent)})
+ const nav=document.querySelector('nav.nav .wrap')
+ function align(){const a=Array.from(nav.querySelectorAll('a')).find(a=>a.hash===location.hash);if(a)nav.scrollLeft=a.offsetLeft-40}
+ window.addEventListener('hashchange',align);align()
+})()
+</script><script>;(()=>{
+ const n=+document.querySelector('#practice').dataset.n
+ function wire(selector,notes){
+  document.querySelectorAll(selector).forEach((el,j)=>{
+   const content=notes?document.createElement('div'):el.querySelector('p')
+   if(!content)return
+   if(notes){content.textContent=notes[j];el.append(content)}
+   content.classList.add('moreCase')
+   el.classList.add('caseExpand')
+   el.tabIndex=0;el.setAttribute('role','button')
+   const indicator=document.createElement('span')
+   indicator.className='caseToggle';el.append(indicator)
+   function show(open){
+    content.hidden=!open;el.setAttribute('aria-expanded',open)
+    indicator.textContent=open?'收起 −':notes?'展开辨析 ＋':'查看详情 ＋'
+   }
+   show(false)
+   el.addEventListener('click',()=>show(content.hidden))
+   el.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+  })
+ }
+ if(n===6||n===7)wire('.crisis-grid .crisis-card')
+ if(n>=10&&n<=13)wire('.tl-item')
+ if(n===10)wire('.road-step')
+ if(n===11){
+  wire('#t4 .gap-step',['实际产出98、潜在产出100，缺口为−2%。即使今年增长很快，也可能还没有补足过去的缺口。','订单回暖时，企业可能先增加工时再招聘。失业率与缺口的对应关系会随劳动参与率变化。','需求扩张可使产出与价格同向变化。若原材料涨价导致供给收缩，二者可能反向变化。','给定预期和供给条件，短期存在这种经验关系。预期调整后，曲线位置也会改变。'])
+  wire('#t7 .gap-step',['承诺能否影响工资谈判，取决于公众是否相信政策会兑现。','工资合同已确定时，意外的物价上涨可能暂时降低实际工资。','理性预期下，劳动者会把可预见的偏离提前计入合同。','讨论规则和信誉如何改变决策者事后偏离承诺的激励。'])
+  wire('.steril-card .chain>div',['商业银行买入客户外汇。若央行不参与，不必然新增基础货币。','央行买入外汇并增加商业银行准备金，资产负债表两侧同时扩大。','发行央票可吸收准备金。上调法定准备金率主要改变可用准备金结构，两种操作要区分。'])
+ }
+ if(n===12){
+  wire('.soft-step',['比较居民、企业和政府部门的储蓄，避免把总量当成单一主体的选择。','检查股权集中度、利润分配方案和小股东表决权。','低分红也可能源于高回报再投资，需结合未来可分配现金流估值。','资本利得可能反映盈利改善，不能全部归为投机。','比较不同市场的换手率、估值与新股融资规模。','股权和债务可以并存。抵押条件、税制和风险分担都会影响选择。'])
+  wire('.land-step',['核对政策针对的土地用途与实施日期。','地方政府还需权衡招商、就业与公共服务目标。','观察住宅用地成交、开工和竣工之间的时间差。','区分信贷收紧与供给调整，比较不同城市的人口流入和库存。'])
+ }
+ if(n===13)wire('.mirror-card',['查资金流量表，核对居民财产收入与企业留存收益的关系。','查社会融资与贷款投向。增量、存量和期限不能混作同一个指标。'])
+ if(n===14){wire('.dig-card');wire('.bond-card')}
+ if(n===15){
+  wire('#t5 .grid3 .panel')
+  wire('.rate-step',['先问原有利率限制是否造成资金错配。','若借款人预期有人兜底，报价就未必反映项目真实回报。','核对国发〔2014〕43号文件中政府债务与企业债务的界限。','区分维持在建项目与新开低回报项目的成本。','比较置换前后的付息负担、偿债期限和责任主体。'])
+ }
+})()
+document.querySelectorAll('.quickCheck').forEach(el=>el.addEventListener('click',()=>{
+ const p=el.nextElementSibling;p.hidden=!p.hidden
+ el.textContent=p.hidden?'查看解析 ＋':'收起解析 −'
+ el.setAttribute('aria-expanded',!p.hidden)
+}))
+</script></body>
+</html>

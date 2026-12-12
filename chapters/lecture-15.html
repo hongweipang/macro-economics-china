@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1d376c">
+<title>宏观经济学：中国视角｜第15讲互动教学工具箱 · 西藏大学课程网站</title>
+<style>
+:root{--ink:#1a2744;--ink2:#33436a;--muted:#6b7894;--line:#e3e8f2;--bg:#f4f6fb;--card:#fff;--accent:#2f5fd0;--accent2:#e8663c;--gold:#c8912a;--teal:#12877a;--purple:#6a4bb5;--red:#c9372c;--green:#1f8a4c;--shadow:0 6px 22px rgba(26,39,68,.09);--shadow2:0 12px 34px rgba(26,39,68,.14);--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:78px}body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}button,input,textarea{font:inherit}[hidden]{display:none!important}button{cursor:pointer}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid rgba(47,95,208,.35);outline-offset:2px}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#16264c 0%,#274a8e 55%,#2f5fd0 100%);color:#fff;padding:56px 0 86px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-140px;top:-160px;background:radial-gradient(circle,rgba(232,102,60,.35),transparent 68%)}.hero:before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;left:-120px;bottom:-180px;background:radial-gradient(circle,rgba(200,145,42,.25),transparent 68%)}.hero .wrap{position:relative;z-index:1}.badge{display:inline-block;font-size:13px;letter-spacing:1px;padding:6px 15px;border:1px solid rgba(255,255,255,.4);border-radius:30px;margin-bottom:18px;background:rgba(255,255,255,.08)}.hero h1{font-size:clamp(29px,5vw,45px);font-weight:800;letter-spacing:1px;line-height:1.25}.hero h1 .hl{color:#ffd98a}.hero .sub{font-size:16px;opacity:.93;margin-top:14px;max-width:900px}.hero .meta{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:24px;font-size:13.5px;opacity:.95}.hero .meta b{color:#ffd98a}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.nav .wrap{display:flex;gap:5px;overflow-x:auto;padding:9px 20px;scrollbar-width:thin}.nav a{flex:0 0 auto;font-size:13px;font-weight:650;color:var(--ink2);text-decoration:none;padding:7px 11px;border-radius:20px;white-space:nowrap;transition:.2s}.nav a:hover,.nav a:focus-visible{background:#eaf0ff;color:var(--accent)}.nav a .n{color:var(--accent2);margin-right:3px}
+section{padding:44px 0 5px}.sec-head{display:flex;align-items:flex-start;gap:15px;margin-bottom:22px}.sec-num{flex:0 0 auto;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#5b86e5);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800;box-shadow:var(--shadow)}.sec-head h2{font-size:clamp(20px,3vw,25px);line-height:1.35}.sec-head p{color:var(--muted);font-size:14px;margin-top:4px}.sec-head .tag{display:inline-block;font-size:12px;color:var(--accent2);background:#fff1ea;border-radius:12px;padding:2px 10px;margin-top:8px;font-weight:650}
+.ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:8px}.ov .c{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);border-top:4px solid var(--accent)}.ov .c:nth-child(2){border-color:var(--accent2)}.ov .c:nth-child(3){border-color:var(--teal)}.ov .c h3{font-size:16px;margin-bottom:7px}.ov .c p{font-size:13px;color:var(--muted)}.ov .c .k{font-size:11.5px;color:var(--accent);font-weight:750;margin-bottom:5px}
+.tool{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:24px;margin-bottom:18px;overflow:hidden}.tool-tip{display:flex;gap:10px;align-items:flex-start;background:#f0f5ff;border-left:4px solid var(--accent);border-radius:8px;padding:11px 14px;font-size:13px;color:var(--ink2);margin-bottom:18px}.tool-tip .ic{flex:0 0 auto;font-size:16px}.tool-tip b{color:var(--accent)}.note{font-size:12.5px;color:var(--muted);background:#f8f9fc;border:1px solid var(--line);border-radius:9px;padding:10px 12px;margin-top:14px}.warn{background:#fff7e9;border-color:#f1d9a7;color:#805b16}.good{background:#effaf4;border-color:#c9ead5;color:#21633c}.muted{color:var(--muted)}.small{font-size:12px}.strong{font-weight:800;color:var(--accent)}
+.btn,.small-btn{border:0;border-radius:9px;padding:9px 14px;background:var(--accent);color:#fff;font-size:13px;font-weight:700;transition:.18s}.btn:hover,.small-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}.btn.secondary{background:#edf2ff;color:var(--accent);border:1px solid #d5e0ff}.btn.ghost{background:#fff;color:var(--ink2);border:1px solid var(--line)}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}.choice-row{display:flex;gap:8px;flex-wrap:wrap}.choice{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;padding:8px 11px;font-size:12.5px;font-weight:650}.choice:hover{border-color:var(--accent)}.choice.correct{border-color:var(--green);background:#eafaf0;color:#176b3a}.choice.incorrect{border-color:var(--red);background:#fdeeed;color:#a3281f}.feedback{min-height:22px;font-size:12.5px;color:var(--muted);margin-top:8px}.reveal{display:none;margin-top:12px;padding:12px;background:#f5f8ff;border-radius:9px;font-size:13px;color:var(--ink2)}.reveal.show{display:block;animation:fade .25s}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.panel{border:1px solid var(--line);border-radius:13px;padding:16px;background:linear-gradient(160deg,#fff,#f8faff)}.panel h3{font-size:15px;margin-bottom:7px}.panel p{font-size:13px;color:var(--muted)}.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}.stat{background:#f7f9fd;border:1px solid var(--line);border-radius:11px;padding:13px}.stat .v{font-size:20px;font-weight:850;color:var(--accent);line-height:1.2}.stat .l{font-size:11.5px;color:var(--muted);margin-top:5px}.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0}.flow span{border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:#fff;font-size:12.5px;font-weight:650}.flow b{color:var(--accent2)}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 10px}.tab{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:9px;padding:8px 12px;font-size:12.5px;font-weight:700}.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}.tab-panel{display:none}.tab-panel.active{display:block;animation:fade .25s}
+/* tool-specific */
+.know-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.know-card{border:1px solid var(--line);border-radius:12px;padding:15px}.know-card .lv{font-size:11px;color:var(--accent2);font-weight:800}.know-card h3{font-size:13.5px;margin:5px 0}.know-card p{font-size:11.5px;color:var(--muted)}
+.ladder{display:grid;gap:9px}.rung{border:1px solid var(--line);border-radius:12px;background:#fbfcff;padding:13px 15px;cursor:pointer;transition:.18s;display:grid;grid-template-columns:44px 1fr;gap:11px;align-items:center}.rung:hover{border-color:var(--accent)}.rung.active{border-color:var(--accent);box-shadow:var(--shadow)}.rung .no{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}.rung b{font-size:14px}.rung .sub{font-size:11.5px;color:var(--muted);display:block;margin-top:2px}
+.rung-detail{margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px;background:linear-gradient(160deg,#fff,#f8faff);min-height:100px}.rung-detail h3{font-size:15px;margin-bottom:6px}.rung-detail p{font-size:13px;color:var(--ink2)}
+.gdp-bars{display:grid;gap:9px}.gdp-row{display:grid;grid-template-columns:150px 1fr 60px;gap:8px;align-items:center;font-size:12px}.gdp-row .track{height:18px;background:#edf1f8;border-radius:6px;overflow:hidden}.gdp-row .fill{height:100%;border-radius:6px}
+.strategy-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.strategy-card{border:1px solid var(--line);border-radius:12px;padding:15px}.strategy-card.naive{border-top:4px solid var(--red)}.strategy-card.real{border-top:4px solid var(--green)}.strategy-card h3{font-size:14px}.strategy-card p{font-size:12px;color:var(--muted)}
+.medicine-box{background:linear-gradient(145deg,#f0f5ff,#e3ecff);border-radius:14px;padding:18px}.medicine-box .q{font-size:13px;color:var(--ink2);line-height:1.7}
+.rate-chain{display:grid;gap:8px}.rate-step{border:1px solid var(--line);border-radius:11px;background:#fbfcff;padding:12px 14px;font-size:12.5px}
+.boy-box{background:linear-gradient(145deg,#f0f5ff,#e3ecff);border-radius:12px;padding:16px}.boy-box .q{font-size:12.5px;color:var(--ink2);line-height:1.7}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.story-card{border:1px solid var(--line);border-radius:12px;padding:16px}.story-card.west{border-top:4px solid var(--muted)}.story-card.china{border-top:4px solid var(--accent2)}.story-card h3{font-size:14px}.story-card .item{font-size:12px;color:var(--muted);line-height:2}
+.achieve-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.achieve-card{border:1px solid var(--line);border-radius:12px;padding:14px}.achieve-card .v{font-size:18px;font-weight:850;color:var(--accent)}.achieve-card .cap{font-size:11.5px;color:var(--muted);margin-top:3px}
+.balance-box{background:#fafbfe;border:1px solid var(--line);border-radius:12px;padding:16px}.balance-row{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;font-size:12px;text-align:center;margin:8px 0}.balance-row .side{padding:10px;border-radius:9px;background:#eef3ff}.balance-row .side.gov{background:#fff2ec}
+.tell-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.tell-card{border:1px solid var(--line);border-radius:12px;padding:14px}.tell-card .no{font-size:20px;font-weight:850;color:var(--accent)}.tell-card h3{font-size:13px;margin:5px 0}.tell-card p{font-size:11.5px;color:var(--muted)}
+.question-box{background:linear-gradient(145deg,#1c2e58,#315aa7);color:#fff;border-radius:14px;padding:22px}.question-box .qno{font-size:12px;color:#ffd98a;font-weight:750}.question-box .qtext{font-size:18px;font-weight:750;line-height:1.5;margin:9px 0}.question-box .hint{font-size:13px;color:rgba(255,255,255,.82);border-top:1px solid rgba(255,255,255,.2);padding-top:11px}.question-box .btn{background:#ffd98a;color:#24365e}.reflect-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.reflect-grid label{display:block;font-size:12px;font-weight:750;margin-bottom:6px}.reflect-grid textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;resize:vertical;color:var(--ink)}.output{white-space:pre-wrap;background:#f7f9fd;border:1px solid var(--line);border-radius:10px;padding:13px;margin-top:12px;font-size:13px;display:none}.output.show{display:block}
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.guide-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fff}.guide-card h3{font-size:14px;margin-bottom:7px}.guide-card p,.guide-card li{font-size:12px;color:var(--muted)}.guide-card ul{padding-left:18px}.guide-card li+li{margin-top:4px}footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 42px}#backTop{position:fixed;right:20px;bottom:22px;z-index:60;width:44px;height:44px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:20px;box-shadow:var(--shadow2);display:none}#backTop.show{display:block;animation:fade .2s}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){.grid3,.achieve-grid,.tell-grid,.reflect-grid{grid-template-columns:1fr 1fr}.guide-grid{grid-template-columns:1fr}.know-grid,.strategy-grid,.story-grid{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{padding:0 14px}.hero{padding:42px 0 68px}.hero .sub{font-size:14px}.tool{padding:17px}.grid2,.grid3,.know-grid,.strategy-grid,.story-grid,.achieve-grid,.tell-grid,.reflect-grid{grid-template-columns:1fr}.sec-head{gap:10px}.sec-num{width:40px;height:40px;font-size:16px}.nav .wrap{padding-left:14px;padding-right:14px}.question-box .qtext{font-size:16px}.gdp-row{grid-template-columns:100px 1fr 48px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<style>
+/* ===== 全站统一顶栏（由 build_chapters.py 注入，不改动原有工具样式） ===== */
+.site-topbar{background:#0f1d3d;color:#fff;position:relative;z-index:60;border-bottom:3px solid #e8663c}
+.site-topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.site-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.site-logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#e8663c,#c8912a);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:0 0 auto;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.site-brand-txt{display:flex;flex-direction:column;line-height:1.25}
+.site-brand-txt b{font-size:14px;letter-spacing:.3px}
+.site-brand-txt small{font-size:11px;color:#9fb3d9}
+.site-topnav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.site-topnav a{font-size:12.5px;color:#d4e0f7;text-decoration:none;padding:6px 10px;border-radius:7px;transition:.18s;white-space:nowrap}
+.site-topnav a:hover{background:rgba(255,255,255,.13);color:#fff}
+.site-sep{width:1px;height:18px;background:rgba(255,255,255,.22);margin:0 4px}
+.site-lecture{font-size:12px;color:#ffd98a;font-weight:700;padding:5px 9px;background:rgba(255,217,138,.12);border-radius:7px;white-space:nowrap}
+.site-topnav a.disabled{opacity:.32;pointer-events:none}
+@media(max-width:680px){.site-brand-txt b{font-size:12.5px}.site-topnav{gap:3px}.site-topnav a{font-size:11.5px;padding:5px 7px}.site-sep{display:none}}
+</style>
+
+<style>:focus-visible{outline:3px solid #ce6816!important;outline-offset:3px}
+html{scroll-padding-top:74px;overflow-wrap:anywhere}
+section[id]{scroll-margin-top:6px}
+.site-topbar .wrap{padding-block:12px}
+.site-topnav a{font-size:14px}
+.site-topnav a:last-child{background:#ffffff20}
+#practice .tool{line-height:1.85}
+#practice p{margin:.8em 0}
+#practice h3{font-size:19px;color:#173663}
+.labColumns{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.labBox{background:#edf5f7;border-radius:14px;padding:20px;min-width:0}
+.labBox label{display:block;font-weight:bold}
+.labBox output{float:right;color:#075b58}
+.labBox input{width:100%;margin:13px 0 20px;accent-color:#096965}
+#outCase{font-size:32px;color:#075b58}
+.caseQ{border-top:1px solid #cbd6e1;padding:14px 0}
+.caseQ button,#labResetAll,#lessonDone,#saveNotes,#copyReflection,.endLinks a{font:inherit;font-weight:600;font-size:14px;border:1px solid #c1d0de;background:#fff;color:#163964;padding:9px 14px;border-radius:9px;cursor:pointer;margin:4px 5px 4px 0;white-space:normal}
+.caseQ button[aria-pressed=true],#lessonDone,.endLinks a:last-child{background:#105451;color:white}
+.answerCase,#copyMsg,#lessonMsg{color:#095956}
+#practice summary{cursor:pointer;font-weight:bold;color:#135998}
+.endLinks{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-block:26px}
+.endLinks a{text-decoration:none}
+#copyMsg{display:block;flex-basis:100%}
+#reflectionOutput{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:740px){.labColumns{grid-template-columns:1fr}.site-topnav a{padding:6px 5px;font-size:13px}.site-topnav{gap:5px}.site-topbar .wrap{gap:6px}.site-sep{display:none}.site-brand-txt small{display:none}.tool,.panel,.sec-head>div{min-width:0}.nav .wrap{scrollbar-width:thin}}
+@media print{.endLinks,#labResetAll,#copyReflection,#saveNotes,.site-topbar,nav.nav{display:none}}
+.boundaryQ{border-left:3px solid #0e776e;padding:12px 15px;margin-bottom:16px;background:#eef7f6;color:#154c50;font-size:15px;line-height:1.8}
+.boundaryQ summary{font-weight:650;cursor:pointer}
+.boundaryQ p{margin-top:8px}
+.evidence-card:not([data-window]){cursor:default}
+.caseExpand{cursor:pointer;min-width:0}
+.caseExpand:hover{box-shadow:inset 0 0 0 2px #25847b}
+.caseExpand .moreCase[hidden]{display:none!important}
+.caseExpand[aria-expanded=true]{height:auto;max-height:none}
+.caseToggle{font-size:13px;display:block;width:fit-content;margin:8px 0 4px;padding:3px 9px;color:#14544e;background:#e3f1ef;border-radius:6px;line-height:1.55}
+.moreCase{font-weight:400;line-height:1.85;font-size:15px;margin-top:8px}
+.road-step.caseExpand{flex-wrap:wrap}.road-step.caseExpand>div:nth-child(2){flex:1;min-width:120px}
+.steril-card .chain>div{margin:12px 0}
+@media print{.caseExpand .moreCase[hidden]{display:block!important}.caseToggle{display:none}}
+.quickCheck{background:#155951;border:none;border-radius:6px;color:white;font:inherit;margin-top:10px;cursor:pointer;padding:6px 13px}
+</style></head>
+<body>
+
+<div class="site-topbar" role="region" aria-label="全站导航">
+  <div class="wrap">
+    <a class="site-brand" href="../index.html" title="返回课程首页">
+      <span class="site-logo">宏</span>
+      <span class="site-brand-txt"><b>宏观经济学：中国视角</b><small>西藏大学 · 庞洪伟教授</small></span>
+    </a>
+    <nav class="site-topnav" aria-label="站点导航">
+      <a href="../index.html">课程首页</a>
+      <a href="../index.html#course-map">课程地图</a>
+      <span class="site-sep"></span>
+      <a class="site-prev" href="lecture-14.html">← 上一讲</a>
+      <span class="site-lecture">第 15 / 15 讲</span>
+      
+    <a href="#practice">课后练习</a></nav>
+  </div>
+</div>
+
+<header class="hero"><div class="wrap">
+  <span class="badge">宏观经济学：中国视角 · 第15讲</span>
+  <h1>理解中国经济的六层思维<br><span class="hl">互动教学工具箱</span></h1>
+  <p class="sub">全书收官。前十四讲拆问题，这一讲把整套东西重新装起来：六级看问题的台阶，每层否定上一层却螺旋上升；再回答一个实在的问题——为什么同样的事实，中国和西方讲出了两个完全不同的故事。</p>
+  <div class="meta"><span>🎯 <b>全书收官</b></span><span>🎮 <b>12个互动工具</b></span><span>🪜 <b>六层思维阶梯</b></span><span>📖 <b>讲好中国故事</b></span></div>
+</div></header>
+<nav class="nav" aria-label="页面导航"><div class="wrap">
+<a href="#overview"><span class="n">◎</span>总览</a><a href="#t1"><span class="n">1</span>三知框架</a><a href="#t2"><span class="n">2</span>六层阶梯</a><a href="#t3"><span class="n">3</span>唯GDP论</a><a href="#t4"><span class="n">4</span>天真市场派</a><a href="#t5"><span class="n">5</span>次优理论</a><a href="#t6"><span class="n">6</span>现实主义市场派</a><a href="#t7"><span class="n">7</span>总设计师</a><a href="#t8"><span class="n">8</span>道路自信</a><a href="#t9"><span class="n">9</span>西方故事</a><a href="#t10"><span class="n">10</span>中国故事</a><a href="#t11"><span class="n">11</span>政府市场平衡</a><a href="#t12"><span class="n">12</span>讲好故事</a><a href="#questions">讨论题</a><a href="#reflection">课堂反思</a><a href="#practice">课后练习</a><a href="#guide">教师指南</a>
+</div></nav>
+
+<section id="overview"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">◎</div><div><h2>本讲定位与互动工具总览</h2><p>四块内容：六层思维、西方故事的逻辑与困境、中国故事的逻辑与基础、如何讲好中国故事。</p><span class="tag">教学主线：认知框架 → 六级台阶 → 中西故事对撞 → 讲述方法</span></div></div>
+ <div class="ov">
+  <div class="c"><div class="k">板块一 · 方法论</div><h3>六层思维阶梯</h3><p>唯GDP论→天真市场派→现实主义→现实主义市场派→总设计师→道路自信，每层否定上一层、螺旋上升。</p></div>
+  <div class="c"><div class="k">板块二 · 故事对撞</div><h3>西方故事 vs 中国故事</h3><p>守下限/重过程/以众选头 vs 追求上限/重在实质/以贤选贤；美国故事为何讲不下去。</p></div>
+  <div class="c"><div class="k">板块三 · 落地</div><h3>讲好中国故事</h3><p>中国模式存在且可借鉴；市场基础性地位+政府有为；正确初心、有理有据、讲辩证法。</p></div>
+ </div>
+ <div class="note"><b>材料使用说明：</b>本工具箱依据第15讲课件《理解中国经济的六层思维》（资料库有两个版本，采用内容更完整的28页版，含疫情"三知"框架）与第15讲讲义《讲好中国故事》制作，并承接第13讲讲义《思想溯源（上）》、第14讲讲义《思想溯源（下）》的思想主线。疫情三知框架、六层思维、道路自信、中西故事对比来自课件与讲义；次优理论、现实主义市场派、总设计师思维、如何讲好中国故事主要来自讲义。</div>
+ <div class="note warn"><b>立场与口径提醒：</b>本讲大量内容为讲者立场与价值判断——"中国模式有普世价值""渐进改革优于休克疗法""道路自信是前五层必然结论""西式民主并非唯一答案""新自由主义弊端"等，均为讲者观点，课堂宜呈现理由与不同评价。人均GDP倍数、汽车出口、专利数量、中美GDP比值、经常账户赤字等为特定年份数据（源Wind、Maddison、IMF）。"中国台湾地区"等表述应为中国的一部分。</div>
+</div></section>
+
+<section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>已知的已知、已知的未知、未知的未知</h2><p>对应课件第4—10页：用疫情认知框架示范"知道自己站在哪"。</p><span class="tag">点击三类认知，看疫情的例子</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>已知的已知（我们知道自己知道）、已知的未知（我们知道自己不知道）、未知的未知（我们不知道自己不知道）。疫情初期我们没想到它会蔓延如此之广、冲击如此之大——那是当时的"未知的未知"；现在可能没想到疫情会中长期持续、冲击并非短期、动摇金融稳定、成为全球经济转折点。</div></div>
+ <div class="know-grid"><div class="know-card" data-know="known"><div class="lv">已知的已知</div><h3>知道自己知道</h3><p>传染性强、死亡率不低；全球经济遭冲击；各国宽松对冲；是外部"外伤"非内部"内伤"。</p></div><div class="know-card" data-know="unknown"><div class="lv">已知的未知</div><h3>知道自己不知道</h3><p>短期有多长？坑有多深？政策有效性多强？是否足够、太迟还是太早、有无副作用？</p></div><div class="know-card" data-know="unknown2"><div class="lv">未知的未知</div><h3>不知道自己不知道</h3><p>疫情会中长期持续？冲击并非短期？动摇金融稳定？成为全球经济转折点？带来社会问题？</p></div></div>
+ <div class="panel" id="knowDetail" style="margin-top:14px"><h3 id="knowTitle">点击卡片查看认知层次</h3><p id="knowText">认知框架的价值：先分清自己站在哪，才知道接下来该问什么。</p></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：疫情冲击与次贷危机的根本差别是？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-covid="inside">都是经济内部的"内伤"</button><button class="choice" type="button" data-covid="outside">疫情是外部"外伤"，经济内部相对健康</button></div><div class="feedback" id="covidFeedback" aria-live="polite"></div></div>
+ <div class="note">金融危机是"内伤"（血液循环系统出问题，长期恢复不容易）；疫情是"外伤"（刀伤，刀拔出来后恢复相对容易）。"沃克尔规则"阻断了股市风险向银行传导，金融机构资产负债仍稳健——金融危机爆发概率不高。分析疫情政策应对要用宏观思维：宏观收支存在反馈效应，需求可被宏观政策创造出来。</div>
+</div></div></section>
+
+<section id="t2"><div class="wrap"><div class="sec-head"><div class="sec-num">2</div><div><h2>六层思维阶梯 · 你在第几层说话？</h2><p>讲义主干：六层是六级台阶，每层否定上一层但不是回到原点，而是螺旋上升。</p><span class="tag">核心互动：点击每一层，看核心观点与被否定之处</span></div></div>
+<div class="tool"><details class="boundaryQ"><summary>辨析　如何把六层思维用于一次政策讨论？</summary><p>先按本讲六层框架比较不同立场，再用课后案例的六步论证检查证据。六步是写作练习，与讲义中的六层概念各有用途。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>建议边读边给自己定位：你现在最认同哪一层？第二层的人常常最自信，第六层的人常常最谨慎。六层不是六个观点，是六级台阶——站在哪一级，决定你能看见什么、看不见什么。</div></div>
+ <div class="ladder" id="ladder"></div>
+ <div class="rung-detail" id="rungDetail"><h3 id="rungTitle">点击左侧任一层的台阶</h3><p id="rungText">每一层都否定上一层，但不是回到原点，而是螺旋上升。学完你应该能判断自己平时站在第几层说话。</p></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：第三层"现实主义"看似回到第一层"要GDP"，为什么讲者说是进步？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-spiral="back">其实没进步，只是重复</button><button class="choice" type="button" data-spiral="up">否定之否定、螺旋上升——经历次优理论的论证后重新肯定</button></div><div class="feedback" id="spiralFeedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t3"><div class="wrap"><div class="sec-head"><div class="sec-num">3</div><div><h2>第一层 · 唯GDP论 · 功不可没</h2><p>对应课件12—13页：发展是硬道理，发展中的问题靠发展解决。</p><span class="tag">看数据：改革前后人均GDP增长</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>邓小平1992年南方谈话"发展才是硬道理"：明确工作方向（以发展为中心）、明确发展地位（发展中的问题靠发展解决）。实践中落脚到GDP——简单明晰、容易贯彻，是能找到的与福利相关最好的统计指标。周黎安"晋升锦标赛"：地方官员晋升与辖区GDP挂钩，地方政府成为"辅助之手"而非"掠夺之手"。</div></div>
+ <div class="gdp-bars"><div class="gdp-row"><span>1952—1977（前25年）</span><div class="track"><div class="fill" style="width:26%;background:#9bb3eb"></div></div><span>2.6倍</span></div><div class="gdp-row"><span>1978—2003（后25年）</span><div class="track"><div class="fill" style="width:73%;background:#2f5fd0"></div></div><span>7.3倍</span></div><div class="gdp-row"><span>1978—2023</span><div class="track"><div class="fill" style="width:100%;background:#e8663c"></div></div><span>32倍</span></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：GDP为什么不只是数量指标？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-gdp="number">只是产出数量</button><button class="choice" type="button" data-gdp="welfare">也反映人民对发展结果的质量评价，是与福利相关最好的统计指标</button></div><div class="feedback" id="gdpFeedback" aria-live="polite"></div></div>
+ <div class="note">比喻：唯GDP论像给队伍只设一个靶心。靶心单一有坏处（忽略别的价值），但在长期涣散、目标打架的年代，一个清晰靶心就是最大的效率。</div>
+</div></div></section>
+
+<section id="t4"><div class="wrap"><div class="sec-head"><div class="sec-num">4</div><div><h2>第二层 · 天真的市场派 · 目标手段被偷换</h2><p>对应课件14页：对唯GDP论的否定，理论基础是新-新古典综合。</p><span class="tag">判断：错在因果方向还是立场</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>天真的市场派认为市场化程度不够才是问题，稳增长阻碍市场化，只要放开市场、让市场出清，阵痛是必要代价。讲者认为其错在没认识结构失衡根本原因：不是投资过多导致消费低，而是消费低才需要较多投资稳增长；跳过中策不会自动走上策，而会滑向下策（去产能、失业、通缩）。</div></div>
+ <div class="strategy-grid"><div class="strategy-card naive"><h3>❌ 天真的市场派</h3><p>目标与手段被偷换：原本"增长是目标、市场化是手段"，变成"市场化是目标、增长可被牺牲"。以为跳过中策就到上策。</p></div><div class="strategy-card real"><h3>✅ 讲者的因果</h3><p>不是投资过多导致消费低，而是消费低才需要投资稳增长。跳过中策会滑向下策——痛苦的去产能与长期通缩。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：第二层思维最迷人的地方是什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-naive="logic">逻辑严密无懈可击</button><button class="choice" type="button" data-naive="swap">把"目标"和"手段"偷偷换了位置</button></div><div class="feedback" id="naiveFeedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>第三层 · 现实主义与次优理论</h2><p>对应课件15页：次优理论三句话与药方比喻、休克疗法vs渐进改革。</p><span class="tag">点击卡片，理解"次优"</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>次优理论（利普西、兰开斯特，1956）：市场经济最优需一系列前提；前提不能同时具备时，具备的前提越多结果未必越好；达不到最优应寻求约束下的最优（次优），需具体情况具体分析。休克疗法想一夜构建全部条件（从根部一刀切掉小狗尾巴）；渐进改革认为法规可一夜改变，行为、诚信、契约精神只能潜移默化形成。</div></div>
+ <div class="grid3"><div class="panel"><h3>① 最优需前提</h3><p>市场经济最优需要一系列前提条件来保证。</p></div><div class="panel"><h3>② 多未必好</h3><p>前提不能同时具备时，实现的前提数目越多，结果未必越好。</p></div><div class="panel"><h3>③ 寻求次优</h3><p>达不到最优时，寻求约束下的最优，需具体情况具体分析。</p></div></div>
+ <div class="medicine-box" style="margin-top:14px"><div class="q"><b>药方比喻：</b>治怪病的最优药方需五味药，四味是毒物，第五味天山雪莲用以镇毒转化药性。若找不到雪莲，不能因为"尽量多吃几味"就把四味毒物吃下去——次优可能是把整个方子扔掉，另找方案。</div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：中国渐进改革为何优于休克疗法？（讲者立场）</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-reform="shock">休克疗法一夜构建全部条件更彻底</button><button class="choice" type="button" data-reform="gradual">行为诚信契约无法一步到位，渐进改革更符合现实</button></div><div class="feedback" id="reformFeedback" aria-live="polite"></div></div>
+ <div class="note">对中国而言最大阻碍在收入分配结构：新新古典综合隐含萨伊定律、假设储蓄市场可通过价格出清；但中国企业部门与居民部门割裂、储蓄难以出清。在收入分配改革取得实质进展前，走中策（稳增长）是约束下的最优（second best）。讲者认为批评林毅夫"只知道搞GDP"的人，认识仍停留在第二层。</div>
+</div></div></section>
+
+<section id="t6"><div class="wrap"><div class="sec-head"><div class="sec-num">6</div><div><h2>第四层 · 现实主义的市场派</h2><p>对应课件16页：利率市场化案例——把改革阵痛视为发现约束的信号。</p><span class="tag">点击链条步骤，看改革如何深化</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>市场化改革是现实约束不断暴露又不断被化解的过程。现实主义市场派把改革阵痛视为新约束暴露的信号；天真市场派把阵痛当必须忍受的短痛，拿西方清单逐项打勾——既不检查清单是否完整，也不检查病人是否已痛死。讲者称第四层为"老成持国之举"。</div></div>
+ <div class="rate-chain" id="rateChain"></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：现实主义市场派如何看待改革阵痛？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-pain="endure">必须忍受的短痛，忍过去就好了</button><button class="choice" type="button" data-pain="signal">新约束暴露的信号，据此实事求是解决问题</button></div><div class="feedback" id="painFeedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t7"><div class="wrap"><div class="sec-head"><div class="sec-num">7</div><div><h2>第五层 · 总设计师思维 · 偶然与必然</h2><p>对应课件17—18页：山村找小孩的比喻、当前最大风险、三个区分开来。</p><span class="tag">点击卡片，看偶然中的必然</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>讲者反对把改革成功归结为运气（碰上小岗村、朱镕基）。山村找走失儿童：小孩在哪、被谁找到是偶然的；但在"全村目标明确、系统性搜索所有可能地点"框架下，找到是必然的。中国改革两个关键："发展是硬道理"（目标明确）、"摸着石头过河"（系统性搜索）。"没有小岗村，也会有大岗村。"</div></div>
+ <div class="boy-box"><div class="q"><b>山村找小孩的比喻：</b>小孩在何处、被谁找到是<b style="color:var(--accent2)">偶然</b>；但在全村目标明确、系统性搜索所有可能地点的框架下，小孩被找到是<b style="color:var(--green)">必然</b>。真正成功的是目标明确的系统性搜索工程，而非个别偶然人物事件。</div></div>
+ <div class="stat-grid"><div class="stat"><div class="v">2021: 75.5%</div><div class="l">中美GDP之比（市场汇率）</div></div><div class="stat"><div class="v">2023: 65.4%</div><div class="l">两年下降约10个百分点</div></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：当前中国改革开放成功精髓面临的最大风险？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-risk="external">外部压力太大</button><button class="choice" type="button" data-risk="internal">发展目标模糊 + 基层试错空间收窄</button></div><div class="feedback" id="riskFeedback" aria-live="polite"></div></div>
+ <div class="reveal" id="threeSepReveal">讲者提到"三个区分开来"：把因缺乏经验先行先试的失误与明知故犯区分开；把国家尚未明确规定的探索性实验中的失误与故意行为区分开；把推动改革的无意过失与谋私利的故意行为区分开。被视为政策纠偏——但还需把高质量发展细化为清晰、客观、可从正面定义的评价体系。课堂追问：若把"探索性失误"与"明知故犯"混在一起追责，最理性的选择是不探索——一个组织怎么对待失误，决定了它还剩多少搜索能力。</div>
+ <div style="text-align:center;margin-top:12px"><button class="btn secondary" type="button" id="revealThreeSep">展开"三个区分开来"</button></div>
+</div></div></section>
+
+<section id="t8"><div class="wrap"><div class="sec-head"><div class="sec-num">8</div><div><h2>第六层 · 道路自信 · 从仰视到平视</h2><p>对应课件21—28页：前五层隐含对西方的仰视，第六层看到中国模式的长处。</p><span class="tag">看成就数据 + 张五常之问</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>前五层隐含一条暗线：以西方市场经济最优为蓝本改革中国。随着中国发展，越来越多方面与西方不同但效果更好，道路自信形成。储蓄：西方"为上帝而储蓄"，中国"为中华民族伟大复兴而储蓄"；国企承担普遍服务；PPP计算的GDP早已超美、国际专利超美、钢产量约占全球50%多、汽车产业跨越式发展。道路自信不是自卑的自大，而是基于现实成就的理论自觉。</div></div>
+ <div class="achieve-grid"><div class="achieve-card"><div class="v">&lt;10万→领先</div><div class="cap">月度汽车出口：2020上半年不到10万辆→2023超日本→2024遥遥领先</div></div><div class="achieve-card"><div class="v">≈2倍</div><div class="cap">国内自主品牌销量约为合资品牌</div></div><div class="achieve-card"><div class="v">5%→50%</div><div class="cap">新能源车占乘用车产量比重（2020初→现在）</div></div></div>
+ <div class="quote-box" style="margin-top:14px"><div class="q"><b>张五常之问：</b>"我可以在一个星期内写一本厚厚的批评中国的书。然而在有那么多不利困境下，中国高速增长持续了那么久，历史从没出现过……中国一定是做了非常对的事才产生我们见到的经济奇迹。那是什么呢？这才是真正的问题。"——张五常《中国的经济制度》（2008）</div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：讲者批评《国家为什么会失败》一类西方解释，问题在哪？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-fail="right">解释正确，中国增长确实不可持续</button><button class="choice" type="button" data-fail="wrong">把增长归为资本积累、归结为文化，无法回答"中国做对了什么"</button></div><div class="feedback" id="failFeedback" aria-live="polite"></div></div>
+ <div class="note warn"><b>立场提示：</b>本讲涉及大量政治学、哲学层面的判断（西式民主并非唯一答案、新自由主义弊端、东风与西风的交融、构建中国话语体系等），均为讲者立场。课堂宜呈现理由、依据与不同评价，重在理解论证逻辑。讲义明确"中国台湾地区"等表述应作为中国的一部分。</div>
+</div></div></section>
+
+<section id="t9"><div class="wrap"><div class="sec-head"><div class="sec-num">9</div><div><h2>西方故事 · 守下限、重过程、以众选头</h2><p>对应讲义：西方自由主义三个特点及其困境、船喻、美国故事为何讲不下去。</p><span class="tag">点击特点，看逻辑与代价</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>要讲好自己的故事先听懂别人的故事。西方故事三个特点：守下限（把对善的追求交给个人，国家提供基本益品、防止政府作恶，三权分立、利益团体掣肘，"用野心控制野心"）；重过程（程序正义重于实体正义）；以众选头（靠多数意见而非贤德选人）。合起来是"防错设计"：不追求最好，只追求不出最坏。</div></div>
+ <div class="know-grid"><div class="know-card" data-west="floor"><div class="lv">守下限</div><h3>防政府作恶</h3><p>分散权力、三权分立、利益团体掣肘；麦迪逊"用野心控制野心"。</p></div><div class="know-card" data-west="process"><div class="lv">重过程</div><h3>程序正义优先</h3><p>对实质善难达成一致，但可就程序达成一致；辛普森案刑事无罪、民事赔偿。</p></div><div class="know-card" data-west="vote"><div class="lv">以众选头</div><h3>多数意见选人</h3><p>柏拉图"船喻"：最懂航海的人木讷，民主选出的船长常是最会迎合的人。</p></div></div>
+ <div class="panel" id="westDetail" style="margin-top:14px"><h3 id="westTitle">点击特点查看解读</h3><p id="westText">防错设计有它的智慧，也有代价——很难产生能长期朝一个目标推进的共同体。</p></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：讲者如何解释美国产业空心化、社会撕裂？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-us="external">全是外部因素</button><button class="choice" type="button" data-us="internal">美元过度特权与荷兰病、全球化红利分配不均、身份政治导致政治衰败</button></div><div class="feedback" id="usFeedback" aria-live="polite"></div></div>
+ <div class="note">2001—2023年美国经常账户累计约12.7万亿美元赤字，用价值符号换全球真实商品；资本回报快于经济增长、贫富差距拉大。福山《身份政治》：西方左翼关注点从工人阶级转向边缘群体、从经济转向文化，身份诉求无谈判余地，导致否决政治与政治衰败。故事与实践脱节后，美国故事越来越讲不下去。</div>
+</div></div></section>
+
+<section id="t10"><div class="wrap"><div class="sec-head"><div class="sec-num">10</div><div><h2>中国故事 · 存在且可借鉴</h2><p>对应讲义：中国模式有普世价值、中西道路差异、思想与实践根源。</p><span class="tag">中西道路四维度对照</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>讲者立场：存在中国模式，且有普世价值，为人类发展提供别国可模仿的新道路。中国模式既总结成功经验，也总结为何能持续成功——像山村找小孩，更高层总结的是"目标明确的系统性搜索工程"如何形成。融资平台+土地财政的城市经营模式、一带一路辅导他国成立融资平台修路，是可复制的例证。</div></div>
+ <div class="story-grid"><div class="story-card west"><h3>西方道路</h3><div class="item">🎯 守下限：防政府作恶<br>⚖️ 重过程：程序正义优先<br>🗳️ 以众选头：多数意见<br>🏪 单一依赖市场</div></div><div class="story-card china"><h3>中国道路（讲者总结）</h3><div class="item">🎯 追求上限：民族伟大复兴<br>⚖️ 重在实质：让人民服气<br>🏛️ 以贤选贤：德才兼备、实绩公认<br>🤝 市场与政府有效结合</div></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断："以贤选贤"就等于"考试选官"吗？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-xian="exam">是，科举就是考试选官</button><button class="choice" type="button" data-xian="multi">不是，现代干部选拔是实绩、群众公认、组织考察的多维评价</button></div><div class="feedback" id="xianFeedback" aria-live="polite"></div></div>
+ <div class="note">新贸易理论支撑产业政策：产业内贸易与规模经济解释发达国家间大量贸易；各国因偶然因素在不同行业形成规模优势；产业政策帮助本国率先形成规模优势。讲者认为新能源汽车与汽车产业跨越式发展是产业政策成功的例子。中国模式思想根源要从1921年以来百年历程看——共同体目标（发展是硬道理）、实事求是（摸着石头过河）、正反馈、党的领导组织能力、忧患意识（生于忧患死于安乐）、中庸思想。</div>
+</div></div></section>
+
+<section id="t11"><div class="wrap"><div class="sec-head"><div class="sec-num">11</div><div><h2>政府与市场 · 都不能走极端</h2><p>对应讲义：市场基础性地位三点、政府有为三条理由、多重均衡。</p><span class="tag">辩证法的平衡意识</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>市场的基础性地位：市场竞争形成大规模搜索工程（分散决策更易找到正确道路）；市场提供足够激励（包产到户前后农业绩效差异）；市场给主体话语权表达偏好。政府为何必须有为：赢家通吃抑制竞争需反垄断（AI时代算力集中更需干预）；收入差距形成有产者支配无产者（黑格尔"贱民"，共同富裕不是说说而已）；市场存在多重均衡，政府可通过政策设定焦点、选择好均衡（产业政策打破协调失灵）。</div></div>
+ <div class="balance-box"><div class="balance-row"><div class="side"><b>市场</b><br><span style="font-size:11px">搜索工程 · 激励 · 话语权</span></div><b style="color:var(--accent2)">⟷ 平衡 ⟷</b><div class="side gov"><b>政府</b><br><span style="font-size:11px">反垄断 · 共同富裕 · 选好均衡</span></div></div><div style="text-align:center;font-size:12px;color:var(--muted)">单纯强调任何一方都会走向反面——这就是辩证法</div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：多重均衡与协调失灵，为什么需要政府？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-equil="no">市场自己能选到最好均衡</button><button class="choice" type="button" data-equil="yes">有好有坏多个均衡，政府可设定焦点、引导高水平均衡</button></div><div class="feedback" id="equilFeedback" aria-live="polite"></div></div>
+ <div class="note">就事论事，没有放之四海而皆准的标准，但必须有平衡意识。概念严格定义容易走向极端，而人生活在灰色世界里；黑白两端无法指导生活。经济社会中人的思想与概念会推动现象走向自己的反面——这是辩证法作为根本规律的含义。</div>
+</div></div></section>
+
+<section id="t12"><div class="wrap"><div class="sec-head"><div class="sec-num">12</div><div><h2>如何讲好中国故事 · 三条研究纪律</h2><p>对应讲义最后部分：正确初心、有理有据、讲辩证法。</p><span class="tag">全书收官：功成不必在我，功成必定有我</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>写文章发表观点三点要求：正确初心（为人民谋幸福、为民族谋复兴，提问题同时提解决方案）；有理有据（逻辑自洽的完整叙事，研究问题像推土机把碰到的问题全压过去不留含糊）；讲辩证法（了解正反两面观点，先进入对方逻辑走一走再做内部批判）。结尾：以思想者的方式帮助需要帮助的人，"功成不必在我，功成必定有我"。</div></div>
+ <div class="tell-grid"><div class="tell-card"><div class="no">1</div><h3>正确的初心</h3><p>为人民谋幸福、为民族谋复兴；初心终会被人看出，提问题同时提方案。</p></div><div class="tell-card"><div class="no">2</div><h3>有理有据</h3><p>不是独断论断言，而是逻辑自洽的完整叙事；像推土机推平问题不留小土包。</p></div><div class="tell-card"><div class="no">3</div><h3>讲辩证法</h3><p>了解正反两方面的观点与逻辑，找兼顾双方、吸取双方之长的合体。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：为什么"先进入对方逻辑走一走"更容易说服对方？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-tell="force">直接反驳对方更有力</button><button class="choice" type="button" data-tell="enter">先理解对方逻辑再做内部批判，才能吸取其长处</button></div><div class="feedback" id="tellFeedback" aria-live="polite"></div></div>
+ <div class="note good">全书闭环：六层思维不是六个立场，而是同一件事的六种分辨率。讲义最后一道题建议：用身边一个具体例子（家乡的一条路、一家厂、一个新城），把六层思维各写一句话——写完你会发现，站在哪一级，决定你能看见什么。</div>
+</div></div></section>
+
+<section id="questions"><div class="wrap"><div class="sec-head"><div class="sec-num">?</div><div><h2>课堂讨论题抽题器 · 给自己定位</h2><p>综合讲义22道讨论题精选，一轮不重复。</p><span class="tag">最后一题值得单独写短文：六层各写一句话</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>抽题后给1分钟独立思考，按"观点—机制—前提—立场"四步回答。本讲偏方法论与价值判断，重在说清论证逻辑而非结论。</div></div>
+ <div class="question-box"><div class="qno" id="questionNo">本轮尚未抽题</div><div class="qtext" id="questionText">点击下方按钮，抽取一道第15讲讨论题。</div><div class="hint" id="questionHint">抽题后将显示思考线索，不直接给出标准答案。</div></div>
+ <div class="choice-row" style="margin-top:14px"><button class="btn" type="button" id="drawQuestion">🎲 抽一道题</button><button class="btn secondary" type="button" id="shuffleQuestions">重新洗牌</button></div><div class="feedback" id="questionStatus" aria-live="polite">本轮共12题，抽过的题目不会重复。</div>
+</div></div></section>
+
+<section id="reflection"><div class="wrap"><div class="sec-head"><div class="sec-num">✍</div><div><h2>课堂反思 · 我站在第几层？</h2><p>对应讲义：学完这一讲，你应该能判断自己平时站在第几层说话。</p><span class="tag">三句话完成全书最终闭环</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>全书最后一讲，反思应落到自我定位：我现在最认同哪一层？我有没有把"目标"和"手段"悄悄换位？用一个身边的例子，把六层各写一句话。</div></div>
+ <div class="reflect-grid"><div><label for="beforeText">1. 我现在最认同第几层……</label><textarea id="beforeText" placeholder="写下你认同的层次与理由"></textarea></div><div><label for="afterText">2. 我身边的例子，六层各一句……</label><textarea id="afterText" placeholder="用一条路、一家厂、一个新城，写六层"></textarea></div><div><label for="evidenceText">3. 我还想追问的是……</label><textarea id="evidenceText" placeholder="写下尚未解决的问题与你的判断"></textarea></div></div><div class="choice-row" style="margin-top:12px"><button class="btn" type="button" id="makeReflection">生成反思摘要</button><button id="copyReflection" type="button">复制摘要</button><button id="saveNotes" type="button">下载摘要</button><button class="btn ghost" type="button" id="clearReflection">清空</button></div><span id="copyMsg" role="status"></span><div class="output" id="reflectionOutput" aria-live="polite"></div>
+</div></div></section>
+
+<section id="practice" data-n="15"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">练</div><div><h2>如何讲清一项政策究竟改变了什么？</h2><p>课后拓展 · 六层思维、反事实、双重差分、次优理论</p></div></div>
+ <div class="tool"><div class="labColumns"><div><h3>从案例到模型</h3><p>某县冷链开通后，牧户收入增加了。同期畜产品价格也在上涨。若邻县没有开通冷链，收入是否也会增加？</p><p>用六步组织论证。描述现象，统一口径，提出机制，构造反事实，检查制度约束，最后说明谁受益、结论能推广到哪里。次优理论提醒我们，其他扭曲仍在时，单项调整的净效果需要重新判断。</p><p>两县基期收入可以不同。把试点县人均收入变化减去对照县同期变化。只有在平行趋势、无差异性同期冲击、无溢出等条件下，才可赋予差值因果含义。</p></div>
+ <div class="labBox"><label for="caseX">试点县人均变化（元）<output id="xVal"></output></label><input type="range" id="caseX" min="-500" max="1500" value="900" step="50"><label for="caseY">对照县人均变化（元）<output id="yVal"></output></label><input type="range" id="caseY" min="-500" max="1500" value="600" step="50"><div aria-live="polite">双重差分估计值<br><b id="outCase"></b> 元</div><div>试点县变化 − 对照县变化</div><small>模拟数据，仅用于比较情景。结果最多保留两位小数。</small></div></div>
+ <h3>检验你的判断</h3><div class="caseQ"><b>只要两县在政策前某一年收入相同，就证明平行趋势成立。</b><br><button data-ok="0" aria-pressed="false">正确</button><button data-ok="1" aria-pressed="false">错误</button><p class="answerCase" aria-live="polite" hidden><strong></strong>水平相同不代表趋势相同，政策前多期走势也只能提供支持性证据。</p></div><div class="caseQ"><b>若两县收入都增长600元，按本例计算的政策差分是多少？</b><br><button data-ok="1" aria-pressed="false">0元</button><button data-ok="0" aria-pressed="false">600元</button><p class="answerCase" aria-live="polite" hidden><strong></strong>抵消共同变化后差值为零。解释时还要说明识别假设与估计的不确定性。</p></div>
+ <details><summary>课堂追问 · 若邻县的牧户也开始使用这条冷链，对照组还合适吗？</summary><p>对照组受到政策溢出影响。若其收入也因此上升，简单差分可能低估试点县直接收益。</p></details><p>查证线索　县级统计公报、项目验收记录和住户调查，核对实际投用时间及样本构成。</p>
+ <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
+ <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section>
+<section id="guide"><div class="wrap"><div class="sec-head"><div class="sec-num">教</div><div><h2>教师使用指南 · 材料对应与授课提醒</h2><p>工具箱不替代课件和讲义，而是把六层思维与讲故事方法变成可操作的课堂任务。</p></div></div>
+<div class="tool"><div class="guide-grid">
+ <div class="guide-card"><h3>建议课堂使用顺序</h3><ul><li>认知框架：三知框架（疫情示范）。</li><li>主干：六层思维阶梯，边读边自我定位。</li><li>逐层深化：唯GDP→天真市场派→次优理论→现实主义市场派→总设计师→道路自信。</li><li>故事对撞：西方故事困境、中国故事逻辑、政府市场平衡。</li><li>收官：讲好故事三要求、抽题器与反思。</li></ul></div>
+ <div class="guide-card"><h3>课件PPT页码对应（28页版）</h3><ul><li>第4—10页：三知框架与疫情分析、内伤外伤、宏观思维。</li><li>第12—17页：六层思维（唯GDP到总设计师）。</li><li>第18—20页：当前风险、中美GDP比值、重回世界之巅。</li><li>第21—26页：道路自信、张五常之问、西方解释的困境、政治学哲学意义。</li><li>第27—28页：思想者历史使命、义乌方便面照片。</li></ul></div>
+ <div class="guide-card"><h3>讲义与配套讲义</h3><ul><li>第15讲讲义《讲好中国故事》：六层思维、西方故事、中国故事、讲述方法（主体）。</li><li>第13讲讲义：凯恩斯命题、范式与革命（思想主线起点）。</li><li>第14讲讲义：一般均衡、三种财政效果、政府债务（方法论承接）。</li><li>资料库有本讲课件两个版本，采用28页完整版（含疫情三知框架）。</li></ul></div>
+ <div class="guide-card"><h3>授课前须注意</h3><ul><li>六层思维是全讲主干，务必让学生边读边定位——第二层最自信，第六层最谨慎。</li><li>本讲政治学哲学判断密集（中国模式普世价值、西式民主非唯一答案等）均为讲者立场，呈现理由与不同评价。</li><li>涉及国家主权表述须准确：中国台湾地区、中国香港等是中国的一部分。</li><li>数据为特定年份引用，标明年份；唯一值得单独写短文的是"六层各写一句话"。</li></ul></div>
+</div>
+<div class="note warn"><b>数据使用原则：</b>工具箱保留原始材料中的历史数据与讲者判断，不擅自把不同年份、不同口径的数据拼接。若用于公开课件、论文或政策报告，应回到Wind（万得）、Maddison、IMF等原始来源复核。</div>
+<div class="note"><b>运行说明：</b>本工具箱为单文件HTML，无需联网、无需安装插件。下载后用Chrome、Edge等现代浏览器打开即可。刷新页面可恢复初始状态；课堂输入均在当前页面内运行，不会上传或保存。</div>
+</div></div></section>
+<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="lecture-14.html">← 上一讲</a><a href="#reflection">课堂反思</a><a href="../index.html">回顾全课 →</a></div><footer><div class="wrap">西藏大学《宏观经济学：中国视角》· 第15讲互动教学工具箱｜教学辅助材料，概念和数据以正式课件、讲义及可核验来源为准</div></footer>
+<button id="backTop" type="button" aria-label="返回顶部">↑</button>
+
+<script>
+'use strict';
+const $ = (s,root=document)=>root.querySelector(s);
+const $$ = (s,root=document)=>Array.from(root.querySelectorAll(s));
+const setText=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=String(value)};
+
+/* Tool 1: three-know framework */
+const knowData={known:{h:'已知的已知',p:'知道且知道自己知道：病毒传染性强、死亡率不低；全球经济遭冲击；各国宽松对冲；疫情是外部"外伤"非内部"内伤"；冲击短期、过后快速反弹。'},unknown:{h:'已知的未知',p:'知道自己不知道：短期有多长（何时消退）？坑有多深（冲击多大）？政策有效性多强（是否足够、太迟还是太早、有无副作用）？'},unknown2:{h:'未知的未知',p:'不知道自己不知道：疫情中长期持续？冲击并非短期、有后效应？动摇金融稳定？成为全球经济转折点？带来社会问题？——这些当时"想都没想到"。'}};
+$$('[data-know]').forEach(card=>card.addEventListener('click',()=>{
+  $$('[data-know]').forEach(c=>c.classList.remove('active'));card.classList.add('active');
+  const d=knowData[card.dataset.know];setText('knowTitle',d.h);setText('knowText',d.p);
+}));
+$$('[data-covid]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-covid]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.covid==='outside';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('covidFeedback',ok?'正确。金融危机是经济内部"内伤"，疫情是肌体受刀伤的"外伤"——内部相对健康，刀拔掉后恢复较容易。':'再想想：次贷危机/大萧条是内伤，疫情是外伤——差别在经济内部是否出了问题。');
+}));
+
+/* Tool 2: six-layer ladder */
+const ladderData=[
+ {no:1,name:'第一层 · 唯GDP论',sub:'发展是硬道理，GDP是可找到的最好福利相关指标',detail:'改革开放成就离不开对GDP的追求。南方谈话明确"发展是硬道理"：明确工作方向（以发展为中心）、明确发展地位（发展中的问题靠发展解决）。周黎安"晋升锦标赛"使地方政府成"辅助之手"。前25年人均GDP增2.6倍，后25年7.3倍，2023年约为1978年的32倍。'},
+ {no:2,name:'第二层 · 天真的市场派',sub:'市场化不够才是问题，应让市场出清',detail:'理论基础是新-新古典综合。认为稳增长阻碍市场化，阵痛是必要代价。讲者认为其错在：不是投资过多导致消费低，而是消费低才需要投资稳增长；跳过中策不会到上策，而会滑向下策。最大问题是把"增长是目标、市场化是手段"偷换成"市场化是目标、增长可被牺牲"。'},
+ {no:3,name:'第三层 · 现实主义（次优理论）',sub:'约束下的最优，走中策是second best',detail:'次优理论：最优需一系列前提；前提不齐时具备越多未必越好；应寻求约束下的最优、具体问题具体分析。中国最大阻碍在收入分配结构（储蓄难以出清），收入分配改革前走中策是次优。看似回到第一层，实则否定之否定、螺旋上升。'},
+ {no:4,name:'第四层 · 现实主义的市场派',sub:'把改革阵痛视为发现约束的信号',detail:'市场化改革是现实约束不断暴露又被化解的过程。利率市场化案例：初衷让利率引导资源配置→融资平台预算软约束抢资金→43号文清理→但基建不能熄火→地方债置换、中央代发，把准国债转正规债务。讲者称"老成持国之举"，是对第二层的否定之否定。'},
+ {no:5,name:'第五层 · 总设计师思维',sub:'目标明确 + 系统性搜索，偶然中有必然',detail:'山村找小孩：在哪找到是偶然，全村目标明确系统搜索使找到成为必然。中国改革两个关键："发展是硬道理"（目标明确）、"摸着石头过河"（系统性搜索）。没有小岗村也会有大岗村。当前风险：发展目标模糊、基层试错空间收窄。"三个区分开来"是政策纠偏。'},
+ {no:6,name:'第六层 · 道路自信',sub:'从仰视到平视，基于成就的理论自觉',detail:'前五层隐含对西方的仰视。随着中国发展，越来越多方面与西方不同但效果更好：PPP的GDP超美、国际专利超美、钢产量占全球50%多、汽车出口2020不到10万辆到2024遥遥领先。道路自信不是自卑的自大，而是基于现实成就的理论自觉——先承认"有些不同只是不同，有些是中国更好"。'}
+];
+const ladder=document.getElementById('ladder');
+ladderData.forEach((d,i)=>{const el=document.createElement('div');el.className='rung'+(i===0?' active':'');el.setAttribute('data-rung',String(i));el.innerHTML='<div class="no">'+d.no+'</div><div><b>'+d.name+'</b><span class="sub">'+d.sub+'</span></div>';ladder.appendChild(el)});
+$$('[data-rung]').forEach(el=>el.addEventListener('click',()=>{
+  $$('[data-rung]').forEach(r=>r.classList.remove('active'));el.classList.add('active');
+  const d=ladderData[Number(el.dataset.rung)];setText('rungTitle',d.name);setText('rungText',d.detail);
+}));
+$$('[data-spiral]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-spiral]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.spiral==='up';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('spiralFeedback',ok?'正确。第三层经历次优理论论证后重新肯定稳增长，是否定之否定、螺旋上升——不是简单回到原点。':'再想想：看似回到第一层，但经过了"次优"的论证，站位完全不同。');
+}));
+
+/* Tool 3: GDP */
+$$('[data-gdp]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-gdp]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.gdp==='welfare';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('gdpFeedback',ok?'正确。GDP不只是数量指标，还反映人民对发展结果的质量评价，是目前能找到的与福利相关最好的统计指标。':'再想想：讲者认为GDP是能找到的与福利相关最好的统计指标，不只是数量。');
+}));
+
+/* Tool 4: naive market派 */
+$$('[data-naive]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-naive]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.naive==='swap';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('naiveFeedback',ok?'正确。第二层最迷人的地方是把"目标"和"手段"偷偷换了位置——整套推理随之变味。':'再想想：原本增长是目标、市场化是手段；第二层把市场化变成目标、增长变成可牺牲。');
+}));
+
+/* Tool 5: second best */
+$$('[data-reform]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-reform]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.reform==='gradual';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('reformFeedback',ok?'正确。法规可一夜改变，但行为、诚信、契约精神只能潜移默化形成——渐进改革更符合现实。':'再想想：休克疗法"从根部一刀切掉小狗尾巴"，行为契约无法一步到位——这是讲者立场。');
+}));
+
+/* Tool 6: realistic market派 rate chain */
+const rateData=[
+ '① 初衷：打破金融抑制，让灵活利率引导资金有效配置',
+ '② 结果：融资平台回报约3%、发债成本5%—6%，却因预算软约束敢出高利率抢资金',
+ '③ 2014年43号文开始清理融资平台与地方政府融资',
+ '④ 但平台支撑基建（约占投资1/4），不能明显熄火',
+ '⑤ 地方债置换、中央代发：把准国债转为正规债务，公共资金对接低微观回报高社会效益基建'
+];
+const rc=$('#rateChain');rateData.forEach((t)=>{const el=document.createElement('div');el.className='rate-step';el.textContent=t;rc.appendChild(el)});
+$$('[data-pain]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-pain]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.pain==='signal';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('painFeedback',ok?'正确。现实主义市场派把阵痛视为新约束暴露的信号，实事求是分析、踏实放松约束；天真派拿西方清单逐项打勾。':'再想想：天真派把阵痛当必须忍受的短痛，既不检查清单是否完整，也不检查病人是否已痛死。');
+}));
+
+/* Tool 7: chief architect */
+$$('[data-risk]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-risk]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.risk==='internal';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('riskFeedback',ok?'正确。讲者认为最大风险是成功精髓被侵蚀：发展目标模糊（否定GDP导向、债务是鸦片论）、基层试错空间收窄（一票否决）。':'再想想：不是外部压力，而是内部目标和试错机制出了问题——中美GDP比值两年降10个百分点值得警醒。');
+}));
+$('#revealThreeSep').addEventListener('click',()=>{const r=$('#threeSepReveal');const show=!r.classList.contains('show');r.classList.toggle('show',show);$('#revealThreeSep').textContent=show?'收起':'展开"三个区分开来"'});
+
+/* Tool 8: road confidence */
+$$('[data-fail]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-fail]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.fail==='wrong';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('failFeedback',ok?'正确。这类框架把增长归为资本积累而非技术进步、最终归结为文化，无法回答"中国做对了什么"。':'再想想：讲者认为这类西方解释无法回答中国奇迹的真正原因——张五常之问才是真问题。');
+}));
+
+/* Tool 9: western story */
+const westData={floor:{h:'守下限',p:'把对善的追求交给个人，国家提供基本益品、防止政府作恶；分散权力、三权分立、利益团体掣肘；麦迪逊"用野心控制野心"。'},process:{h:'重过程',p:'程序正义重于实体正义：对实质善难达成一致，但可就程序达成一致，程序产生的结果就认。辛普森案刑事无罪、民事赔偿。'},vote:{h:'以众选头',p:'无法就谁更贤德达成共识，靠多数意见选人。柏拉图"船喻"：最懂航海者木讷，民主选出的船长常最会迎合煽动。'}};
+$$('[data-west]').forEach(card=>card.addEventListener('click',()=>{
+  $$('[data-west]').forEach(c=>c.classList.remove('active'));card.classList.add('active');
+  const d=westData[card.dataset.west];setText('westTitle',d.h);setText('westText',d.p);
+}));
+$$('[data-us]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-us]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.us==='internal';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('usFeedback',ok?'正确。讲者认为内因在美国制度：美元过度特权与荷兰病、全球化红利分配不均、身份政治导致否决政治与政治衰败。':'再想想：故事与实践脱节后美国故事越来越讲不下去——美国是一面镜子。');
+}));
+
+/* Tool 10: Chinese story */
+$$('[data-xian]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-xian]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.xian==='multi';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('xianFeedback',ok?'正确。科举只是历史源头，现代干部选拔是实绩、群众公认、组织考察的多维评价——评价维度变了，激励和行为也就变了。':'再想想：别把"以贤选贤"简单理解成"考试选官"。');
+}));
+
+/* Tool 11: balance */
+$$('[data-equil]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-equil]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.equil==='yes';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('equilFeedback',ok?'正确。市场存在多重均衡（有好有坏），政府可通过政策设定焦点、选择均衡，如产业政策打破协调失灵、引导高水平均衡。':'再想想：囚徒困境说明市场可能锁在坏均衡——政府可以设定焦点帮助选择好均衡。');
+}));
+
+/* Tool 12: telling story */
+$$('[data-tell]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-tell]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.tell==='enter';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('tellFeedback',ok?'正确。先进入对方逻辑走一走再做内部批判，更易说服对方并吸取其长处——这是辩证法的要求。':'再想想：讲辩证法就是找兼顾双方、吸取双方之长的合体。');
+}));
+
+/* Discussion question drawer: no repeats within a round */
+const questions=[
+ {q:'什么是六层思维？每一层的核心观点是什么？',h:'唯GDP→天真市场派→现实主义(次优)→现实主义市场派→总设计师→道路自信，层层否定、螺旋上升。'},
+ {q:'为什么讲者说唯GDP论功不可没？GDP为什么不是单纯数量指标？',h:'明确方向与地位；GDP是能找到的与福利相关最好的统计指标，含质量评价。'},
+ {q:'天真的市场派为什么认为稳增长阻碍市场化？讲者认为错在哪里？',h:'错把目标手段换位；不是投资多导致消费低，而是消费低才需投资稳增长，跳过中策会滑向下策。'},
+ {q:'次优理论三句话是什么？药方比喻说明什么？',h:'最优需前提/前提不齐具备越多未必越好/寻求约束下最优；找不到天山雪莲就不能吃四味毒药。'},
+ {q:'为什么第三层看似回到第一层，却称为否定之否定？',h:'经历次优理论论证后重新肯定稳增长，是螺旋上升而非回原点。'},
+ {q:'现实主义市场派与天真市场派对待改革阵痛有何不同？',h:'前者视为新约束暴露的信号、实事求是解决；后者当必须忍受的短痛、拿西方清单打勾。'},
+ {q:'为什么反对把改革成功归结为运气？山村找小孩说明什么？',h:'在哪找到是偶然，目标明确的系统搜索使找到成为必然——成功的是搜索工程。'},
+ {q:'什么是总设计师思维？发展目标模糊与试错空间收窄为何危险？',h:'目标明确+摸着石头过河；模糊目标与一票否决会侵蚀搜索能力。'},
+ {q:'为什么说道路自信是前五层思维的必然结论？',h:'前五层隐含仰视西方；越来越多方面不同但效果更好，从仰视到平视，基于成就的理论自觉。'},
+ {q:'西方故事守下限、重过程、以众选头分别是什么意思？船喻说明什么？',h:'防政府作恶/程序正义优先/多数选人；船喻讽刺民主选出最会迎合的船长。'},
+ {q:'中国道路与西方道路在目标、过程、选人、政府市场关系上有何不同？',h:'追求上限/重在实质/以贤选贤/市场政府有效结合——讲者的四维度总结。'},
+ {q:'讲好中国故事为什么要做到正确初心、有理有据、讲辩证法？',h:'初心决定建设性；有理有据像推土机不留含糊；辩证法要求进入对方逻辑再内部批判。'}
+];
+let bag=[],drawn=0;
+function shuffleQuestionBag(){bag=questions.map((_,i)=>i);for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}drawn=0;$('#drawQuestion').disabled=false;$('#drawQuestion').textContent='🎲 抽一道题';setText('questionNo','本轮尚未抽题');setText('questionText','点击下方按钮，抽取一道第15讲讨论题。');setText('questionHint','抽题后将显示思考线索，不直接给出标准答案。');setText('questionStatus','已重新洗牌。本轮共12题，抽过的题目不会重复。')}
+function drawQuestion(){if(!bag.length){setText('questionStatus','本轮12道题已全部抽完，请重新洗牌。');$('#drawQuestion').disabled=true;return}const i=bag.pop(),item=questions[i];drawn++;setText('questionNo','本轮第'+drawn+'/12题');setText('questionText',item.q);setText('questionHint','思考线索：'+item.h);setText('questionStatus','已抽取'+drawn+'题，剩余'+bag.length+'题。');if(!bag.length){$('#drawQuestion').disabled=true;$('#drawQuestion').textContent='本轮已抽完'}}
+$('#drawQuestion').addEventListener('click',drawQuestion);$('#shuffleQuestions').addEventListener('click',shuffleQuestionBag);shuffleQuestionBag();
+
+/* Reflection */
+$('#makeReflection').addEventListener('click',()=>{const a=$('#beforeText').value.trim(),b=$('#afterText').value.trim(),c=$('#evidenceText').value.trim();if(!a&&!b&&!c){$('#reflectionOutput').textContent='请至少填写一项，再生成反思摘要。';$('#reflectionOutput').classList.add('show');return}$('#reflectionOutput').textContent='第15讲课堂反思\n\n1. 我现在最认同的层次：\n'+(a||'（尚未填写）')+'\n\n2. 身边例子的六层各一句：\n'+(b||'（尚未填写）')+'\n\n3. 我还想追问的是：\n'+(c||'（尚未填写）');$('#reflectionOutput').classList.add('show')});
+
+$('#clearReflection').addEventListener('click',()=>{['#beforeText','#afterText','#evidenceText'].forEach(s=>$(s).value='');$('#reflectionOutput').textContent='';$('#reflectionOutput').classList.remove('show')});
+
+/* Back to top */
+const backTop=$('#backTop');window.addEventListener('scroll',()=>backTop.classList.toggle('show',window.scrollY>500),{passive:true});backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+</script>
+<script>;(()=>{
+ const get=id=>document.getElementById(id), panel=get('practice'), n=panel.dataset.n
+ const storeKey='macro.zh.v2:'+location.pathname.split('/chapters/')[0]+':'
+ function save(k,v){try{localStorage.setItem(storeKey+k,v);return true}catch{return false}}
+ function read(k){try{return localStorage.getItem(storeKey+k)}catch{return null}}
+ save('last',n)
+ const mark=get('lessonDone')
+ function refresh(){const done=read(n)==='1';mark.textContent=done?'已完成 ✓ · 撤销':'标记本讲已完成';mark.setAttribute('aria-pressed',done)}
+ refresh()
+ mark.onclick=()=>{if(save(n,read(n)==='1'?'0':'1'))refresh();else get('lessonMsg').textContent='浏览器未开放本地存储，无法保存进度。'}
+ const xInput=get('caseX'),yInput=get('caseY')
+ function update(){
+  const x=+xInput.value,y=+yInput.value
+  get('xVal').textContent=x;get('yVal').textContent=y
+  get('outCase').textContent=Number((x-y).toFixed(2)).toLocaleString('zh-CN')
+ }
+ xInput.oninput=yInput.oninput=update;update()
+ panel.querySelectorAll('[data-ok]').forEach(b=>b.onclick=()=>{
+  const row=b.parentElement
+  row.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',t===b))
+  row.querySelector('strong').textContent=b.dataset.ok==='1'?'回答正确。':'再想一想。'
+  row.lastElementChild.hidden=false
+ })
+ get('labResetAll').onclick=()=>{
+  for(const e of [xInput,yInput])e.value=e.defaultValue
+  update()
+  panel.querySelectorAll('[data-ok]').forEach(b=>b.setAttribute('aria-pressed','false'))
+  panel.querySelectorAll('.answerCase').forEach(e=>e.hidden=true)
+  panel.querySelectorAll('details').forEach(e=>e.open=false)
+ }
+ const msg=get('copyMsg'),out=get('reflectionOutput'),fields=['beforeText','afterText','evidenceText'].map(get)
+ function summary(){get('makeReflection').click();return fields.some(e=>e.value.trim())?out.textContent:''}
+ function clearMsg(){msg.textContent=''}
+ fields.forEach(e=>e.addEventListener('input',()=>{clearMsg();out.textContent='';out.classList.remove('show')}))
+ get('clearReflection').addEventListener('click',clearMsg)
+ get('makeReflection').addEventListener('click',clearMsg)
+ get('copyReflection').onclick=async()=>{
+  const s=summary();if(!s)return
+  try{await navigator.clipboard.writeText(s);msg.textContent='摘要已复制。'}catch{
+   const r=document.createRange();r.selectNodeContents(out);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r)
+   msg.textContent='已选中摘要，请按 Ctrl+C、⌘C 或长按复制。'
+  }
+ }
+ get('saveNotes').onclick=()=>{
+  const s=summary();if(!s)return
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',s],{type:'text/plain;charset=utf-8'}));a.download='第'+n+'讲课堂反思.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+ }
+ document.querySelectorAll('div.cone-card,.chain-step .top,div.jar-card,div.sys-card,div.money-card,div.regime-card,div.opt-card,div.shock-card,div.lever-card,div.scenario[data-sc],div.contra-card,div.school-card,div.para-card,div.worldview-card,div.boundary-card,div.three-card,div.evidence-card[data-window],div.account-card[data-acct],div.know-card,div.rung').forEach(el=>{
+  if(el.tabIndex>=0)return
+  el.tabIndex=0;el.setAttribute('role','button')
+  el.addEventListener('keydown',e=>{if(e.target===el&&['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+ })
+ document.querySelectorAll('input[type=range]').forEach(e=>{if(!e.labels.length&&!e.hasAttribute('aria-label'))e.setAttribute('aria-label',e.previousElementSibling?.textContent||e.closest('section').querySelector('h2').textContent)})
+ const nav=document.querySelector('nav.nav .wrap')
+ function align(){const a=Array.from(nav.querySelectorAll('a')).find(a=>a.hash===location.hash);if(a)nav.scrollLeft=a.offsetLeft-40}
+ window.addEventListener('hashchange',align);align()
+})()
+</script><script>;(()=>{
+ const n=+document.querySelector('#practice').dataset.n
+ function wire(selector,notes){
+  document.querySelectorAll(selector).forEach((el,j)=>{
+   const content=notes?document.createElement('div'):el.querySelector('p')
+   if(!content)return
+   if(notes){content.textContent=notes[j];el.append(content)}
+   content.classList.add('moreCase')
+   el.classList.add('caseExpand')
+   el.tabIndex=0;el.setAttribute('role','button')
+   const indicator=document.createElement('span')
+   indicator.className='caseToggle';el.append(indicator)
+   function show(open){
+    content.hidden=!open;el.setAttribute('aria-expanded',open)
+    indicator.textContent=open?'收起 −':notes?'展开辨析 ＋':'查看详情 ＋'
+   }
+   show(false)
+   el.addEventListener('click',()=>show(content.hidden))
+   el.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+  })
+ }
+ if(n===6||n===7)wire('.crisis-grid .crisis-card')
+ if(n>=10&&n<=13)wire('.tl-item')
+ if(n===10)wire('.road-step')
+ if(n===11){
+  wire('#t4 .gap-step',['实际产出98、潜在产出100，缺口为−2%。即使今年增长很快，也可能还没有补足过去的缺口。','订单回暖时，企业可能先增加工时再招聘。失业率与缺口的对应关系会随劳动参与率变化。','需求扩张可使产出与价格同向变化。若原材料涨价导致供给收缩，二者可能反向变化。','给定预期和供给条件，短期存在这种经验关系。预期调整后，曲线位置也会改变。'])
+  wire('#t7 .gap-step',['承诺能否影响工资谈判，取决于公众是否相信政策会兑现。','工资合同已确定时，意外的物价上涨可能暂时降低实际工资。','理性预期下，劳动者会把可预见的偏离提前计入合同。','讨论规则和信誉如何改变决策者事后偏离承诺的激励。'])
+  wire('.steril-card .chain>div',['商业银行买入客户外汇。若央行不参与，不必然新增基础货币。','央行买入外汇并增加商业银行准备金，资产负债表两侧同时扩大。','发行央票可吸收准备金。上调法定准备金率主要改变可用准备金结构，两种操作要区分。'])
+ }
+ if(n===12){
+  wire('.soft-step',['比较居民、企业和政府部门的储蓄，避免把总量当成单一主体的选择。','检查股权集中度、利润分配方案和小股东表决权。','低分红也可能源于高回报再投资，需结合未来可分配现金流估值。','资本利得可能反映盈利改善，不能全部归为投机。','比较不同市场的换手率、估值与新股融资规模。','股权和债务可以并存。抵押条件、税制和风险分担都会影响选择。'])
+  wire('.land-step',['核对政策针对的土地用途与实施日期。','地方政府还需权衡招商、就业与公共服务目标。','观察住宅用地成交、开工和竣工之间的时间差。','区分信贷收紧与供给调整，比较不同城市的人口流入和库存。'])
+ }
+ if(n===13)wire('.mirror-card',['查资金流量表，核对居民财产收入与企业留存收益的关系。','查社会融资与贷款投向。增量、存量和期限不能混作同一个指标。'])
+ if(n===14){wire('.dig-card');wire('.bond-card')}
+ if(n===15){
+  wire('#t5 .grid3 .panel')
+  wire('.rate-step',['先问原有利率限制是否造成资金错配。','若借款人预期有人兜底，报价就未必反映项目真实回报。','核对国发〔2014〕43号文件中政府债务与企业债务的界限。','区分维持在建项目与新开低回报项目的成本。','比较置换前后的付息负担、偿债期限和责任主体。'])
+ }
+})()
+document.querySelectorAll('.quickCheck').forEach(el=>el.addEventListener('click',()=>{
+ const p=el.nextElementSibling;p.hidden=!p.hidden
+ el.textContent=p.hidden?'查看解析 ＋':'收起解析 −'
+ el.setAttribute('aria-expanded',!p.hidden)
+}))
+</script></body>
+</html>

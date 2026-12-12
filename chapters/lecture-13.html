@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1d376c">
+<title>宏观经济学：中国视角｜第13讲互动教学工具箱 · 西藏大学课程网站</title>
+<style>
+:root{--ink:#1a2744;--ink2:#33436a;--muted:#6b7894;--line:#e3e8f2;--bg:#f4f6fb;--card:#fff;--accent:#2f5fd0;--accent2:#e8663c;--gold:#c8912a;--teal:#12877a;--purple:#6a4bb5;--red:#c9372c;--green:#1f8a4c;--shadow:0 6px 22px rgba(26,39,68,.09);--shadow2:0 12px 34px rgba(26,39,68,.14);--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:78px}body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}button,input,textarea{font:inherit}[hidden]{display:none!important}button{cursor:pointer}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid rgba(47,95,208,.35);outline-offset:2px}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#16264c 0%,#274a8e 55%,#2f5fd0 100%);color:#fff;padding:56px 0 86px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-140px;top:-160px;background:radial-gradient(circle,rgba(232,102,60,.35),transparent 68%)}.hero:before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;left:-120px;bottom:-180px;background:radial-gradient(circle,rgba(200,145,42,.25),transparent 68%)}.hero .wrap{position:relative;z-index:1}.badge{display:inline-block;font-size:13px;letter-spacing:1px;padding:6px 15px;border:1px solid rgba(255,255,255,.4);border-radius:30px;margin-bottom:18px;background:rgba(255,255,255,.08)}.hero h1{font-size:clamp(29px,5vw,45px);font-weight:800;letter-spacing:1px;line-height:1.25}.hero h1 .hl{color:#ffd98a}.hero .sub{font-size:16px;opacity:.93;margin-top:14px;max-width:900px}.hero .meta{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:24px;font-size:13.5px;opacity:.95}.hero .meta b{color:#ffd98a}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.nav .wrap{display:flex;gap:5px;overflow-x:auto;padding:9px 20px;scrollbar-width:thin}.nav a{flex:0 0 auto;font-size:13px;font-weight:650;color:var(--ink2);text-decoration:none;padding:7px 11px;border-radius:20px;white-space:nowrap;transition:.2s}.nav a:hover,.nav a:focus-visible{background:#eaf0ff;color:var(--accent)}.nav a .n{color:var(--accent2);margin-right:3px}
+section{padding:44px 0 5px}.sec-head{display:flex;align-items:flex-start;gap:15px;margin-bottom:22px}.sec-num{flex:0 0 auto;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#5b86e5);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800;box-shadow:var(--shadow)}.sec-head h2{font-size:clamp(20px,3vw,25px);line-height:1.35}.sec-head p{color:var(--muted);font-size:14px;margin-top:4px}.sec-head .tag{display:inline-block;font-size:12px;color:var(--accent2);background:#fff1ea;border-radius:12px;padding:2px 10px;margin-top:8px;font-weight:650}
+.ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:8px}.ov .c{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);border-top:4px solid var(--accent)}.ov .c:nth-child(2){border-color:var(--accent2)}.ov .c:nth-child(3){border-color:var(--teal)}.ov .c h3{font-size:16px;margin-bottom:7px}.ov .c p{font-size:13px;color:var(--muted)}.ov .c .k{font-size:11.5px;color:var(--accent);font-weight:750;margin-bottom:5px}
+.tool{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:24px;margin-bottom:18px;overflow:hidden}.tool-tip{display:flex;gap:10px;align-items:flex-start;background:#f0f5ff;border-left:4px solid var(--accent);border-radius:8px;padding:11px 14px;font-size:13px;color:var(--ink2);margin-bottom:18px}.tool-tip .ic{flex:0 0 auto;font-size:16px}.tool-tip b{color:var(--accent)}.note{font-size:12.5px;color:var(--muted);background:#f8f9fc;border:1px solid var(--line);border-radius:9px;padding:10px 12px;margin-top:14px}.warn{background:#fff7e9;border-color:#f1d9a7;color:#805b16}.good{background:#effaf4;border-color:#c9ead5;color:#21633c}.muted{color:var(--muted)}.small{font-size:12px}.strong{font-weight:800;color:var(--accent)}
+.btn,.small-btn{border:0;border-radius:9px;padding:9px 14px;background:var(--accent);color:#fff;font-size:13px;font-weight:700;transition:.18s}.btn:hover,.small-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}.btn.secondary{background:#edf2ff;color:var(--accent);border:1px solid #d5e0ff}.btn.ghost{background:#fff;color:var(--ink2);border:1px solid var(--line)}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}.choice-row{display:flex;gap:8px;flex-wrap:wrap}.choice{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;padding:8px 11px;font-size:12.5px;font-weight:650}.choice:hover{border-color:var(--accent)}.choice.correct{border-color:var(--green);background:#eafaf0;color:#176b3a}.choice.incorrect{border-color:var(--red);background:#fdeeed;color:#a3281f}.feedback{min-height:22px;font-size:12.5px;color:var(--muted);margin-top:8px}.reveal{display:none;margin-top:12px;padding:12px;background:#f5f8ff;border-radius:9px;font-size:13px;color:var(--ink2)}.reveal.show{display:block;animation:fade .25s}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.panel{border:1px solid var(--line);border-radius:13px;padding:16px;background:linear-gradient(160deg,#fff,#f8faff)}.panel h3{font-size:15px;margin-bottom:7px}.panel p{font-size:13px;color:var(--muted)}.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}.stat{background:#f7f9fd;border:1px solid var(--line);border-radius:11px;padding:13px}.stat .v{font-size:20px;font-weight:850;color:var(--accent);line-height:1.2}.stat .l{font-size:11.5px;color:var(--muted);margin-top:5px}.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0}.flow span{border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:#fff;font-size:12.5px;font-weight:650}.flow b{color:var(--accent2)}.formula{font-family:Georgia,"Times New Roman",serif;font-size:19px;color:var(--accent);font-weight:700;margin:8px 0}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 10px}.tab{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:9px;padding:8px 12px;font-size:12.5px;font-weight:700}.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}.tab-panel{display:none}.tab-panel.active{display:block;animation:fade .25s}
+/* tool-specific */
+.essence-stage{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.essence-card{border:1px solid var(--line);border-radius:12px;padding:14px}.essence-card .em{font-size:13px;color:var(--accent2);font-weight:800}.essence-card h3{font-size:13.5px;margin:5px 0}.essence-card p{font-size:11.5px;color:var(--muted)}
+.mirror-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.mirror-card{border:1px solid var(--line);border-radius:12px;padding:15px}.mirror-card h3{font-size:14px}.mirror-card .chain{font-size:12px;color:var(--ink2);line-height:1.9}
+.contra-stage{display:grid;grid-template-columns:1fr 1fr;gap:14px}.contra-card{border:1px solid var(--line);border-radius:12px;padding:15px}.contra-card.active{border-color:var(--accent2);background:#fff6f1}.contra-card h3{font-size:14px}.contra-card .out{font-size:12px;color:var(--muted);margin-top:6px}
+.thought-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.thought-card{border:1px solid var(--line);border-radius:12px;padding:15px}.thought-card .who{font-size:11px;color:var(--accent2);font-weight:800}.thought-card h3{font-size:14px;margin:4px 0}.thought-card p{font-size:12px;color:var(--muted)}
+.school-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.school-card{border:1px solid var(--line);border-radius:12px;padding:16px}.school-card.supply{border-top:4px solid var(--accent)}.school-card.demand{border-top:4px solid var(--accent2)}.school-card h3{font-size:15px}.school-card .ppl{font-size:11.5px;color:var(--muted);margin-bottom:8px}
+.para-row{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.para-card{border:1px solid var(--line);border-radius:12px;padding:14px}.para-card .yr{font-size:11px;color:var(--accent2);font-weight:800}.para-card h3{font-size:13px;margin:4px 0}.para-card p{font-size:11.5px;color:var(--muted)}
+.critique-box{background:linear-gradient(145deg,#f0f5ff,#e3ecff);border-radius:14px;padding:18px;text-align:center}.critique-box .big{font-size:17px;font-weight:800;color:var(--accent)}
+.paradigm-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.paradigm-card{border:1px solid var(--line);border-radius:12px;padding:15px}.paradigm-card .k{font-size:11px;color:var(--accent2);font-weight:800}.paradigm-card h3{font-size:14px;margin:4px 0}.paradigm-card p{font-size:12px;color:var(--muted)}
+.worldview-stage{display:grid;grid-template-columns:1fr 1fr;gap:14px}.worldview-card{border:1px solid var(--line);border-radius:12px;padding:15px}.worldview-card.active{border-color:var(--accent);background:#f5f8ff}.worldview-card h3{font-size:14px}.worldview-card p{font-size:12px;color:var(--muted)}.worldview-card .rx{font-size:12px;font-weight:700;color:var(--accent2);margin-top:8px}
+.pingpong-stage{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}.pingpong-bars{display:grid;gap:9px}.pp-row{display:flex;align-items:center;gap:8px;font-size:12px}.pp-row .track{flex:1;height:14px;background:#edf1f8;border-radius:5px;position:relative;overflow:hidden}.pp-row .zone{position:absolute;top:0;height:100%;width:20%;left:40%;background:#e3ecff}.pp-row .dot{position:absolute;top:-3px;width:12px;height:20px;background:var(--accent2);border-radius:3px;transition:left .3s}
+.timeline{position:relative;padding-left:26px;margin-top:8px}.timeline:before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--accent2))}.tl-item{position:relative;margin-bottom:12px}.tl-item:before{content:"";position:absolute;left:-22px;top:6px;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid var(--accent)}.tl-item .yr{font-size:11.5px;color:var(--accent2);font-weight:800}.tl-item h3{font-size:13px;margin:2px 0}.tl-item p{font-size:11.5px;color:var(--muted)}
+.realm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.realm-card{border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}.realm-card .no{font-size:22px;font-weight:850;color:var(--accent)}.realm-card h3{font-size:13px;margin:5px 0}.realm-card p{font-size:11.5px;color:var(--muted)}
+.question-box{background:linear-gradient(145deg,#1c2e58,#315aa7);color:#fff;border-radius:14px;padding:22px}.question-box .qno{font-size:12px;color:#ffd98a;font-weight:750}.question-box .qtext{font-size:18px;font-weight:750;line-height:1.5;margin:9px 0}.question-box .hint{font-size:13px;color:rgba(255,255,255,.82);border-top:1px solid rgba(255,255,255,.2);padding-top:11px}.question-box .btn{background:#ffd98a;color:#24365e}.reflect-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.reflect-grid label{display:block;font-size:12px;font-weight:750;margin-bottom:6px}.reflect-grid textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;resize:vertical;color:var(--ink)}.output{white-space:pre-wrap;background:#f7f9fd;border:1px solid var(--line);border-radius:10px;padding:13px;margin-top:12px;font-size:13px;display:none}.output.show{display:block}
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.guide-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fff}.guide-card h3{font-size:14px;margin-bottom:7px}.guide-card p,.guide-card li{font-size:12px;color:var(--muted)}.guide-card ul{padding-left:18px}.guide-card li+li{margin-top:4px}footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 42px}#backTop{position:fixed;right:20px;bottom:22px;z-index:60;width:44px;height:44px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:20px;box-shadow:var(--shadow2);display:none}#backTop.show{display:block;animation:fade .2s}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){.grid3,.para-row,.realm-grid,.reflect-grid{grid-template-columns:1fr 1fr}.guide-grid{grid-template-columns:1fr}.essence-stage,.mirror-grid,.contra-stage,.thought-grid,.school-grid,.paradigm-grid,.worldview-stage,.pingpong-stage{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{padding:0 14px}.hero{padding:42px 0 68px}.hero .sub{font-size:14px}.tool{padding:17px}.grid2,.grid3,.essence-stage,.mirror-grid,.contra-stage,.thought-grid,.school-grid,.para-row,.paradigm-grid,.worldview-stage,.pingpong-stage,.realm-grid,.reflect-grid{grid-template-columns:1fr}.sec-head{gap:10px}.sec-num{width:40px;height:40px;font-size:16px}.nav .wrap{padding-left:14px;padding-right:14px}.question-box .qtext{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<style>
+/* ===== 全站统一顶栏（由 build_chapters.py 注入，不改动原有工具样式） ===== */
+.site-topbar{background:#0f1d3d;color:#fff;position:relative;z-index:60;border-bottom:3px solid #e8663c}
+.site-topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.site-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.site-logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#e8663c,#c8912a);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:0 0 auto;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.site-brand-txt{display:flex;flex-direction:column;line-height:1.25}
+.site-brand-txt b{font-size:14px;letter-spacing:.3px}
+.site-brand-txt small{font-size:11px;color:#9fb3d9}
+.site-topnav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.site-topnav a{font-size:12.5px;color:#d4e0f7;text-decoration:none;padding:6px 10px;border-radius:7px;transition:.18s;white-space:nowrap}
+.site-topnav a:hover{background:rgba(255,255,255,.13);color:#fff}
+.site-sep{width:1px;height:18px;background:rgba(255,255,255,.22);margin:0 4px}
+.site-lecture{font-size:12px;color:#ffd98a;font-weight:700;padding:5px 9px;background:rgba(255,217,138,.12);border-radius:7px;white-space:nowrap}
+.site-topnav a.disabled{opacity:.32;pointer-events:none}
+@media(max-width:680px){.site-brand-txt b{font-size:12.5px}.site-topnav{gap:3px}.site-topnav a{font-size:11.5px;padding:5px 7px}.site-sep{display:none}}
+</style>
+
+<style>:focus-visible{outline:3px solid #ce6816!important;outline-offset:3px}
+html{scroll-padding-top:74px;overflow-wrap:anywhere}
+section[id]{scroll-margin-top:6px}
+.site-topbar .wrap{padding-block:12px}
+.site-topnav a{font-size:14px}
+.site-topnav a:last-child{background:#ffffff20}
+#practice .tool{line-height:1.85}
+#practice p{margin:.8em 0}
+#practice h3{font-size:19px;color:#173663}
+.labColumns{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.labBox{background:#edf5f7;border-radius:14px;padding:20px;min-width:0}
+.labBox label{display:block;font-weight:bold}
+.labBox output{float:right;color:#075b58}
+.labBox input{width:100%;margin:13px 0 20px;accent-color:#096965}
+#outCase{font-size:32px;color:#075b58}
+.caseQ{border-top:1px solid #cbd6e1;padding:14px 0}
+.caseQ button,#labResetAll,#lessonDone,#saveNotes,#copyReflection,.endLinks a{font:inherit;font-weight:600;font-size:14px;border:1px solid #c1d0de;background:#fff;color:#163964;padding:9px 14px;border-radius:9px;cursor:pointer;margin:4px 5px 4px 0;white-space:normal}
+.caseQ button[aria-pressed=true],#lessonDone,.endLinks a:last-child{background:#105451;color:white}
+.answerCase,#copyMsg,#lessonMsg{color:#095956}
+#practice summary{cursor:pointer;font-weight:bold;color:#135998}
+.endLinks{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-block:26px}
+.endLinks a{text-decoration:none}
+#copyMsg{display:block;flex-basis:100%}
+#reflectionOutput{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:740px){.labColumns{grid-template-columns:1fr}.site-topnav a{padding:6px 5px;font-size:13px}.site-topnav{gap:5px}.site-topbar .wrap{gap:6px}.site-sep{display:none}.site-brand-txt small{display:none}.tool,.panel,.sec-head>div{min-width:0}.nav .wrap{scrollbar-width:thin}}
+@media print{.endLinks,#labResetAll,#copyReflection,#saveNotes,.site-topbar,nav.nav{display:none}}
+.boundaryQ{border-left:3px solid #0e776e;padding:12px 15px;margin-bottom:16px;background:#eef7f6;color:#154c50;font-size:15px;line-height:1.8}
+.boundaryQ summary{font-weight:650;cursor:pointer}
+.boundaryQ p{margin-top:8px}
+.evidence-card:not([data-window]){cursor:default}
+.caseExpand{cursor:pointer;min-width:0}
+.caseExpand:hover{box-shadow:inset 0 0 0 2px #25847b}
+.caseExpand .moreCase[hidden]{display:none!important}
+.caseExpand[aria-expanded=true]{height:auto;max-height:none}
+.caseToggle{font-size:13px;display:block;width:fit-content;margin:8px 0 4px;padding:3px 9px;color:#14544e;background:#e3f1ef;border-radius:6px;line-height:1.55}
+.moreCase{font-weight:400;line-height:1.85;font-size:15px;margin-top:8px}
+.road-step.caseExpand{flex-wrap:wrap}.road-step.caseExpand>div:nth-child(2){flex:1;min-width:120px}
+.steril-card .chain>div{margin:12px 0}
+@media print{.caseExpand .moreCase[hidden]{display:block!important}.caseToggle{display:none}}
+.quickCheck{background:#155951;border:none;border-radius:6px;color:white;font:inherit;margin-top:10px;cursor:pointer;padding:6px 13px}
+</style></head>
+<body>
+
+<div class="site-topbar" role="region" aria-label="全站导航">
+  <div class="wrap">
+    <a class="site-brand" href="../index.html" title="返回课程首页">
+      <span class="site-logo">宏</span>
+      <span class="site-brand-txt"><b>宏观经济学：中国视角</b><small>西藏大学 · 庞洪伟教授</small></span>
+    </a>
+    <nav class="site-topnav" aria-label="站点导航">
+      <a href="../index.html">课程首页</a>
+      <a href="../index.html#course-map">课程地图</a>
+      <span class="site-sep"></span>
+      <a class="site-prev" href="lecture-12.html">← 上一讲</a>
+      <span class="site-lecture">第 13 / 15 讲</span>
+      <a class="site-next" href="lecture-14.html">下一讲 →</a>
+    <a href="#practice">课后练习</a></nav>
+  </div>
+</div>
+
+<header class="hero"><div class="wrap">
+  <span class="badge">宏观经济学：中国视角 · 第13讲</span>
+  <h1>后危机时代中国金融的运行逻辑<br><span class="hl">互动教学工具箱</span></h1>
+  <p class="sub">全课程收官：课件讲"术"——金融是实体的镜子、后危机十几年堵与绕的运行逻辑；讲义讲"道"——统治世界的是思想，批判就是澄清前提、划定界限。把二者合起来，才算真正"做工具的主人，而不是奴隶"。</p>
+  <div class="meta"><span>🎯 <b>两大层面</b></span><span>🎮 <b>12个互动工具</b></span><span>🔍 <b>批判=澄清前提</b></span><span>🏓 <b>乒乓球模型</b></span></div>
+</div></header>
+<nav class="nav" aria-label="页面导航"><div class="wrap">
+<a href="#overview"><span class="n">◎</span>总览</a><a href="#t1"><span class="n">1</span>金融本质</a><a href="#t2"><span class="n">2</span>实体镜子</a><a href="#t3"><span class="n">3</span>同一个残差</a><a href="#t4"><span class="n">4</span>凯恩斯命题</a><a href="#t5"><span class="n">5</span>供给vs需求</a><a href="#t6"><span class="n">6</span>三次范式</a><a href="#t7"><span class="n">7</span>库恩革命</a><a href="#t8"><span class="n">8</span>看中国错在哪</a><a href="#t9"><span class="n">9</span>三策与正反馈</a><a href="#t10"><span class="n">10</span>乒乓球模型</a><a href="#t11"><span class="n">11</span>堵绕时间线</a><a href="#t12"><span class="n">12</span>工具三境界</a><a href="#questions">讨论题</a><a href="#reflection">课堂反思</a><a href="#practice">课后练习</a><a href="#guide">教师指南</a>
+</div></nav>
+
+<section id="overview"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">◎</div><div><h2>本讲定位与互动工具总览</h2><p>课件（术）：后危机时代中国金融的运行逻辑；讲义（道）：中国经济现象的思想溯源。前十二讲讲机制，这一追问机制背后人脑子里的想法。</p><span class="tag">教学主线：金融运行逻辑 → 同一数据的两种解释 → 思想溯源 → 做工具的主人</span></div></div>
+ <div class="ov">
+  <div class="c"><div class="k">层面一 · 术（课件）</div><h3>金融是实体的镜子</h3><p>金融本质是储蓄向投资转移；失衡的实体带来失衡的金融；后危机十几年"堵与绕"的完整链条。</p></div>
+  <div class="c"><div class="k">层面二 · 道（讲义）</div><h3>统治世界的是思想</h3><p>批判=澄清前提、划定界限；供给需求两百年之争；三次范式与库恩革命；世界观决定处方。</p></div>
+  <div class="c"><div class="k">收官 · 工具观</div><h3>做工具的主人</h3><p>三策与需求魔术、乒乓球模型、三个工具境界——从问题出发，批判地学习，实事求是地运用。</p></div>
+ </div>
+ <div class="note"><b>材料使用说明：</b>本工具箱依据第13讲课件《后危机时代中国金融的运行逻辑》（PPT共30页）与第13讲讲义《中国经济现象的思想溯源》制作，并吸收第6讲讲义（国际货币体系）、第7讲讲义（货币创造）、第10讲讲义（非常规政策与堵绕主线）、第11讲讲义（开放经济）、第12讲讲义（实体金融镜像与四种情景）。课件覆盖金融本质、金融是实体的镜子、后危机金融乱象时间线（四万亿→票据→影子银行→钱荒→股灾→债市→去杠杆→包商→LPR改革）；思想溯源的全部内容来自讲义。课件与讲义主题各有侧重（术与道），工具箱按逻辑整合，非逐页对应。</div>
+ <div class="note warn"><b>口径与立场提醒：</b>增长计量分解、社融、债务率、信用利差等数字为材料引用的特定年份数据（源Wind/万得、IMF、BIS）。"新新古典综合是对凯恩斯的阉割""潜在产出估计文献全错""去产能形成恶性循环""人民币国际化不应取代美元"等为讲者立场或判断；思想史梳理中"不能把经典作家每句话当金科玉律"。课堂宜呈现理由、边界与不同评价。</div>
+</div></section>
+
+<section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>金融的本质 · 把未动用的购买力转给投资者</h2><p>对应课件第2—3页：金融是把资源从储蓄者转移给投资者。</p><span class="tag">三种货币环境下的共同本质</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>以物易物下银行转移实物储蓄（种子）；黄金下转移黄金代表的购买力；法币下银行虽能凭空创造货币，但要不推升通胀，必须有储蓄者方"货币没被花出去"的购买力沉淀——银行信贷正是把这部分未动用的购买力转移给投资方。</div></div>
+ <div class="essence-stage"><div class="essence-card"><div class="em">🌾 以物易物</div><h3>转移实物</h3><p>把种子从储蓄者转给投资者；消费借贷总量为0（相互抵消）。</p></div><div class="essence-card"><div class="em">🥇 黄金货币</div><h3>转移购买力</h3><p>转移的实质是黄金代表的实物购买力；货币只是面纱。</p></div><div class="essence-card"><div class="em">💴 法币体系</div><h3>转移未动用购买力</h3><p>有储蓄沉淀才能放贷不通胀；信贷是把沉淀的购买力转给投资方。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：法币体系下银行能无中生有创造货币，是否意味着可以无限放贷？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-ess="yes">能，货币可凭空创造</button><button class="choice" type="button" data-ess="no">不能，须有储蓄者未动用的购买力，否则通胀失控</button></div><div class="feedback" id="essFeedback" aria-live="polite"></div></div>
+ <div class="note">古典萨伊定律假设利率变化让储蓄转化为投资（利率下降→减少储蓄、增加消费）——前提是储蓄者对利率有反应。中国储蓄者不在乎利率，低利率不会让他们多消费，这是理解后面所有问题的关键。</div>
+</div></div></section>
+
+<section id="t2"><div class="wrap"><div class="sec-head"><div class="sec-num">2</div><div><h2>金融是实体的镜子 · 主要矛盾在哪里</h2><p>对应课件第4页：失衡的实体经济带来失衡的金融体系。</p><span class="tag">点击两边，看镜像对应关系</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>中国诸多金融现象根源在实体：M2/GDP攀升源于高储蓄导致购买力未充分发挥；储蓄过剩带来银行大量可贷资金沉淀；储蓄者不因利率下降而增加支出。主要矛盾是：实体失衡带来的融资流动失衡，与政府不认可这种失衡之间的矛盾——市场无形之手与政府有形之手的持续博弈。</div></div>
+ <div class="mirror-grid"><div class="mirror-card"><h3>🏛️ 实体经济（身体）</h3><div class="chain">高储蓄、消费不足<br><b>↓</b>企业不分红、居民财产性收入少<br><b>↓</b>购买力沉淀、利率低<br><b>↓</b>银行有大量可贷资金</div></div><div class="mirror-card"><h3>🪞 金融体系（镜子）</h3><div class="chain">M2/GDP持续攀升<br><b>↓</b>银行放贷能力强、意愿高<br><b>↓</b>资金流向基建地产<br><b>↓</b>监管堵、资金绕、乱象生</div></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：后危机时代中国金融运行的主要矛盾是什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-mirror="tech">金融机构技术不先进</button><button class="choice" type="button" data-mirror="game">实体失衡的融资流动 vs 政府不认可 → 持续博弈</button></div><div class="feedback" id="mirrorFeedback" aria-live="polite"></div></div>
+ <div class="note">改镜子没用，得改身体。有形之手对货币政策传导路径的多种干预，催生了各种金融乱象——这是第12讲"堵与绕"主线在制度层面的概括。</div>
+</div></div></section>
+
+<section id="t3"><div class="wrap"><div class="sec-head"><div class="sec-num">3</div><div><h2>同一个残差，两种解释 · 批判的第一个例子</h2><p>对应讲义：增长计量把实际产出代入生产函数，隐含Y=Y*假设。</p><span class="tag">点击两种冲击，看相同的数字</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>增长计量想分析潜在产出，但生产能力不可观测，实际带入的是可观测GDP——隐含假设"实际产出＝潜在产出"。若经济长期需求不足，这个假设不成立。供给收缩与需求收缩会得到相同的残差下降，但政策处方完全相反。</div></div>
+ <div class="contra-stage"><div class="contra-card active" data-shock="supply"><h3>🔧 供给收缩</h3><p>资本劳动未变，技术/供给能力下降，产出下降→残差下降可解释为狭义技术下降。</p><div class="out">产量↓ 价格↑ 残差↓ → 处方：扩张供给</div></div><div class="contra-card" data-shock="demand"><h3>📉 需求收缩</h3><p>供给能力未变，需求曲线左移，产出与价格同时下降→回归仍把产出下降归入残差。</p><div class="out">产量↓ 价格↓ 残差↓ → 处方：扩大需求</div></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：残差下降就一定是技术退步、要扩张供给吗？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-res="yes">是，残差就是技术</button><button class="choice" type="button" data-res="no">不一定，可能是需求不足；误判会加大通缩压力</button></div><div class="feedback" id="resFeedback" aria-live="polite"></div></div>
+ <div class="note">讲者建议动手：拿一张纸把"供给收缩"和"需求收缩"两条路径各画一遍，标出产量、价格、残差三个变量走向。画完就明白——同一个数字可以有两个解释，解释错了政策就错。增长计量数据示例：2009—2023年GDP平均增速约7.0%，较2003—2008年下降约4.4个百分点，其中技术约3.9个百分点。</div>
+</div></div></section>
+
+<section id="t4"><div class="wrap"><div class="sec-head"><div class="sec-num">4</div><div><h2>凯恩斯命题 · 统治世界的是思想</h2><p>对应讲义：《通论》最后一段；思想来自实践也来自理论，但要与本国实际结合。</p><span class="tag">判断：照搬最隐蔽的形式是什么</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>凯恩斯说思想家和政治哲学家的思想力量之大出乎意料，统治世界的正是思想；更危险的是思想而非既得利益。任何经济现象追到最深处都可回溯到人的想法。但思想来自实践也来自理论——理论必须联系实际，反对教条主义。</div></div>
+ <div class="thought-grid"><div class="thought-card"><div class="who">凯恩斯《通论》</div><h3>思想的力量</h3><p>追到最深处是人的想法；政策是水流，思想是水源。</p></div><div class="thought-card"><div class="who">毛泽东《论十大关系》</div><h3>理论联系实际</h3><p>学习普遍真理并与本国实际结合；反对抽象教条地学理论。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断："照搬西方理论"最隐蔽的形式是什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-copy="conclusion">抄结论</button><button class="choice" type="button" data-copy="premise">抄前提（如"市场能出清"），忽略中国储蓄过剩的现实</button></div><div class="feedback" id="copyFeedback" aria-live="polite"></div></div>
+ <div class="critique-box"><div class="big">批判 = 澄清前提、划定界限</div><div class="cap" style="font-size:12px;color:var(--muted);margin-top:6px">吴晓明：给理论画一张地图——从哪儿出发、能走多远、出了边界就不算数。</div></div>
+</div></div></section>
+
+<section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>经济学两百年 · 供给派 vs 需求派</h2><p>对应讲义：一条贯穿始终的线索——经济运行在生产可能性边界上，还是边界内。</p><span class="tag">点击阵营，看完整逻辑</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>思想史可看作供给派与需求派长期争论史：供给派通常也是市场派（相信市场有效、强调供给结构长期增长）；需求派通常也是政府派（有效需求可能长期不足、强调需求管理）。学理化分歧只有一句话：经济运行在边界上，还是长期在边界内。</div></div>
+ <div class="school-grid"><div class="school-card supply" data-school="supply"><h3>🏭 供给派 / 市场派</h3><div class="ppl">斯密 → 萨伊 → 古典主流 → 哈耶克</div><p>分工与看不见的手；萨伊定律"生产为产品创造需求"；灵活利率让储蓄全变投资；政府只需守夜人。</p></div><div class="school-card demand" data-school="demand"><h3>🏛️ 需求派 / 政府派</h3><div class="ppl">马尔萨斯 → 马克思 → 凯恩斯</div><p>有效需求=购买愿望+购买力；有钱者不花、想花者没钱；工资刚性、储蓄不等于投资；政府要做需求管理。</p></div></div>
+ <div class="panel" id="schoolDetail" style="margin-top:14px"><h3 id="schoolTitle">点击阵营查看关键论证</h3><p id="schoolText">答"经济总在边界上"就站供给派；答"不一定"就站需求派。</p></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：萨伊定律"供给创造需求"漏掉了什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-say="ok">逻辑严密，无遗漏</button><button class="choice" type="button" data-say="leak">漏了"做馒头的人把钱存起来不花"，别人馒头卖不出去</button></div><div class="feedback" id="say13Feedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t6"><div class="wrap"><div class="sec-head"><div class="sec-num">6</div><div><h2>三次范式 · 从古典到新新古典综合</h2><p>对应讲义：凯恩斯革命、理性预期革命与两次综合。</p><span class="tag">点击阶段，看世界观如何演变</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>凯恩斯之前是古典经济学（市场信仰）；凯恩斯革命后形成新古典综合（凯恩斯需求管理+古典市场信仰+菲利普斯曲线，IS-LM，把经济看成机器——第一重境界）；1970年代滞胀后理性预期革命，形成新新古典综合（微观基础、长期市场有效、短期摩擦偏离，新凯恩斯模型——第二重境界）。</div></div>
+ <div class="para-row"><div class="para-card" data-para="classic"><div class="yr">凯恩斯之前</div><h3>古典经济学</h3><p>斯密、李嘉图、密尔 + 边际革命后的马歇尔等；主流高度信仰市场效率。</p></div><div class="para-card active" data-para="neo"><div class="yr">凯恩斯革命后</div><h3>新古典综合</h3><p>萨缪尔森；需求管理+市场信仰+菲利普斯曲线；IS-LM；经济是机器（第一重境界）。</p></div><div class="para-card" data-para="newneo"><div class="yr">理性预期革命后</div><h3>新新古典综合</h3><p>微观基础、长期有效、短期摩擦；新凯恩斯模型；打通宏微观（第二重境界）。</p></div></div>
+ <div class="panel" id="paraDetail" style="margin-top:14px"><h3 id="paraTitle">新古典综合：经济是一台需要调控的机器</h3><p id="paraText">宏观经济学家的任务是搞清机器结构和参数，写一本调控手册。宏观与微观割裂——讲者所说的第一重境界。</p></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：讲者为什么说新凯恩斯主义是对凯恩斯思想的"阉割"？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-castrate="model">模型结构错了</button><button class="choice" type="button" data-castrate="words">把"无效是常态、有效是特例"颠倒成"有效是常态、无效是特例"</button></div><div class="feedback" id="castrateFeedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t7"><div class="wrap"><div class="sec-head"><div class="sec-num">7</div><div><h2>库恩的科学革命 · 范式内外为何难对话</h2><p>对应讲义：常规科学、范式、危机与革命；"革命前的鸭子变成兔子"。</p><span class="tag">判断：范式的本质是什么</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>库恩：常规科学建立在过去成就（范式）上，范式界定合理问题与方法；范式能消化多数反常，但有些反常无法在框架内解决就出现危机，科学革命即范式转换。宏观经济学几十年里已有两次范式革命：凯恩斯革命、理性预期革命。范式是一套世界观——范式内外对话艰难，因为要挑战对方根深蒂固且未必自觉的隐含假设。</div></div>
+ <div class="paradigm-grid"><div class="paradigm-card"><div class="k">常规科学</div><h3>范式界定问题与方法</h3><p>科学共同体以共同范式为基础；学校学习主要是掌握共同体的范式与规则。民科与共同体难对话，因为缺乏共同范式。</p></div><div class="paradigm-card"><div class="k">危机与革命</div><h3>范式转换</h3><p>水星近日点进动→广义相对论；革命前世界里的鸭子，革命后变成兔子。范式选择无高于共同体的标准。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：范式像什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-kuhn="data">一堆数据</button><button class="choice" type="button" data-kuhn="world">一套世界观（游戏规则+球拍），不同范式各说各话</button></div><div class="feedback" id="kuhnFeedback" aria-live="polite"></div></div>
+ <div class="note warn">拉卡托斯批评库恩把科学革命说成非理性的"暴民心理学"。当前中国经济讨论困难，很大程度上因为许多人盲目接受西方主流范式——换范式，同一组数据会得出相反结论。</div>
+</div></div></section>
+
+<section id="t8"><div class="wrap"><div class="sec-head"><div class="sec-num">8</div><div><h2>把主流范式拿来用 · 看中国为什么错</h2><p>对应讲义：新新古典综合看中国必然得出"调结构重于稳增长"。</p><span class="tag">切换世界观，看同一数据的相反处方</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>新新古典综合假设实际产出围绕潜在产出波动、很快回归，政策只在偏离时加速收敛；长期由劳动资本技术决定。用它看中国必然得出：减速是潜在产出放缓、是供给问题、应"调结构重于稳增长"。讲者认为错在前提：中国长期需求不足，实际产出长期低于潜在产出，不是围绕波动——滤波法、生产函数法估计全错，原因不在技术而在前提与现实不符。</div></div>
+ <div class="worldview-stage"><div class="worldview-card active" data-world="main"><h3>新新古典综合的世界观</h3><p>实际产出围绕潜在产出波动，短期偏离很快回归；潜在产出=实际产出的长期趋势。</p><div class="rx">结论：减速是供给面问题 → 调结构重于稳增长、不刺激需求</div></div><div class="worldview-card" data-world="author"><h3>讲者的世界观</h3><p>中国长期需求不足，实际产出长期低于潜在产出，不是围绕波动；储蓄过剩、企业不分红。</p><div class="rx">结论：核心是需求不足 → 收入分配的市场化调节</div></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：用"过去十年GDP平均"估潜在产出，问题在哪？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-pot="method">计算方法不精确</button><button class="choice" type="button" data-pot="premise">前提错了——若一直在节食，平均值只说明有多饿</button></div><div class="feedback" id="potFeedback" aria-live="polite"></div></div>
+ <div class="note good">同一组数据，放进不同世界观得出相反结论——争论往往不在数据，而在前提。林毅夫关于中国有能力实现更高增速的判断，讲者认为正体现了这种差距。</div>
+</div></div></section>
+
+<section id="t9"><div class="wrap"><div class="sec-head"><div class="sec-num">9</div><div><h2>上中下三策 · 需求可以被创造</h2><p>对应讲义：需求面做加法 vs 供给面做减法；寡妇之坛与正反馈。</p><span class="tag">三策对照 + 需求魔术</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>面对需求不足只有两类方向：需求面做加法，或供给面做减法。上策从收入分配源头化解（全民国企持股）；中策不调分配、政策强行刺激（基建地产）；下策供给面被动做减法（去产能、失业、通缩）。需求不足时还在供给面做加法只会加剧问题。</div></div>
+ <div class="grid3"><div class="panel" style="border-top:4px solid var(--green)"><h3>✅ 上策</h3><p>调节收入分配，全民国企持股把国有资产回报导向居民；从源头化解需求不足。</p></div><div class="panel" style="border-top:4px solid var(--gold)"><h3>⚖️ 中策</h3><p>不调分配，用政策刺激基建地产稳住经济；讲者认为这种杠杆上升不会带来危机。</p></div><div class="panel" style="border-top:4px solid var(--red)"><h3>❌ 下策</h3><p>需求面不做加法，供给面被动减法：去产能、企业倒闭、长期通缩。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：需求不足时继续在供给面做加法（扩大产能），会怎样？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-policy="add">好，扩大供给拉动增长</button><button class="choice" type="button" data-policy="bad">加剧问题——越投越过剩，价格更低</button></div><div class="feedback" id="policyFeedback" aria-live="polite"></div></div>
+ <div class="reveal" id="widowReveal">凯恩斯"寡妇之坛"比喻企业家财富怎么花也花不完：需求不足时支出创造收入、收入又创造需求。中国案例：多数国家投资占GDP与经常账户顺差负相关（储蓄给定），中国却正相关——国内储蓄越多用于投资、顺差越大，讲者称"中国的寡妇之坛"：需求越创造越强，储蓄反而越多。克鲁格曼"成功的商人不理解宏观经济"：企业产品主要卖给外部人，经济产出主要卖给内部人——把企业经验搬到国家账本上是常见错误。</div>
+ <div style="text-align:center;margin-top:12px"><button class="btn secondary" type="button" id="revealWidow">展开"寡妇之坛"与需求魔术</button></div>
+</div></div></section>
+
+<section id="t10"><div class="wrap"><div class="sec-head"><div class="sec-num">10</div><div><h2>乒乓球模型 · 中国经济为何不会自动回归</h2><p>对应讲义：宋国青乒乓球模型 vs 主流阻尼震荡。</p><span class="tag">滑动观察：阻尼会停，乒乓球不会</span></div></div>
+<div class="tool"><details class="boundaryQ"><summary>辨析　融资从一种渠道转向另一种渠道，债务风险就降低了吗？</summary><p>按最终借款人合并融资余额，区分借新还旧、追加杠杆和期限延长。比对新旧债务的现金流，再判断违约风险变化。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>后凯恩斯核心是需求面存在自我强化正反馈：投资扩张→投资品需求利润上升→更愿投资→继续扩张直到过热；投资收缩→需求利润下降→更不敢投资→继续收缩直到通缩。宋国青：主流认为经济像阻尼震荡围绕潜在产出波动（自己会停）；中国更像乒乓球，自发向过热或过冷冲去，需要宏观调控用球拍不断打回来。</div></div>
+ <div class="pingpong-stage"><div><div class="range-row" style="grid-template-columns:1fr auto"><label for="pp13">经济偏离方向</label><output id="pp13Out">过热</output></div><input id="pp13" type="range" min="0" max="100" step="5" value="80" style="width:100%;accent-color:var(--accent)"><div class="pingpong-bars"><div class="pp-row"><span>阻尼震荡</span><div class="track"><div class="zone"></div><div class="dot" id="ppDot" style="left:0%"></div></div><span>自己会停</span></div><div class="pp-row"><span>乒乓球</span><div class="track"><div class="zone"></div><div class="dot" id="ppDot2" style="left:0%"></div></div><span>持续偏离</span></div></div></div>
+ <div class="panel"><h3>正反馈的两条路</h3><p>扩张：投资↑→需求利润↑→更愿投资→过热；收缩：投资↓→需求利润↓→更不敢投资→通缩。去产能、地方化债若靠削减支出，会让收入需求一起降——债反而更难化（1998—2002走出通缩靠WTO外需，不是产能去干净）。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：去产能是简单算术吗？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-cap="simple">是，关钢厂产能就降了</button><button class="choice" type="button" data-cap="chain">不是，会让工人失业、需求下降，形成恶性循环</button></div><div class="feedback" id="capFeedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t11"><div class="wrap"><div class="sec-head"><div class="sec-num">11</div><div><h2>后危机金融运行时间线 · 堵与绕的完整逻辑</h2><p>对应课件第6—30页：十几年的事件是同一股力量在不同出口的冲撞。</p><span class="tag">点击节点，看"堵在哪、绕到哪"</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div>把事件按时间排一遍，它们不是孤立的事，而是同一股资金势能与监管博弈的交锋。这条线是第10、12讲主线的完整版，并补上2018去杠杆、包商银行与LPR改革。</div></div>
+ <div class="timeline" id="tl13"></div>
+ <div class="hypothesis" style="margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：2018年强力去杠杆后，民企为何更困难？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-delever="gov">去杠杆只针对国企</button><button class="choice" type="button" data-delever="spill">清查非标收紧融资、信用利差攀升、民企杠杆率反升亏损上扬</button></div><div class="feedback" id="deleverFeedback" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="t12"><div class="wrap"><div class="sec-head"><div class="sec-num">12</div><div><h2>做工具的主人 · 三个境界</h2><p>对应讲义结语：有问题意识、批判性学习、理论联系实际。</p><span class="tag">全课程收官：从工具奴隶到工具主人</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>我们生活在物质世界，更生活在一种世界观里——世界观像有色眼镜，帮我们看清一些，也让我们看不到另一些。新新古典综合不是真理，只是有限真理逼近无限真理的一步。从问题出发、批判地学习、实事求是地运用，才能成为工具的主人。</div></div>
+ <div class="realm-grid"><div class="realm-card"><div class="no">1</div><h3>手里有把榔头</h3><p>看什么都像钉子，且不知榔头什么牌子。</p></div><div class="realm-card"><div class="no">2</div><h3>知道有多种工具</h3><p>懂得按情境选用合适的工具。</p></div><div class="realm-card"><div class="no">3</div><h3>能发明新工具</h3><p>老工具都解决不了时，能造出新工具。</p></div></div>
+ <div class="hypothesis" style="margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：本课程的根本问题意识是什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-question="model">掌握IS-LM等模型</button><button class="choice" type="button" data-question="nation">如何保证中华民族伟大复兴继续在轨——需跨学科回答</button></div><div class="feedback" id="questionFeedback" aria-live="polite"></div></div>
+ <div class="note good">三句话收官：有问题意识（从萦绕内心的真问题出发）、批判性学习（搞清前提与边界）、理论联系实际（带入实践再用实践修正）。以吴晓明的话作结：把握前提与界限，并与现实的前提与界限对照，才能批判性地运用——哲学的时代使命就在倡导批判性思想。</div>
+</div></div></section>
+
+<section id="questions"><div class="wrap"><div class="sec-head"><div class="sec-num">?</div><div><h2>课堂讨论题抽题器 · 全课程思想复盘</h2><p>综合讲义26道讨论题精选，一轮不重复。</p><span class="tag">第3、4题强烈建议动手画两条路径</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>抽题后给1分钟独立思考，按"观点—机制—前提—边界"四步回答。本讲题目偏思想与批判，重点不是背结论，而是说清前提。</div></div>
+ <div class="question-box"><div class="qno" id="questionNo">本轮尚未抽题</div><div class="qtext" id="questionText">点击下方按钮，抽取一道第13讲讨论题。</div><div class="hint" id="questionHint">抽题后将显示思考线索，不直接给出标准答案。</div></div>
+ <div class="choice-row" style="margin-top:14px"><button class="btn" type="button" id="drawQuestion">🎲 抽一道题</button><button class="btn secondary" type="button" id="shuffleQuestions">重新洗牌</button></div><div class="feedback" id="questionStatus" aria-live="polite">本轮共12题，抽过的题目不会重复。</div>
+</div></div></section>
+
+<section id="reflection"><div class="wrap"><div class="sec-head"><div class="sec-num">✍</div><div><h2>课堂反思 · 你自己的思想地图</h2><p>对应讲义结语：世界观像有色眼镜；成为工具的主人。</p><span class="tag">三句话完成全课程学习闭环</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>本讲是收官，反思应落到自己身上：我原来戴着哪副眼镜？哪个前提被我当成了理所当然？下次遇到经济争论，我会先问什么？</div></div>
+ <div class="reflect-grid"><div><label for="beforeText">1. 我曾把什么当前提……</label><textarea id="beforeText" placeholder="写下曾被我当成理所当然的理论前提"></textarea></div><div><label for="afterText">2. 现在我明白了……</label><textarea id="afterText" placeholder="写下被澄清的前提或被划定的边界"></textarea></div><div><label for="evidenceText">3. 面对下一个争论，我会先问……</label><textarea id="evidenceText" placeholder="写下你的问题意识与追问清单"></textarea></div></div><div class="choice-row" style="margin-top:12px"><button class="btn" type="button" id="makeReflection">生成反思摘要</button><button id="copyReflection" type="button">复制摘要</button><button id="saveNotes" type="button">下载摘要</button><button class="btn ghost" type="button" id="clearReflection">清空</button></div><span id="copyMsg" role="status"></span><div class="output" id="reflectionOutput" aria-live="polite"></div>
+</div></div></section>
+
+<section id="practice" data-n="13"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">练</div><div><h2>融资渠道变化后，风险去了哪里？</h2><p>课后拓展 · 金融监管、社会融资规模、表外融资、期限错配</p></div></div>
+ <div class="tool"><div class="labColumns"><div><h3>从案例到模型</h3><p>一家企业的短期融资到期，改用银行长期贷款置换。报表中的银行贷款上升了，但企业并没有因此多建一条生产线。</p><p>比较不同渠道时，先确认最终借款人，再合并其债务。置换可能延长期限、降低利息，也可能把风险转移给新的资金提供者。</p><p>假定期初债务100亿元，只有两种变动。银行发放新贷款，同时企业偿还原有非银行融资。两类融资无交叉重复。</p></div>
+ <div class="labBox"><label for="caseX">新增银行贷款（亿元）<output id="xVal"></output></label><input type="range" id="caseX" min="0" max="100" value="60" step="5"><label for="caseY">偿还原融资（亿元）<output id="yVal"></output></label><input type="range" id="caseY" min="0" max="100" value="60" step="5"><div aria-live="polite">期末债务余额<br><b id="outCase"></b> 亿元</div><div>100 + 新贷款 − 偿还额</div><small>模拟数据，仅用于比较情景。结果最多保留两位小数。</small></div></div>
+ <h3>检验你的判断</h3><div class="caseQ"><b>银行贷款余额上升足以证明企业净融资增加。</b><br><button data-ok="0" aria-pressed="false">正确</button><button data-ok="1" aria-pressed="false">错误</button><p class="answerCase" aria-live="polite" hidden><strong></strong>其他渠道的余额可能同步下降，必须核对合并口径。</p></div><div class="caseQ"><b>用五年期贷款全额置换三个月借款，最直接改变的是什么？</b><br><button data-ok="1" aria-pressed="false">债务期限结构</button><button data-ok="0" aria-pressed="false">企业厂房面积</button><p class="answerCase" aria-live="polite" hidden><strong></strong>置换直接改变偿还时间，实际投资需要单独查证。</p></div>
+ <details><summary>课堂追问 · 若债务总额不变，怎样判断融资环境是否改善？</summary><p>比较置换前后的期限、综合利率、担保条件和未来一年到期额。</p></details><p>查证线索　中国人民银行社会融资规模增量与存量统计，核对各期统计范围。</p>
+ <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
+ <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section>
+<section id="guide"><div class="wrap"><div class="sec-head"><div class="sec-num">教</div><div><h2>教师使用指南 · 材料对应与授课提醒</h2><p>工具箱不替代课件和讲义，而是把"术"与"道"转化为可操作的课堂任务。</p></div></div>
+<div class="tool"><div class="guide-grid">
+ <div class="guide-card"><h3>建议课堂使用顺序</h3><ul><li>术：金融本质、实体镜子、后危机时间线（工具1、2、11）。</li><li>批判入门：同一个残差、凯恩斯命题（工具3、4）。</li><li>道：两百年之争、三次范式、库恩革命、看中国（工具5—8）。</li><li>收官：三策正反馈、乒乓球、工具三境界（工具9、10、12）。</li><li>抽题器与三句话反思。</li></ul></div>
+ <div class="guide-card"><h3>课件PPT页码对应（共30页）</h3><ul><li>第2—4页：金融本质三种环境、金融是实体的镜子。</li><li>第5—13页：四万亿、票据、利率市场化与影子银行、钱荒。</li><li>第14—23页：43号文、堰塞湖、股灾杠杆、债市去杠杆。</li><li>第24—28页：2018去杠杆、非标清查、包商银行、民企杠杆与亏损。</li><li>第29—30页：LPR改革与银行间市场态度转变。</li></ul></div>
+ <div class="guide-card"><h3>讲义与配套讲义</h3><ul><li>第13讲讲义：凯恩斯命题、批判、两百年之争、三次范式、库恩革命、看中国、三策、寡妇之坛、乒乓球、工具境界（道，主体）。</li><li>第12讲：实体金融镜像与四情景（承接工具2）。</li><li>第10讲：堵绕主线、非常规政策（承接工具11）。</li><li>第6/7/11讲：国际货币体系、货币创造、开放经济（支撑）。</li></ul></div>
+ <div class="guide-card"><h3>授课前须注意</h3><ul><li>本讲课件（术）与讲义（道）主题各有侧重，务必讲清二者关系：金融运行逻辑背后的思想根源。</li><li>"阉割""潜在产出估计全错""去产能恶性循环""不应取代美元"等为讲者立场，呈现理由与反驳。</li><li>增长计量、社融、信用利差等数字为特定年份数据，标明年份。</li><li>强烈建议课堂动手：画"供给vs需求收缩"两条路径，体会同一数字两种解释。</li></ul></div>
+</div>
+<div class="note warn"><b>数据使用原则：</b>工具箱保留原始材料中的历史数据与讲者判断，不擅自把不同年份、不同口径的数据拼接。若用于公开课件、论文或政策报告，应回到Wind（万得）、IMF、BIS等原始来源复核。</div>
+<div class="note"><b>运行说明：</b>本工具箱为单文件HTML，无需联网、无需安装插件。下载后用Chrome、Edge等现代浏览器打开即可。刷新页面可恢复初始状态；课堂输入均在当前页面内运行，不会上传或保存。</div>
+</div></div></section>
+<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="lecture-12.html">← 上一讲</a><a href="#reflection">课堂反思</a><a href="lecture-14.html">下一讲 →</a></div><footer><div class="wrap">西藏大学《宏观经济学：中国视角》· 第13讲互动教学工具箱｜教学辅助材料，概念和数据以正式课件、讲义及可核验来源为准</div></footer>
+<button id="backTop" type="button" aria-label="返回顶部">↑</button>
+
+<script>
+'use strict';
+const $ = (s,root=document)=>root.querySelector(s);
+const $$ = (s,root=document)=>Array.from(root.querySelectorAll(s));
+const setText=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=String(value)};
+
+/* Tool 1: essence of finance */
+$$('[data-ess]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-ess]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.ess==='no';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('essFeedback',ok?'正确。法币下放贷须有储蓄者未动用的购买力沉淀，否则货币贬值、通胀失控——银行是把沉淀的购买力转给投资方。':'再想想：能创造货币不等于能无限放贷——关键是储蓄者有没有把钱花出去。');
+}));
+
+/* Tool 2: mirror */
+$$('[data-mirror]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-mirror]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.mirror==='game';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('mirrorFeedback',ok?'正确。主要矛盾是实体失衡的融资流动与政府不认可之间的博弈——有形之手干预传导路径，催生金融乱象。':'再想想：不是技术问题，是市场无形之手与政府有形之手的持续博弈。');
+}));
+
+/* Tool 3: same residual */
+$$('[data-shock]').forEach(card=>card.addEventListener('click',()=>{
+  $$('[data-shock]').forEach(c=>c.classList.remove('active'));card.classList.add('active');
+}));
+$$('[data-res]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-res]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.res==='no';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('resFeedback',ok?'正确。残差下降也可能是需求不足（价量齐跌）；误判为技术下降而扩张供给，会加大通缩压力。':'再想想：机器产量下降可能是坏了，也可能是没人下单——同一个数字两个解释。');
+}));
+
+/* Tool 4: Keynes thought */
+$$('[data-copy]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-copy]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.copy==='premise';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('copyFeedback',ok?'正确。最隐蔽的照搬是抄前提——抄来"市场能出清"，却没注意中国储蓄过剩、企业不分红，结论自然错。':'再想想：抄结论容易被发现，抄前提最隐蔽——前提错了结论必然错。');
+}));
+
+/* Tool 5: schools */
+const schoolData={supply:{h:'供给派 / 市场派',p:'斯密分工与看不见的手→一般均衡与福利经济学论证自利个体和谐共存；萨伊定律"生产为产品创造需求"、灵活利率让储蓄全变投资、普遍过剩不可能；政府只需守夜人；哈耶克反对人为创造需求，相信市场自发疗愈。'},demand:{h:'需求派 / 政府派',p:'马尔萨斯有效需求=愿望+购买力（想买C919无购买力是空想）；马克思：资本所得未全支出→劳工购买力不足→生产过剩；凯恩斯：工资刚性+储蓄不等于投资，政府要做需求管理（长期我们都死了）。'}};
+$$('[data-school]').forEach(card=>card.addEventListener('click',()=>{
+  $$('[data-school]').forEach(c=>c.classList.remove('active'));card.classList.add('active');
+  const d=schoolData[card.dataset.school];setText('schoolTitle',d.h);setText('schoolText',d.p);
+}));
+$$('[data-say]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-say]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.say==='leak';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('say13Feedback',ok?'正确。漏了"做馒头的人把卖馒头的钱存起来不花"——于是别人的馒头卖不出去，普遍过剩就可能发生。':'再想想：萨伊假设收入都会变成支出——漏掉了储蓄沉淀这一环。');
+}));
+
+/* Tool 6: paradigms */
+const paraData={classic:{h:'古典经济学：市场信仰',p:'凯恩斯之前，斯密、李嘉图、密尔及边际革命后的马歇尔、瓦尔拉斯、杰文斯等；主流都高度信仰市场效率。'},neo:{h:'新古典综合：经济是机器',p:'萨缪尔森；凯恩斯需求管理+古典市场信仰+菲利普斯曲线，形成IS-LM；宏观任务是搞清机器参数写调控手册；宏观微观割裂——第一重境界。'},newneo:{h:'新新古典综合：微观基础',p:'理性预期革命后；以理性人范式综合凯恩斯部分思想，要求微观基础，长期市场有效、短期摩擦偏离；核心是新凯恩斯模型——第二重境界。'}};
+$$('[data-para]').forEach(card=>card.addEventListener('click',()=>{
+  $$('[data-para]').forEach(c=>c.classList.remove('active'));card.classList.add('active');
+  const d=paraData[card.dataset.para];setText('paraTitle',d.h);setText('paraText',d.p);
+}));
+$$('[data-castrate]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-castrate]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.castrate==='words';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('castrateFeedback',ok?'正确。模型结构一样，但把"无效是常态、有效是特例"颠倒成"有效是常态、无效是特例"——关键词偷换，结论全反。':'再想想：读模型要一眼找出"关键词偷换"——常态与特例对调，结论就反了。');
+}));
+
+/* Tool 7: Kuhn */
+$$('[data-kuhn]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-kuhn]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.kuhn==='world';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('kuhnFeedback',ok?'正确。范式是一套世界观（游戏规则+球拍），打网球和打羽毛球的人都在喊"出界"，却永远判不到一起。':'再想想：范式是世界观，不是数据；范式内外难对话是因为隐含假设不同。');
+}));
+
+/* Tool 8: worldview */
+$$('[data-world]').forEach(card=>card.addEventListener('click',()=>{
+  $$('[data-world]').forEach(c=>c.classList.remove('active'));card.classList.add('active');
+}));
+$$('[data-pot]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-pot]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.pot==='premise';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('potFeedback',ok?'正确。前提错了——若经济一直在节食，用过去十年平均估"潜在产出"，平均值只说明它有多饿。':'再想想：滤波法/生产函数法错不在技术，而在"围绕潜在产出波动"的前提与中国需求不足的现实不符。');
+}));
+
+/* Tool 9: three policies + widow */
+$$('[data-policy]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-policy]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.policy==='bad';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('policyFeedback',ok?'正确。需求不足时供给面做加法只会加剧过剩、价格更低——不是对策。':'再想想：上策调分配、中策刺激需求、下策供给减法；需求不足时扩供给等于火上浇油。');
+}));
+$('#revealWidow').addEventListener('click',()=>{const r=$('#widowReveal');const show=!r.classList.contains('show');r.classList.toggle('show',show);$('#revealWidow').textContent=show?'收起':'展开"寡妇之坛"与需求魔术'});
+
+/* Tool 10: pingpong model */
+const pp13=$('#pp13');
+function updatePP(){const v=Number(pp13.value);setText('pp13Out',v<35?'过冷':v<70?'中间':'过热');$('#ppDot').style.left=Math.max(0,Math.min(88,50-(v-50)*0.3))+'%';$('#ppDot2').style.left=Math.max(0,Math.min(88,v<50?5:85))+'%';}
+pp13.addEventListener('input',updatePP);updatePP();
+$$('[data-cap]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-cap]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.cap==='chain';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('capFeedback',ok?'正确。关钢厂让工人失业、上下游受损、收入需求下降——产能去了需求也跟着降，形成恶性循环。':'再想想：去产能不是简单算术，需求面正反馈会让情况恶化；走出1998—2002通缩靠的是WTO外需。');
+}));
+
+/* Tool 11: timeline */
+const tlData=[
+ {yr:'2009 · 四万亿',h:'新增信贷倍增至约9.6万亿',p:'房价飙涨、通胀上升→信贷紧缩。'},
+ {yr:'2010—2011 · 票据',h:'未贴现票据占社融攀升',p:'信贷紧缩下绕额度；2011下半年清查农信社"倒票"，票据利率飙至历史高位。'},
+ {yr:'2012—2013 · 影子银行',h:'利率市场化加速、金融创新',p:'银行理财与非标快速发展，社融过快增长。'},
+ {yr:'2013.6 · 钱荒',h:'央行发动钱荒遏制社融',p:'总量超储不少但相互不拆借——不是没钱，是钱不流动。'},
+ {yr:'2014—2015 · 堰塞湖',h:'43号文创城投、地产调控收缩融资',p:'传导受阻、流动性堰塞湖→资产泡沫→杠杆大牛市→2015股灾（融资余额4000亿→2万亿）。'},
+ {yr:'2016 · 债市杠杆',h:'回购养券、广义基金债券头寸爆发',p:'央行结束利率走廊、推债市去杠杆，Q4债市转熊。'},
+ {yr:'2018 · 强力去杠杆',h:'打压社融、清查非标',p:'基建从稳定器变压力源、民企信用利差十年高位、杠杆率与亏损比例上升。'},
+ {yr:'2019 · 包商与LPR',h:'包商银行事件抬高小行成本；8月LPR改革',p:'LPR后银行间短端利率中枢上升、波动性下降，反映央行态度转变——打通传导的又一次尝试。'}
+];
+const tl=document.getElementById('tl13');
+tlData.forEach((d)=>{const el=document.createElement('div');el.className='tl-item';el.innerHTML='<div class="yr">'+d.yr+'</div><h3>'+d.h+'</h3><p>'+d.p+'</p>';tl.appendChild(el)});
+$$('[data-delever]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-delever]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.delever==='spill';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('deleverFeedback',ok?'正确。非标清查收紧融资、民企信用利差攀升，去杠杆反而让民企杠杆率上升、亏损上扬。':'再想想：去杠杆的冲击沿融资链传导，民企首当其冲——课件第25—28页的数据链。');
+}));
+
+/* Tool 12: tool realms */
+$$('[data-question]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-question]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.question==='nation';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('questionFeedback',ok?'正确。根本问题是"如何保证中华民族伟大复兴继续在轨"，需跨学科回答——从真问题出发，而非从框架出发。':'再想想：有问题意识是从萦绕内心的真问题出发，不是从模型框架出发。');
+}));
+
+/* Discussion question drawer: no repeats within a round */
+const questions=[
+ {q:'为什么说任何经济现象追到深处都可回溯到人的思想？',h:'政策是水流、思想是水源；凯恩斯：统治世界的正是思想。'},
+ {q:'"批判"为什么是澄清前提、划定界限？结合增长计量说明。',h:'实际产出代入生产函数隐含Y=Y*；前提错了，同一数字两种解释。'},
+ {q:'供给收缩与需求收缩为什么得到相同的残差下降？',h:'产量↓价格↑ vs 产量↓价格↓，回归都归入残差；但政策处方相反。'},
+ {q:'供给派与需求派在"经济运行在哪里"上的根本分歧是什么？',h:'生产可能性边界上（供给派）还是长期在边界内（需求派）。'},
+ {q:'萨伊定律的核心逻辑是什么？它忽略了什么？',h:'生产为产品创造需求、灵活利率让储蓄全变投资；忽略了储蓄沉淀。'},
+ {q:'马克思如何解释生产过剩危机？与中国现实有哪些可类比？',h:'资本回报未导向劳工→购买力不足→过剩；类比企业不分红、居民收入占比低。'},
+ {q:'凯恩斯为什么说古典理论只适用于特殊情况？',h:'其隐含假设市场有效、无有效需求不足，与现实不符；长期我们都死了。'},
+ {q:'新古典综合与新新古典综合分别用什么综合什么？',h:'前者凯恩斯需求管理+古典市场信仰+菲利普斯曲线；后者理性人范式+凯恩斯部分思想+微观基础。'},
+ {q:'库恩的范式、常规科学、危机与科学革命分别是什么意思？',h:'范式是世界观；常规科学消化多数反常；反常无法消化则危机→范式转换。'},
+ {q:'新新古典综合看中国为什么必然得出"调结构重于稳增长"？',h:'世界观→结论一条直线：假设实际产出围绕潜在产出，减速即供给问题。'},
+ {q:'上中下三策分别是什么？为什么需求不足时供给面做加法不是对策？',h:'上策调分配、中策刺激需求、下策供给减法；供给加法只会加剧过剩。'},
+ {q:'什么是乒乓球模型？三个工具境界分别是什么？',h:'乒乓球自发冲向过热/过冷需球拍打回；境界：不知牌子→按情境选用→发明新工具。'}
+];
+let bag=[],drawn=0;
+function shuffleQuestionBag(){bag=questions.map((_,i)=>i);for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}drawn=0;$('#drawQuestion').disabled=false;$('#drawQuestion').textContent='🎲 抽一道题';setText('questionNo','本轮尚未抽题');setText('questionText','点击下方按钮，抽取一道第13讲讨论题。');setText('questionHint','抽题后将显示思考线索，不直接给出标准答案。');setText('questionStatus','已重新洗牌。本轮共12题，抽过的题目不会重复。')}
+function drawQuestion(){if(!bag.length){setText('questionStatus','本轮12道题已全部抽完，请重新洗牌。');$('#drawQuestion').disabled=true;return}const i=bag.pop(),item=questions[i];drawn++;setText('questionNo','本轮第'+drawn+'/12题');setText('questionText',item.q);setText('questionHint','思考线索：'+item.h);setText('questionStatus','已抽取'+drawn+'题，剩余'+bag.length+'题。');if(!bag.length){$('#drawQuestion').disabled=true;$('#drawQuestion').textContent='本轮已抽完'}}
+$('#drawQuestion').addEventListener('click',drawQuestion);$('#shuffleQuestions').addEventListener('click',shuffleQuestionBag);shuffleQuestionBag();
+
+/* Reflection */
+$('#makeReflection').addEventListener('click',()=>{const a=$('#beforeText').value.trim(),b=$('#afterText').value.trim(),c=$('#evidenceText').value.trim();if(!a&&!b&&!c){$('#reflectionOutput').textContent='请至少填写一项，再生成反思摘要。';$('#reflectionOutput').classList.add('show');return}$('#reflectionOutput').textContent='第13讲课堂反思\n\n1. 我曾把什么当前提：\n'+(a||'（尚未填写）')+'\n\n2. 现在我明白了：\n'+(b||'（尚未填写）')+'\n\n3. 面对下一个争论，我会先问：\n'+(c||'（尚未填写）');$('#reflectionOutput').classList.add('show')});
+
+$('#clearReflection').addEventListener('click',()=>{['#beforeText','#afterText','#evidenceText'].forEach(s=>$(s).value='');$('#reflectionOutput').textContent='';$('#reflectionOutput').classList.remove('show')});
+
+/* Back to top */
+const backTop=$('#backTop');window.addEventListener('scroll',()=>backTop.classList.toggle('show',window.scrollY>500),{passive:true});backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+</script>
+<script>;(()=>{
+ const get=id=>document.getElementById(id), panel=get('practice'), n=panel.dataset.n
+ const storeKey='macro.zh.v2:'+location.pathname.split('/chapters/')[0]+':'
+ function save(k,v){try{localStorage.setItem(storeKey+k,v);return true}catch{return false}}
+ function read(k){try{return localStorage.getItem(storeKey+k)}catch{return null}}
+ save('last',n)
+ const mark=get('lessonDone')
+ function refresh(){const done=read(n)==='1';mark.textContent=done?'已完成 ✓ · 撤销':'标记本讲已完成';mark.setAttribute('aria-pressed',done)}
+ refresh()
+ mark.onclick=()=>{if(save(n,read(n)==='1'?'0':'1'))refresh();else get('lessonMsg').textContent='浏览器未开放本地存储，无法保存进度。'}
+ const xInput=get('caseX'),yInput=get('caseY')
+ function update(){
+  const x=+xInput.value,y=+yInput.value
+  get('xVal').textContent=x;get('yVal').textContent=y
+  get('outCase').textContent=Number((100+x-y).toFixed(2)).toLocaleString('zh-CN')
+ }
+ xInput.oninput=yInput.oninput=update;update()
+ panel.querySelectorAll('[data-ok]').forEach(b=>b.onclick=()=>{
+  const row=b.parentElement
+  row.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',t===b))
+  row.querySelector('strong').textContent=b.dataset.ok==='1'?'回答正确。':'再想一想。'
+  row.lastElementChild.hidden=false
+ })
+ get('labResetAll').onclick=()=>{
+  for(const e of [xInput,yInput])e.value=e.defaultValue
+  update()
+  panel.querySelectorAll('[data-ok]').forEach(b=>b.setAttribute('aria-pressed','false'))
+  panel.querySelectorAll('.answerCase').forEach(e=>e.hidden=true)
+  panel.querySelectorAll('details').forEach(e=>e.open=false)
+ }
+ const msg=get('copyMsg'),out=get('reflectionOutput'),fields=['beforeText','afterText','evidenceText'].map(get)
+ function summary(){get('makeReflection').click();return fields.some(e=>e.value.trim())?out.textContent:''}
+ function clearMsg(){msg.textContent=''}
+ fields.forEach(e=>e.addEventListener('input',()=>{clearMsg();out.textContent='';out.classList.remove('show')}))
+ get('clearReflection').addEventListener('click',clearMsg)
+ get('makeReflection').addEventListener('click',clearMsg)
+ get('copyReflection').onclick=async()=>{
+  const s=summary();if(!s)return
+  try{await navigator.clipboard.writeText(s);msg.textContent='摘要已复制。'}catch{
+   const r=document.createRange();r.selectNodeContents(out);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r)
+   msg.textContent='已选中摘要，请按 Ctrl+C、⌘C 或长按复制。'
+  }
+ }
+ get('saveNotes').onclick=()=>{
+  const s=summary();if(!s)return
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',s],{type:'text/plain;charset=utf-8'}));a.download='第'+n+'讲课堂反思.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+ }
+ document.querySelectorAll('div.cone-card,.chain-step .top,div.jar-card,div.sys-card,div.money-card,div.regime-card,div.opt-card,div.shock-card,div.lever-card,div.scenario[data-sc],div.contra-card,div.school-card,div.para-card,div.worldview-card,div.boundary-card,div.three-card,div.evidence-card[data-window],div.account-card[data-acct],div.know-card,div.rung').forEach(el=>{
+  if(el.tabIndex>=0)return
+  el.tabIndex=0;el.setAttribute('role','button')
+  el.addEventListener('keydown',e=>{if(e.target===el&&['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+ })
+ document.querySelectorAll('input[type=range]').forEach(e=>{if(!e.labels.length&&!e.hasAttribute('aria-label'))e.setAttribute('aria-label',e.previousElementSibling?.textContent||e.closest('section').querySelector('h2').textContent)})
+ const nav=document.querySelector('nav.nav .wrap')
+ function align(){const a=Array.from(nav.querySelectorAll('a')).find(a=>a.hash===location.hash);if(a)nav.scrollLeft=a.offsetLeft-40}
+ window.addEventListener('hashchange',align);align()
+})()
+</script><script>;(()=>{
+ const n=+document.querySelector('#practice').dataset.n
+ function wire(selector,notes){
+  document.querySelectorAll(selector).forEach((el,j)=>{
+   const content=notes?document.createElement('div'):el.querySelector('p')
+   if(!content)return
+   if(notes){content.textContent=notes[j];el.append(content)}
+   content.classList.add('moreCase')
+   el.classList.add('caseExpand')
+   el.tabIndex=0;el.setAttribute('role','button')
+   const indicator=document.createElement('span')
+   indicator.className='caseToggle';el.append(indicator)
+   function show(open){
+    content.hidden=!open;el.setAttribute('aria-expanded',open)
+    indicator.textContent=open?'收起 −':notes?'展开辨析 ＋':'查看详情 ＋'
+   }
+   show(false)
+   el.addEventListener('click',()=>show(content.hidden))
+   el.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+  })
+ }
+ if(n===6||n===7)wire('.crisis-grid .crisis-card')
+ if(n>=10&&n<=13)wire('.tl-item')
+ if(n===10)wire('.road-step')
+ if(n===11){
+  wire('#t4 .gap-step',['实际产出98、潜在产出100，缺口为−2%。即使今年增长很快，也可能还没有补足过去的缺口。','订单回暖时，企业可能先增加工时再招聘。失业率与缺口的对应关系会随劳动参与率变化。','需求扩张可使产出与价格同向变化。若原材料涨价导致供给收缩，二者可能反向变化。','给定预期和供给条件，短期存在这种经验关系。预期调整后，曲线位置也会改变。'])
+  wire('#t7 .gap-step',['承诺能否影响工资谈判，取决于公众是否相信政策会兑现。','工资合同已确定时，意外的物价上涨可能暂时降低实际工资。','理性预期下，劳动者会把可预见的偏离提前计入合同。','讨论规则和信誉如何改变决策者事后偏离承诺的激励。'])
+  wire('.steril-card .chain>div',['商业银行买入客户外汇。若央行不参与，不必然新增基础货币。','央行买入外汇并增加商业银行准备金，资产负债表两侧同时扩大。','发行央票可吸收准备金。上调法定准备金率主要改变可用准备金结构，两种操作要区分。'])
+ }
+ if(n===12){
+  wire('.soft-step',['比较居民、企业和政府部门的储蓄，避免把总量当成单一主体的选择。','检查股权集中度、利润分配方案和小股东表决权。','低分红也可能源于高回报再投资，需结合未来可分配现金流估值。','资本利得可能反映盈利改善，不能全部归为投机。','比较不同市场的换手率、估值与新股融资规模。','股权和债务可以并存。抵押条件、税制和风险分担都会影响选择。'])
+  wire('.land-step',['核对政策针对的土地用途与实施日期。','地方政府还需权衡招商、就业与公共服务目标。','观察住宅用地成交、开工和竣工之间的时间差。','区分信贷收紧与供给调整，比较不同城市的人口流入和库存。'])
+ }
+ if(n===13)wire('.mirror-card',['查资金流量表，核对居民财产收入与企业留存收益的关系。','查社会融资与贷款投向。增量、存量和期限不能混作同一个指标。'])
+ if(n===14){wire('.dig-card');wire('.bond-card')}
+ if(n===15){
+  wire('#t5 .grid3 .panel')
+  wire('.rate-step',['先问原有利率限制是否造成资金错配。','若借款人预期有人兜底，报价就未必反映项目真实回报。','核对国发〔2014〕43号文件中政府债务与企业债务的界限。','区分维持在建项目与新开低回报项目的成本。','比较置换前后的付息负担、偿债期限和责任主体。'])
+ }
+})()
+document.querySelectorAll('.quickCheck').forEach(el=>el.addEventListener('click',()=>{
+ const p=el.nextElementSibling;p.hidden=!p.hidden
+ el.textContent=p.hidden?'查看解析 ＋':'收起解析 −'
+ el.setAttribute('aria-expanded',!p.hidden)
+}))
+</script></body>
+</html>

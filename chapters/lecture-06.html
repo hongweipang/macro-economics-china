@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1d376c">
+<title>宏观经济学：中国视角｜第6讲互动教学工具箱 · 西藏大学课程网站</title>
+<style>
+:root{--ink:#1a2744;--ink2:#33436a;--muted:#6b7894;--line:#e3e8f2;--bg:#f4f6fb;--card:#fff;--accent:#2f5fd0;--accent2:#e8663c;--gold:#c8912a;--teal:#12877a;--purple:#6a4bb5;--red:#c9372c;--green:#1f8a4c;--shadow:0 6px 22px rgba(26,39,68,.09);--shadow2:0 12px 34px rgba(26,39,68,.14);--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:78px}body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}button,input,textarea{font:inherit}[hidden]{display:none!important}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid rgba(47,95,208,.35);outline-offset:2px}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#16264c 0%,#274a8e 55%,#2f5fd0 100%);color:#fff;padding:56px 0 86px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-140px;top:-160px;background:radial-gradient(circle,rgba(232,102,60,.35),transparent 68%)}.hero:before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;left:-120px;bottom:-180px;background:radial-gradient(circle,rgba(200,145,42,.25),transparent 68%)}.hero .wrap{position:relative;z-index:1}.badge{display:inline-block;font-size:13px;letter-spacing:1px;padding:6px 15px;border:1px solid rgba(255,255,255,.4);border-radius:30px;margin-bottom:18px;background:rgba(255,255,255,.08)}.hero h1{font-size:clamp(29px,5vw,45px);font-weight:800;letter-spacing:1px;line-height:1.25}.hero h1 .hl{color:#ffd98a}.hero .sub{font-size:16px;opacity:.93;margin-top:14px;max-width:880px}.hero .meta{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:24px;font-size:13.5px;opacity:.95}.hero .meta b{color:#ffd98a}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.nav .wrap{display:flex;gap:5px;overflow-x:auto;padding:9px 20px;scrollbar-width:thin}.nav a{flex:0 0 auto;font-size:13px;font-weight:650;color:var(--ink2);text-decoration:none;padding:7px 11px;border-radius:20px;white-space:nowrap;transition:.2s}.nav a:hover,.nav a:focus-visible{background:#eaf0ff;color:var(--accent)}.nav a .n{color:var(--accent2);margin-right:3px}
+section{padding:44px 0 5px}.sec-head{display:flex;align-items:flex-start;gap:15px;margin-bottom:22px}.sec-num{flex:0 0 auto;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#5b86e5);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800;box-shadow:var(--shadow)}.sec-head h2{font-size:clamp(20px,3vw,25px);line-height:1.35}.sec-head p{color:var(--muted);font-size:14px;margin-top:4px}.sec-head .tag{display:inline-block;font-size:12px;color:var(--accent2);background:#fff1ea;border-radius:12px;padding:2px 10px;margin-top:8px;font-weight:650}
+.ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:8px}.ov .c{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);border-top:4px solid var(--accent)}.ov .c:nth-child(2){border-color:var(--accent2)}.ov .c:nth-child(3){border-color:var(--teal)}.ov .c h3{font-size:16px;margin-bottom:7px}.ov .c p{font-size:13px;color:var(--muted)}.ov .c .k{font-size:11.5px;color:var(--accent);font-weight:750;margin-bottom:5px}
+.tool{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:24px;margin-bottom:18px;overflow:hidden}.tool-tip{display:flex;gap:10px;align-items:flex-start;background:#f0f5ff;border-left:4px solid var(--accent);border-radius:8px;padding:11px 14px;font-size:13px;color:var(--ink2);margin-bottom:18px}.tool-tip .ic{flex:0 0 auto;font-size:16px}.tool-tip b{color:var(--accent)}.note{font-size:12.5px;color:var(--muted);background:#f8f9fc;border:1px solid var(--line);border-radius:9px;padding:10px 12px;margin-top:14px}.warn{background:#fff7e9;border-color:#f1d9a7;color:#805b16}.good{background:#effaf4;border-color:#c9ead5;color:#21633c}.muted{color:var(--muted)}.small{font-size:12px}.strong{font-weight:800;color:var(--accent)}
+.btn,.small-btn{border:0;border-radius:9px;padding:9px 14px;background:var(--accent);color:#fff;font-size:13px;font-weight:700;transition:.18s}.btn:hover,.small-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}.btn.secondary,.small-btn.secondary{background:#edf2ff;color:var(--accent);border:1px solid #d5e0ff}.btn.ghost{background:#fff;color:var(--ink2);border:1px solid var(--line)}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}.choice-row{display:flex;gap:8px;flex-wrap:wrap}.choice{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;padding:8px 11px;font-size:12.5px;font-weight:650}.choice:hover{border-color:var(--accent)}.choice.correct{border-color:var(--green);background:#eafaf0;color:#176b3a}.choice.incorrect{border-color:var(--red);background:#fdeeed;color:#a3281f}.feedback{min-height:22px;font-size:12.5px;color:var(--muted);margin-top:8px}.reveal{display:none;margin-top:12px;padding:12px;background:#f5f8ff;border-radius:9px;font-size:13px;color:var(--ink2)}.reveal.show{display:block;animation:fade .25s}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.panel{border:1px solid var(--line);border-radius:13px;padding:16px;background:linear-gradient(160deg,#fff,#f8faff)}.panel h3{font-size:15px;margin-bottom:7px}.panel p{font-size:13px;color:var(--muted)}.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}.stat{background:#f7f9fd;border:1px solid var(--line);border-radius:11px;padding:13px}.stat .v{font-size:23px;font-weight:850;color:var(--accent);line-height:1.2}.stat .l{font-size:11.5px;color:var(--muted);margin-top:5px}.range-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;margin:12px 0}.range-row label{font-size:13px;font-weight:650}.range-row output{font-size:13px;color:var(--accent);font-weight:800;min-width:64px;text-align:right}.range-row input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--accent)}.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0}.flow span{border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:#fff;font-size:12.5px;font-weight:650}.flow b{color:var(--accent2)}.formula{font-family:Georgia,"Times New Roman",serif;font-size:19px;color:var(--accent);font-weight:700;margin:8px 0}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 10px}.tab{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:9px;padding:8px 12px;font-size:12.5px;font-weight:700}.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}.tab-panel{display:none}.tab-panel.active{display:block;animation:fade .25s}.svgbox{background:#fafbfe;border:1px solid var(--line);border-radius:12px;padding:8px}.svgbox svg{width:100%;height:auto;display:block}
+/* tool-specific */
+.bop-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.bop-col{border:1px solid var(--line);border-radius:12px;padding:15px}.bop-col h3{font-size:14px;margin-bottom:8px}.bop-col .entry{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:6px 0;font-size:12.5px}.bop-col .entry:last-child{border:none}.bop-col .entry b{color:var(--accent)}
+.globe-stage{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}.globe-vis .stat-grid{margin-top:10px}
+.sim-stage{display:grid;grid-template-columns:1fr 1fr;gap:15px;align-items:center}.sim-metrics{display:grid;gap:8px}.sim-metric{border:1px solid var(--line);border-radius:9px;padding:9px 11px;font-size:12.5px;display:flex;justify-content:space-between;gap:8px}.sim-metric b{color:var(--accent)}
+.identity-box{background:linear-gradient(145deg,#f0f5ff,#e3ecff);border-radius:14px;padding:18px;text-align:center}.identity-box .eq{font-family:Georgia,serif;font-size:22px;color:var(--accent);font-weight:700}.identity-box .sub{font-size:12.5px;color:var(--muted);margin-top:6px}
+.crisis-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.crisis-card{border:1px solid var(--line);border-radius:12px;padding:14px}.crisis-card .yr{font-size:11.5px;color:var(--accent2);font-weight:800}.crisis-card h3{font-size:13.5px;margin:4px 0}.crisis-card p{font-size:11.5px;color:var(--muted)}
+.question-box{background:linear-gradient(145deg,#1c2e58,#315aa7);color:#fff;border-radius:14px;padding:22px}.question-box .qno{font-size:12px;color:#ffd98a;font-weight:750}.question-box .qtext{font-size:18px;font-weight:750;line-height:1.5;margin:9px 0}.question-box .hint{font-size:13px;color:rgba(255,255,255,.82);border-top:1px solid rgba(255,255,255,.2);padding-top:11px}.question-box .btn{background:#ffd98a;color:#24365e}.reflect-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.reflect-grid label{display:block;font-size:12px;font-weight:750;margin-bottom:6px}.reflect-grid textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;resize:vertical;color:var(--ink)}.output{white-space:pre-wrap;background:#f7f9fd;border:1px solid var(--line);border-radius:10px;padding:13px;margin-top:12px;font-size:13px;display:none}.output.show{display:block}
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.guide-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fff}.guide-card h3{font-size:14px;margin-bottom:7px}.guide-card p,.guide-card li{font-size:12px;color:var(--muted)}.guide-card ul{padding-left:18px}.guide-card li+li{margin-top:4px}footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 42px}#backTop{position:fixed;right:20px;bottom:22px;z-index:60;width:44px;height:44px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:20px;box-shadow:var(--shadow2);display:none}#backTop.show{display:block;animation:fade .2s}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){.grid3,.crisis-grid,.reflect-grid{grid-template-columns:1fr 1fr}.guide-grid{grid-template-columns:1fr}.bop-row,.globe-stage,.sim-stage{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{padding:0 14px}.hero{padding:42px 0 68px}.hero .sub{font-size:14px}.tool{padding:17px}.grid2,.grid3,.bop-row,.globe-stage,.sim-stage,.crisis-grid,.reflect-grid{grid-template-columns:1fr}.sec-head{gap:10px}.sec-num{width:40px;height:40px;font-size:16px}.nav .wrap{padding-left:14px;padding-right:14px}.question-box .qtext{font-size:16px}.identity-box .eq{font-size:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<style>
+/* ===== 全站统一顶栏（由 build_chapters.py 注入，不改动原有工具样式） ===== */
+.site-topbar{background:#0f1d3d;color:#fff;position:relative;z-index:60;border-bottom:3px solid #e8663c}
+.site-topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.site-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.site-logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#e8663c,#c8912a);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:0 0 auto;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.site-brand-txt{display:flex;flex-direction:column;line-height:1.25}
+.site-brand-txt b{font-size:14px;letter-spacing:.3px}
+.site-brand-txt small{font-size:11px;color:#9fb3d9}
+.site-topnav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.site-topnav a{font-size:12.5px;color:#d4e0f7;text-decoration:none;padding:6px 10px;border-radius:7px;transition:.18s;white-space:nowrap}
+.site-topnav a:hover{background:rgba(255,255,255,.13);color:#fff}
+.site-sep{width:1px;height:18px;background:rgba(255,255,255,.22);margin:0 4px}
+.site-lecture{font-size:12px;color:#ffd98a;font-weight:700;padding:5px 9px;background:rgba(255,217,138,.12);border-radius:7px;white-space:nowrap}
+.site-topnav a.disabled{opacity:.32;pointer-events:none}
+@media(max-width:680px){.site-brand-txt b{font-size:12.5px}.site-topnav{gap:3px}.site-topnav a{font-size:11.5px;padding:5px 7px}.site-sep{display:none}}
+</style>
+
+<style>:focus-visible{outline:3px solid #ce6816!important;outline-offset:3px}
+html{scroll-padding-top:74px;overflow-wrap:anywhere}
+section[id]{scroll-margin-top:6px}
+.site-topbar .wrap{padding-block:12px}
+.site-topnav a{font-size:14px}
+.site-topnav a:last-child{background:#ffffff20}
+#practice .tool{line-height:1.85}
+#practice p{margin:.8em 0}
+#practice h3{font-size:19px;color:#173663}
+.labColumns{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.labBox{background:#edf5f7;border-radius:14px;padding:20px;min-width:0}
+.labBox label{display:block;font-weight:bold}
+.labBox output{float:right;color:#075b58}
+.labBox input{width:100%;margin:13px 0 20px;accent-color:#096965}
+#outCase{font-size:32px;color:#075b58}
+.caseQ{border-top:1px solid #cbd6e1;padding:14px 0}
+.caseQ button,#labResetAll,#lessonDone,#saveNotes,#copyReflection,.endLinks a{font:inherit;font-weight:600;font-size:14px;border:1px solid #c1d0de;background:#fff;color:#163964;padding:9px 14px;border-radius:9px;cursor:pointer;margin:4px 5px 4px 0;white-space:normal}
+.caseQ button[aria-pressed=true],#lessonDone,.endLinks a:last-child{background:#105451;color:white}
+.answerCase,#copyMsg,#lessonMsg{color:#095956}
+#practice summary{cursor:pointer;font-weight:bold;color:#135998}
+.endLinks{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-block:26px}
+.endLinks a{text-decoration:none}
+#copyMsg{display:block;flex-basis:100%}
+#reflectionOutput{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:740px){.labColumns{grid-template-columns:1fr}.site-topnav a{padding:6px 5px;font-size:13px}.site-topnav{gap:5px}.site-topbar .wrap{gap:6px}.site-sep{display:none}.site-brand-txt small{display:none}.tool,.panel,.sec-head>div{min-width:0}.nav .wrap{scrollbar-width:thin}}
+@media print{.endLinks,#labResetAll,#copyReflection,#saveNotes,.site-topbar,nav.nav{display:none}}
+.boundaryQ{border-left:3px solid #0e776e;padding:12px 15px;margin-bottom:16px;background:#eef7f6;color:#154c50;font-size:15px;line-height:1.8}
+.boundaryQ summary{font-weight:650;cursor:pointer}
+.boundaryQ p{margin-top:8px}
+.evidence-card:not([data-window]){cursor:default}
+.caseExpand{cursor:pointer;min-width:0}
+.caseExpand:hover{box-shadow:inset 0 0 0 2px #25847b}
+.caseExpand .moreCase[hidden]{display:none!important}
+.caseExpand[aria-expanded=true]{height:auto;max-height:none}
+.caseToggle{font-size:13px;display:block;width:fit-content;margin:8px 0 4px;padding:3px 9px;color:#14544e;background:#e3f1ef;border-radius:6px;line-height:1.55}
+.moreCase{font-weight:400;line-height:1.85;font-size:15px;margin-top:8px}
+.road-step.caseExpand{flex-wrap:wrap}.road-step.caseExpand>div:nth-child(2){flex:1;min-width:120px}
+.steril-card .chain>div{margin:12px 0}
+@media print{.caseExpand .moreCase[hidden]{display:block!important}.caseToggle{display:none}}
+.quickCheck{background:#155951;border:none;border-radius:6px;color:white;font:inherit;margin-top:10px;cursor:pointer;padding:6px 13px}
+</style></head>
+<body>
+
+<div class="site-topbar" role="region" aria-label="全站导航">
+  <div class="wrap">
+    <a class="site-brand" href="../index.html" title="返回课程首页">
+      <span class="site-logo">宏</span>
+      <span class="site-brand-txt"><b>宏观经济学：中国视角</b><small>西藏大学 · 庞洪伟教授</small></span>
+    </a>
+    <nav class="site-topnav" aria-label="站点导航">
+      <a href="../index.html">课程首页</a>
+      <a href="../index.html#course-map">课程地图</a>
+      <span class="site-sep"></span>
+      <a class="site-prev" href="lecture-05.html">← 上一讲</a>
+      <span class="site-lecture">第 6 / 15 讲</span>
+      <a class="site-next" href="lecture-07.html">下一讲 →</a>
+    <a href="#practice">课后练习</a></nav>
+  </div>
+</div>
+
+<header class="hero"><div class="wrap">
+  <span class="badge">宏观经济学：中国视角 · 第6讲</span>
+  <h1>从内部失衡到外部失衡<br><span class="hl">互动教学工具箱</span></h1>
+  <p class="sub">把封闭经济的门打开：国内生产的东西自己用不完，多出来的部分借给外国。学会读国际收支平衡表，记住“顺差不是赚了，而是把储蓄借给了别人”，并用三个恒等式把中国顺差与美国逆差放进同一张账里。</p>
+  <div class="meta"><span>🎯 <b>三大教学板块</b></span><span>🎮 <b>12个互动工具</b></span><span>🌐 <b>BOP恒等式推演</b></span><span>⚠️ <b>国际收支危机</b></span></div>
+</div></header>
+<nav class="nav" aria-label="页面导航"><div class="wrap">
+<a href="#overview"><span class="n">◎</span>总览</a><a href="#t1"><span class="n">1</span>BOP记账</a><a href="#t2"><span class="n">2</span>流量与存量</a><a href="#t3"><span class="n">3</span>三大恒等式</a><a href="#t4"><span class="n">4</span>中国顺差</a><a href="#t5"><span class="n">5</span>美国逆差</a><a href="#t6"><span class="n">6</span>资本链条</a><a href="#t7"><span class="n">7</span>储蓄过剩</a><a href="#t8"><span class="n">8</span>中国的贡献</a><a href="#t9"><span class="n">9</span>θ模拟器</a><a href="#t10"><span class="n">10</span>危机机制</a><a href="#t11"><span class="n">11</span>三大危机</a><a href="#t12"><span class="n">12</span>拉美与中国</a><a href="#questions">讨论题</a><a href="#reflection">课堂反思</a><a href="#practice">课后练习</a><a href="#guide">教师指南</a>
+</div></nav>
+
+<section id="overview"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">◎</div><div><h2>本讲定位与互动工具总览</h2><p>两个收获：学会看国际收支平衡表，知道顺差不是“赢了”；理解为什么美国逆差能长期存在，而泰国、希腊、阿根廷的逆差以危机收场。</p><span class="tag">教学主线：读懂账本 → 恒等式推演 → 全球失衡 → 危机机制</span></div></div>
+ <div class="ov">
+  <div class="c"><div class="k">第一部分 · 账本</div><h3>国际收支怎么记</h3><p>BOP复式记账、三大账户；IIP存量。流量与存量要分清，只看负债不看资产，账永远是歪的。</p></div>
+  <div class="c"><div class="k">第二部分 · 恒等式</div><h3>顺差从哪来</h3><p>Y=C+I+CA 与 S−I=CA；中国储蓄>投资成顺差，美国投资>储蓄成逆差；全球顺差逆差互为条件。</p></div>
+  <div class="c"><div class="k">第三部分 · 失衡与危机</div><h3>全球储蓄过剩与危机</h3><p>伯南克的saving glut、资本流动链条、θ数值模拟；外债是硬约束，美国是本币借债的例外。</p></div>
+ </div>
+ <div class="note"><b>材料使用说明：</b>本工具箱依据第6讲课件《从内部失衡到外部失衡》（PPT共19页）与第5讲配套讲义《从内部失衡到外部失衡》第二、三、四部分制作。课件以BOP/IIP表、国民收入恒等式、中美储蓄—投资对比、全球失衡与储蓄过剩、四个θ数值模拟图为主；复式记账细则、国际收支危机机制与1997亚洲金融危机、2010欧债危机、巴西阿根廷对比、理论边界等来自讲义的展开讲授。讲义第一部分“消费储蓄决定机制回顾”已用于第5讲工具箱。</div>
+ <div class="note warn"><b>数据口径提醒：</b>BOP/IIP数据为课件引用的2018年及讲义引用的2023年数据（源含Wind万得、IMF、CEIC）；伯南克引文为2005年；θ数值模拟为作者估算、仅作机制示意。不同年份数据分别标注，勿作当前实时数据引用或跨年拼接。</div>
+</div></section>
+
+<section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>BOP复式记账 · 有借必有贷</h2><p>对应课件第3页：贷方使本国资产减少（或负债增加），借方使本国资产增加（或负债减少）。</p><span class="tag">判断题：每笔交易记借方还是贷方</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>国际收支平衡表采用复式记账，每笔交易同时记借贷两方、金额相等。差额 = 贷方 − 借方。三大账户：经常账户、资本账户、金融账户（含储备资产），另有净误差与遗漏。</div></div>
+ <div class="bop-row"><div class="bop-col"><h3>📤 贷方（资源流出本国）</h3><div class="entry"><span>商品出口</span><b>贷方 +</b></div><div class="entry"><span>本国居民收到海外收入</span><b>贷方 +</b></div><div class="entry"><span>外国人来本国投资（负债增加）</span><b>贷方 +</b></div><div class="entry" style="color:var(--muted)"><span>效果</span><span>本国资产减少 / 负债增加</span></div></div><div class="bop-col"><h3>📥 借方（资源流入本国）</h3><div class="entry"><span>商品进口</span><b>借方 −</b></div><div class="entry"><span>本国居民海外花钱</span><b>借方 −</b></div><div class="entry"><span>本国对外贷款/投资（资产增加）</span><b>借方 −</b></div><div class="entry" style="color:var(--muted)"><span>效果</span><span>本国资产增加 / 负债减少</span></div></div></div>
+ <div class="hypothesis" style="margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：中国向美国出口一批商品，在BOP中如何记录？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-bop="credit">记入贷方（经常账户）</button><button class="choice" type="button" data-bop="debit">记入借方（经常账户）</button></div><div class="feedback" id="bopFeedback" aria-live="polite"></div></div>
+ <div class="note">账户结构：经常账户（贸易、收入、转移）＋资本账户（非金融资本流动，如不动产）＋金融账户（非储备金融交易＋储备资产净获得：外汇储备、黄金、IMF储备头寸、SDR）＋净误差与遗漏。</div>
+</div></div></section>
+
+<section id="t2"><div class="wrap"><div class="sec-head"><div class="sec-num">2</div><div><h2>流量与存量 · BOP 与 IIP 有什么区别？</h2><p>对应课件第2、4页与讲义：BOP记一段时间流量，IIP记某一时点存量。</p><span class="tag">易错：只看负债不看资产，账永远是歪的</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>国际收支平衡表（BOP）记录一段时间内对外经贸往来（流量）；国际投资头寸表（IIP）记录某一时点的对外资产与负债（存量）。讨论中国债务时，别忘了中国同时也借了钱给外国。</div></div>
+ <div class="tabs"><button class="tab active" type="button" data-acc="bop">BOP · 流量（2018/2023）</button><button class="tab" type="button" data-acc="iip">IIP · 存量（2023年底）</button></div>
+ <div class="tab-panel active" id="acc-bop"><div class="stat-grid"><div class="stat"><div class="v">≈5939亿</div><div class="l">2023货物贸易顺差（美元）</div></div><div class="stat"><div class="v">≈−2078亿</div><div class="l">2023服务贸易逆差（美元）</div></div><div class="stat"><div class="v">≈1.4%</div><div class="l">2023经常账户顺差占GDP</div></div><div class="stat"><div class="v">流量</div><div class="l">BOP记录一段时间</div></div></div><p class="small muted" style="margin-top:10px">课件第2页为2018年BOP表（源：Wind）；以上为讲义引用的2023年数据，两者年份不同。</p></div>
+ <div class="tab-panel" id="acc-iip"><div class="stat-grid"><div class="stat"><div class="v">≈9.58万亿</div><div class="l">2023年底对外资产（美元）</div></div><div class="stat"><div class="v">≈6.67万亿</div><div class="l">对外负债（其中直接投资约3.5万亿）</div></div><div class="stat"><div class="v">≈3.44万亿</div><div class="l">储备资产（美元）</div></div><div class="stat"><div class="v">≈2.9万亿</div><div class="l">净头寸（约占GDP 16.2%）</div></div></div><div class="note good">中国不仅是债务国，也是债权国：对外资产大于对外负债，净头寸为正。只看“负债6.67万亿”会得出完全错误的印象。</div></div>
+</div></div></section>
+
+<section id="t3"><div class="wrap"><div class="sec-head"><div class="sec-num">3</div><div><h2>三大恒等式推演 · 顺差＝储蓄减投资</h2><p>对应课件第5页与讲义：Y=C+I+CA，Y−C−I=CA，S−I=CA。</p><span class="tag">拖动滑杆，亲手把内部失衡“推”成外部失衡</span></div></div>
+<div class="tool"><details class="boundaryQ"><summary>辨析　何时可以把净出口直接写成经常账户余额？</summary><p>还需假设来自国外的初次收入、二次收入净额之和为零。查国际收支表时，应同时核对收入项目及金融账户的符号规则。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>三个式子说的是同一件事：顺差意味着国内产出超过内需，也意味着国内储蓄超过国内投资，富余部分以顺差形式借给外国。GDP=消费+投资+经常账户。</div></div>
+ <div class="identity-box"><div class="eq">Y = C + I + CA　→　S − I = CA</div><div class="sub">改写：CA = Y − C − I = 总产出 − 内需 = 储蓄 − 投资</div></div>
+ <div class="globe-stage" style="margin-top:16px"><div><div class="range-row"><label for="saving">储蓄率 S（占GDP）</label><output id="savingOut">45</output><input id="saving" type="range" min="20" max="60" step="1" value="45"></div><div class="range-row"><label for="invest">投资率 I（占GDP）</label><output id="investOut">40</output><input id="invest" type="range" min="15" max="60" step="1" value="40"></div></div><div class="globe-vis"><div class="stat-grid"><div class="stat"><div class="v" id="caVal">—</div><div class="l">经常账户 CA（S−I）</div></div><div class="stat"><div class="v" id="caType">—</div><div class="l">顺差 / 逆差</div></div></div><div class="note good" id="caNote">拖动滑杆：储蓄超过投资 → 顺差（富余储蓄借给外国）。</div></div></div>
+ <div class="note warn"><b>关键辨析：</b>顺差与出口竞争力没有必然联系。出口竞争力强但内需更旺，可以是逆差国；出口竞争力弱但内需更弱，也可以是顺差国。把顺差当成“贸易战赢了”，是把会计恒等式当成绩单。</div>
+</div></div></section>
+
+<section id="t4"><div class="wrap"><div class="sec-head"><div class="sec-num">4</div><div><h2>中国的顺差 · 富余储蓄去了哪里？</h2><p>对应课件第6—7页：中国国内储蓄长期多于国内投资，富余储蓄变成经常账户顺差。</p><span class="tag">判断：顺差是不是“赢了”</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>中国富余储蓄的走势与经常账户顺差走势基本吻合（数据源不同、误差较大但趋势一致）。顺差意味着国内产出超过内需、储蓄超过投资。</div></div>
+ <div class="flow"><span>国内高储蓄</span><b>→</b><span>储蓄 &gt; 投资</span><b>→</b><span>富余储蓄</span><b>→</b><span>经常账户顺差</span><b>→</b><span>借给外国</span></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">一个家庭年收入20万、花15万，剩下5万借给邻居。这家人“打赢邻居”了吗？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-win="yes">赢了，借给邻居是实力</button><button class="choice" type="button" data-win="no">没有，只是储蓄率高、消费少</button></div><div class="feedback" id="winFeedback" aria-live="polite"></div></div>
+ <div class="note">课件图示：中国国内储蓄长期高于投资（第6页，源IMF），富余储蓄转为经常账户顺差（第7页，源CEIC）。这是同一恒等式的两面。</div>
+</div></div></section>
+
+<section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>美国的逆差 · 储蓄缺口如何弥补？</h2><p>对应课件第8—9页：美国国内储蓄长期少于投资，缺口由经常账户逆差弥补。</p><span class="tag">镜像关系：顺差国与逆差国互为条件</span></div></div>
+<div class="tool"><div class="boundaryQ"><b>投资率为24%，国民储蓄率为19%，经常账户余额占GDP多少？</b><br><button class="quickCheck" type="button" aria-expanded="false">查看解析 ＋</button><p hidden>−5%。这是全球口径，不能据此推算某一双边货物贸易逆差。</p></div><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>美国正好相反：国内投资大于国内储蓄，富余储蓄为负，对应经常账户逆差，体现为使用国外储蓄。地球是封闭经济，全球顺差与逆差大体相等。</div></div>
+ <div class="grid2"><div class="panel"><h3>🇨🇳 顺差国（中国）</h3><p>储蓄 &gt; 投资 → CA为正 → 内需不足、储蓄过剩 → 资本净流出。</p></div><div class="panel"><h3>🇺🇸 逆差国（美国）</h3><p>投资 &gt; 储蓄 → CA为负 → 内需过剩、储蓄不足 → 资本净流入。</p></div></div>
+ <div class="flow"><span>中国富余储蓄</span><b>⇄</b><span>美国储蓄缺口</span><b>＝</b><span>全球失衡的两面</span></div>
+ <div class="note good">结论：中国等顺差国的内需不足、储蓄过剩，需要美国等逆差国的内需过剩、储蓄不足来平衡。两边的失衡是互为条件的，不是单方面的“错误”。</div>
+</div></div></section>
+
+<section id="t6"><div class="wrap"><div class="sec-head"><div class="sec-num">6</div><div><h2>全球资本流动链条 · 顺差国的钱流向了谁？</h2><p>对应课件第11页与讲义：顺差国储蓄流向逆差国（主要是美国）。</p><span class="tag">点击追踪资本的流向</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>中国的经常账户顺差大部分变成了对美国金融资产的增持；美国的经常账户逆差对应其国内杠杆率的上升。资本从顺差国流向逆差国，是全球失衡的资金面。</div></div>
+ <div class="flow"><span>中国出口赚取美元</span><b>→</b><span>经常账户顺差</span><b>→</b><span>增持美国金融资产</span><b>→</b><span>美国杠杆率上升</span><b>→</b><span>美国逆差得以维持</span></div>
+ <div style="text-align:center;margin-top:14px"><button class="btn secondary" type="button" id="revealChain">为什么美国能一直当逆差国？</button></div>
+ <div class="reveal" id="chainReveal">因为只有美国能用本币借外债、用印钞能力偿还。其他国家逆差积累多了、外债还不上，就会爆发国际收支危机。这个差别，是理解后面所有危机的钥匙——凯恩斯二战后设计国际货币体系时就已想到这一点。美国借的是自己印的票子，还的时候再印一批，这就是“嚣张的特权”（exorbitant privilege）。</div>
+ <div class="note warn"><b>反面提醒：</b>除美国外，外债是硬约束。国内债务则不同：只要通胀没起来、国际收支健康，国家增加内债问题不大，真正约束在供给能力而非债务数字。</div>
+</div></div></section>
+
+<section id="t7"><div class="wrap"><div class="sec-head"><div class="sec-num">7</div><div><h2>全球储蓄过剩 · 伯南克的 saving glut</h2><p>对应课件第12—13页：全球储蓄供给显著增加，压低长期利率、扩大美国赤字。</p><span class="tag">判断：危机后回报率下降，储蓄率却仍高</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>伯南克2005年指出：几种力量合起来造成全球储蓄供给显著增加，可解释美国经常账户赤字增大与全球较低长期利率；原先流向新兴市场的信贷发生逆转，这些国家从借款人变成净借出者。</div></div>
+ <div class="panel"><h3>伯南克（2005）</h3><p style="font-style:italic">“全球储蓄过剩……可以解释美国经常账户赤字的增大，以及全球较低的长期利率水平……让这些国家从之前的国际资本市场的借款人变成了净借出者。”</p></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：次贷危机后全球资本回报率大不如前，但全球储蓄率仍处高位——这说明什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-glut="yes">储蓄过剩仍在，资金找不到高回报去处</button><button class="choice" type="button" data-glut="no">危机后储蓄率必然大幅下降</button></div><div class="feedback" id="glutFeedback" aria-live="polite"></div></div>
+ <div class="note">课件第13页图示：次贷危机后全球资本回报率下降、全球储蓄率仍高——全球储蓄过剩（源IMF）。</div>
+</div></div></section>
+
+<section id="t8"><div class="wrap"><div class="sec-head"><div class="sec-num">8</div><div><h2>中国的贡献 · 中国的储蓄过剩＝全球的储蓄过剩</h2><p>对应课件第14—15页：全球储蓄过剩主要原因在于中国的高储蓄。</p><span class="tag">判断：中国储蓄超过美欧日意味着什么</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>课件指出全球储蓄过剩的主要原因在于中国高储蓄；中国的储蓄超过了美国、欧盟和日本，因此“中国的储蓄过剩就是全球的储蓄过剩”。</div></div>
+ <div class="grid3"><div class="panel"><h3>中国</h3><p>储蓄规模超过美国、欧盟、日本，成为全球储蓄过剩的主要来源。</p></div><div class="panel"><h3>传导</h3><p>富余储蓄通过经常账户顺差流向海外，压低全球长期利率。</p></div><div class="panel"><h3>结果</h3><p>全球资本回报率下行，资金涌向美国金融资产。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">按课件的逻辑，中国高储蓄与全球低利率是什么关系？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-global="cause">中国富余储蓄供给全球，压低长期利率</button><button class="choice" type="button" data-global="none">两者无关</button></div><div class="feedback" id="globalFeedback" aria-live="polite"></div></div>
+ <div class="note warn"><b>观点标注：</b>“全球储蓄过剩主要原因在于中国高储蓄”“中国储蓄过剩就是全球储蓄过剩”是课件（及伯南克传统）的论点，是一种归因视角；课堂可讨论是否还有其他来源与解释。</div>
+</div></div></section>
+
+<section id="t9"><div class="wrap"><div class="sec-head"><div class="sec-num">9</div><div><h2>θ 数值模拟 · 居民拥有资本份额越少会怎样？</h2><p>对应课件第16—19页：θ越大（居民拥有资本份额越少），本国消费越低、回报率越低、本国福利越低、外国福利越高。</p><span class="tag">拖动θ，看四个结论如何同时变化</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>课件用数值模拟说明：本国居民拥有的资本份额越少（θ越大），本国消费越低、外国消费越高、本国借出资本越多、全球资本回报率越低、本国居民福利越低而外国居民福利越高。这把前几讲的企业所有权问题接到了国际失衡上。</div></div>
+ <div class="sim-stage"><div><div class="range-row"><label for="theta">θ（居民拥有资本份额越少 → 越大）</label><output id="thetaOut">0.5</output><input id="theta" type="range" min="0" max="100" step="5" value="50"></div><p class="small muted">拖动观察四个方向（示意，非精确数值）：</p><div class="sim-metrics"><div class="sim-metric"><span>本国消费</span><b id="simCons">—</b></div><div class="sim-metric"><span>外国消费</span><b id="simForeign">—</b></div><div class="sim-metric"><span>全球资本回报率</span><b id="simReturn">—</b></div><div class="sim-metric"><span>本国 / 外国福利</span><b id="simWelfare">—</b></div></div></div>
+ <div class="panel"><h3>机制链</h3><p>居民拥有的资本份额少 → 本国消费低、储蓄多 → 资本借给外国 → 全球资金供给多、回报率降 → 外国受益、本国福利受损。</p><div class="note good" style="margin-top:8px">这解释了为什么“企业面纱”戳不穿不只是国内问题，还会通过资本流动放大为全球失衡。</div></div></div>
+ <div class="note warn"><b>模型边界：</b>θ模拟为课件“作者估算”，只呈现机制方向，横轴与数值为课堂示意，不是对中国或任何国家的实证预测。请勿把示意值当作真实数据引用。</div>
+</div></div></section>
+
+<section id="t10"><div class="wrap"><div class="sec-head"><div class="sec-num">10</div><div><h2>国际收支危机的机制 · 外债欠太多，还不起</h2><p>对应讲义第三部分：外债不能用本币偿还，债主催债时本币贬值、需求萎缩。</p><span class="tag">本币债 vs 外币债：为什么美国例外</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>危机机制一句话：外债欠太多、还不起。外债不能用本币偿还，国家必须把本币换成美元等硬通货，本币因此贬值；为还债，国内不能消费、不能投资，需求大幅萎缩。</div></div>
+ <div class="flow"><span>外债积累（美元计价）</span><b>→</b><span>债主催债</span><b>→</b><span>本币换美元、本币贬值</span><b>→</b><span>压缩消费投资</span><b>→</b><span>经济重创</span></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：为什么美国能长期逆差而不爆发国际收支危机？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-crisis="size">因为美国经济规模大</button><button class="choice" type="button" data-crisis="currency">因为美国用本币借外债、可印钞偿还</button></div><div class="feedback" id="crisisFeedback" aria-live="polite"></div></div>
+ <div class="note">借美元债像借别人的粮票：你自己印的票子人家不认；美国借的是自己印的票子，还的时候再印一批。这是唯一不会发生国际收支危机的逆差国。</div>
+</div></div></section>
+
+<section id="t11"><div class="wrap"><div class="sec-head"><div class="sec-num">11</div><div><h2>三大危机案例 · 泰国、欧洲、拉美</h2><p>对应讲义：1997亚洲金融危机、2010欧债危机、巴西阿根廷的反复摔倒。</p><span class="tag">点击案例，比较外债结构与融资条件</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>三个案例表面不同（货币危机、主权债务危机、中等收入陷阱），本质都指向国内失衡：投资长期高于储蓄、经常账户大额逆差、外债累积。</div></div>
+ <div class="crisis-grid"><div class="crisis-card"><div class="yr">1997 · 泰国</div><h3>亚洲金融危机</h3><p>7月2日放弃固定汇率，泰铢从约25跌到约55兑1美元。危机前投资持续高于储蓄、长期逆差积累外债；危机后投资率从GDP 40%多降到约20%。</p></div><div class="crisis-card"><div class="yr">2010 · 欧洲</div><h3>欧债危机</h3><p>表面是主权债务危机，本质是国际收支危机。边缘国家逆差、核心国家顺差急剧扩大；西班牙国债占GDP低于德国，问题在逆差与外债而非政府债务数字。</p></div><div class="crisis-card"><div class="yr">长期 · 巴西阿根廷</div><h3>中等收入陷阱</h3><p>国内储蓄低、撑不起高投资率，投资一高就输入储蓄形成逆差，逆差久了爆发危机、打回原样。净出口占比与投资占比明显负相关。</p></div></div>
+ <div class="note warn"><b>欧元区的根本问题：</b>它是“没有财政联盟的货币联盟”——各房间共用一个钱包却没有共同账本，花超了又不能印钱。正常国家内部（如中国省际）可靠财政转移支付平衡差异，欧元区财政权难集中。讲者判断：要么解体，要么形成财政联盟走向“欧洲国”。</div>
+ <div class="note"><b>外债 vs 内债：</b>外债是硬约束，内债不同——只要通胀没起来、国际收支健康，国家增加内债问题不大。1997年中国承诺人民币不贬值、香港靠货币局制度守住港币，重要后盾是中国大陆危机前有较大经常账户盈余。</div>
+</div></div></section>
+
+<section id="t12"><div class="wrap"><div class="sec-head"><div class="sec-num">12</div><div><h2>巴西阿根廷 vs 中国 · 为什么中国不会以同样方式落入陷阱？</h2><p>对应讲义：中国的净出口与投资正相关，与巴西阿根廷的负相关相反。</p><span class="tag">理论边界：连逻辑也要追问前提</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>巴西阿根廷：储蓄给定，投资高则逆差、投资低则顺差（净出口与投资负相关）。中国相反：净出口与投资正相关，越投资顺差越大——因为中国很大一块储蓄是企业储蓄，随投资增长而增加，国民总储蓄成了投资的函数。</div></div>
+ <div class="grid2"><div class="panel"><h3>🇧🇷🇦🇷 巴西、阿根廷</h3><p>净出口占比与投资占比<b>负相关</b>；国内储蓄是发展硬约束；危机反复打断增长。</p></div><div class="panel"><h3>🇨🇳 中国</h3><p>净出口与投资<b>正相关</b>；企业储蓄随投资增长，国民总储蓄成投资的函数。</p></div></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">“中国不会以巴西阿根廷方式落入中等收入陷阱”——这意味着中国不会落入陷阱吗？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-bound="yes">是，风险已排除</button><button class="choice" type="button" data-bound="no">不，只排除了一个路径</button></div><div class="feedback" id="boundFeedback" aria-live="polite"></div></div>
+ <div class="note warn"><b>理论边界（讲义第四部分）：</b>整套分析从“经济发展以提升消费者福利为目标”出发，这个前提并非无可辩驳（改革开放前目标是独立自主与国家安全）。跟随任何理论都要追问四件事：出发点是什么？核心假设是什么？假设是否必须接受？边界在哪里？连贯的逻辑有说服力，但说服力不等于前提正确。</div>
+</div></div></section>
+
+<section id="questions"><div class="wrap"><div class="sec-head"><div class="sec-num">?</div><div><h2>课堂讨论题抽题器 · 用恒等式算一遍</h2><p>依据讲义配套讨论题（国际收支恒等式与危机机制部分）改编，一轮不重复。</p><span class="tag">第7、8题最值得动手算</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>抽题后给1分钟独立思考，按“观点—机制—证据—边界”四步回答。第7题建议拿储蓄率、投资率、经常账户差额三个数验证恒等式，算一遍比读十遍定义管用。</div></div>
+ <div class="question-box"><div class="qno" id="questionNo">本轮尚未抽题</div><div class="qtext" id="questionText">点击下方按钮，抽取一道第6讲讨论题。</div><div class="hint" id="questionHint">抽题后将显示思考线索，不直接给出标准答案。</div></div>
+ <div class="choice-row" style="margin-top:14px"><button class="btn" type="button" id="drawQuestion">🎲 抽一道题</button><button class="btn secondary" type="button" id="shuffleQuestions">重新洗牌</button></div><div class="feedback" id="questionStatus" aria-live="polite">本轮共12题，抽过的题目不会重复。</div>
+</div></div></section>
+
+<section id="reflection"><div class="wrap"><div class="sec-head"><div class="sec-num">✍</div><div><h2>课堂反思 · 账本改变了哪个判断？</h2><p>对应讲义理论边界：说服力不等于前提正确，要追问理论的出发点与边界。</p><span class="tag">三句话完成学习闭环</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>教师引导：</b>本讲最值得反思的两个点——“顺差不是赢了，而是把储蓄借给别人”“外债是硬约束、内债不同”。把恒等式算一遍，很多看似政治化的争论会还原成会计关系。</div></div>
+ <div class="reflect-grid"><div><label for="beforeText">1. 我原来认为……</label><textarea id="beforeText" placeholder="写下课前对“顺差”“贸易战”的直觉"></textarea></div><div><label for="afterText">2. 今天我发现……</label><textarea id="afterText" placeholder="写下被修正的认识或新学到的机制"></textarea></div><div><label for="evidenceText">3. 我还要追问的前提是……</label><textarea id="evidenceText" placeholder="写下理论出发点、假设或边界的疑问"></textarea></div></div><div class="choice-row" style="margin-top:12px"><button class="btn" type="button" id="makeReflection">生成反思摘要</button><button id="copyReflection" type="button">复制摘要</button><button id="saveNotes" type="button">下载摘要</button><button class="btn ghost" type="button" id="clearReflection">清空</button></div><span id="copyMsg" role="status"></span><div class="output" id="reflectionOutput" aria-live="polite"></div>
+</div></div></section>
+
+<section id="practice" data-n="6"><div class="wrap">
+ <div class="sec-head"><div class="sec-num">练</div><div><h2>贸易顺差与国内储蓄有什么关系？</h2><p>课后拓展 · 国际收支、经常账户、储蓄投资差额</p></div></div>
+ <div class="tool"><div class="labColumns"><div><h3>从案例到模型</h3><p>出口企业收到外汇后可能持有境外存款。货物出口和金融资产增加分别记在哪个账户？先按居民身份界定跨境交易，再看交易性质。</p><p>支出法有 Y = C + I + G + NX。在国民可支配总收入中再计入来自国外的初次和二次收入净额，扣除最终消费得到国民储蓄。因而 S − I = CA。</p><p>把储蓄和投资都按同期GDP折算。这里的投资是资本形成总额，含存货变动。经常账户还包括服务和跨境收入。</p></div>
+ <div class="labBox"><label for="caseX">国民储蓄率（%）<output id="xVal"></output></label><input type="range" id="caseX" min="10" max="60" value="42" step="1"><label for="caseY">投资率（%）<output id="yVal"></output></label><input type="range" id="caseY" min="10" max="60" value="40" step="1"><div aria-live="polite">经常账户余额占GDP比重<br><b id="outCase"></b> %</div><div>储蓄率 − 投资率</div><small>模拟数据，仅用于比较情景。结果最多保留两位小数。</small></div></div>
+ <h3>检验你的判断</h3><div class="caseQ"><b>同一国家的储蓄投资差额能直接确定其对某一贸易伙伴的双边顺差。</b><br><button data-ok="0" aria-pressed="false">正确</button><button data-ok="1" aria-pressed="false">错误</button><p class="answerCase" aria-live="polite" hidden><strong></strong>宏观恒等式约束对全球的合计，不决定双边分布。</p></div><div class="caseQ"><b>储蓄率不变，投资率提高3个百分点，经常账户余额占比怎样变化？</b><br><button data-ok="0" aria-pressed="false">上升3个百分点</button><button data-ok="1" aria-pressed="false">下降3个百分点</button><p class="answerCase" aria-live="polite" hidden><strong></strong>这是其他口径相同时的核算关系，不能单独确定因果。</p></div>
+ <details><summary>课堂追问 · 若货物顺差扩大，经常账户顺差却缩小，去哪里查原因？</summary><p>逐项检查服务差额、初次收入与二次收入，保持同一币种和时期。</p></details><p>查证线索　国家外汇管理局《中国国际收支平衡表》，查货物、服务、初次收入和二次收入。</p>
+ <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
+ <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section>
+<section id="guide"><div class="wrap"><div class="sec-head"><div class="sec-num">教</div><div><h2>教师使用指南 · PPT对应关系与授课提醒</h2><p>工具箱不替代讲义和PPT，而是把关键概念转化为可操作的课堂任务。</p></div></div>
+<div class="tool"><div class="guide-grid">
+ <div class="guide-card"><h3>建议课堂使用顺序</h3><ul><li>读懂账本：BOP记账、流量与存量。</li><li>核心工具：三大恒等式推演，务必让学生动手算。</li><li>失衡：中国顺差、美国逆差、资本链条。</li><li>储蓄过剩：伯南克、中国贡献、θ模拟。</li><li>危机：机制、三大案例、拉美与中国、理论边界。</li><li>收尾：抽题器与三句话反思。</li></ul></div>
+ <div class="guide-card"><h3>PPT页码对应（共19页）</h3><ul><li>第2—4页：2018年BOP表、记账说明、2018年IIP表。</li><li>第5页：国民收入恒等式；第6—9页：中美储蓄—投资与经常账户。</li><li>第10—11页：全球失衡与资本流动链条。</li><li>第12—15页：全球储蓄过剩（伯南克引文、中国高储蓄）。</li><li>第16—19页：四个θ数值模拟（消费、回报率、本国福利、外国福利）。</li></ul></div>
+ <div class="guide-card"><h3>主要来自讲义的内容</h3><ul><li>BOP三大账户细则、复式记账方向与差额定义。</li><li>2023年BOP/IIP具体数字、三个恒等式的文字推导。</li><li>国际收支危机机制、为什么只有美国能长期逆差。</li><li>1997亚洲金融危机、2010欧债危机、巴西阿根廷对比。</li><li>理论边界四问、外债与内债的区别。</li></ul></div>
+ <div class="guide-card"><h3>授课前须注意</h3><ul><li>BOP数据课件用2018年、讲义用2023年，IIP用2023年底，分别标明年份。</li><li>θ数值模拟为作者估算、横轴为课堂示意，不是实证预测。</li><li>“中国储蓄过剩就是全球过剩”“中国不会以拉美方式落入陷阱”为课件/讲者论点，呈现理由与反驳。</li><li>欧债危机“本质是国际收支危机”、“欧元区要么解体要么财政联盟”为讲者判断。</li></ul></div>
+</div>
+<div class="note warn"><b>数据使用原则：</b>工具箱保留原始材料中的历史数据与作者估算，不擅自把不同年份、不同口径的数据拼接。若用于公开课件、论文或政策报告，应回到Wind（万得）、IMF、CEIC等原始来源复核。</div>
+<div class="note"><b>运行说明：</b>本工具箱为单文件HTML，无需联网、无需安装插件。下载后用Chrome、Edge等现代浏览器打开即可。刷新页面可恢复初始状态；模拟器与课堂输入均在当前页面内运行，不会上传或保存学生输入。</div>
+</div></div></section>
+<div class="wrap endLinks"><a href="../index.html#course-map">课程地图</a><a href="lecture-05.html">← 上一讲</a><a href="#reflection">课堂反思</a><a href="lecture-07.html">下一讲 →</a></div><footer><div class="wrap">西藏大学《宏观经济学：中国视角》· 第6讲互动教学工具箱｜教学辅助材料，概念和数据以正式课件、讲义及可核验来源为准</div></footer>
+<button id="backTop" type="button" aria-label="返回顶部">↑</button>
+
+<script>
+'use strict';
+const $ = (s,root=document)=>root.querySelector(s);
+const $$ = (s,root=document)=>Array.from(root.querySelectorAll(s));
+const setText=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=String(value)};
+
+/* Tool 1: BOP double-entry */
+$$('[data-bop]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-bop]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.bop==='credit';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('bopFeedback',ok?'正确。商品出口使本国商品（资源）流往国外，按“有借必有贷”记入贷方（经常账户贷方）。':'再想想：按课件定义，贷方业务导致资源从本国流出。出口正是本国商品流出，应记贷方。');
+}));
+
+/* Tool 2: BOP vs IIP tabs */
+$$('[data-acc]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-acc]').forEach(b=>b.classList.remove('active'));
+  $$('.tab-panel[id^="acc-"]').forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');$('#acc-'+btn.dataset.acc).classList.add('active');
+}));
+
+/* Tool 3: national income identity simulator */
+const saving=$('#saving'),invest=$('#invest');
+function updateCA(){const s=Number(saving.value),i=Number(invest.value),ca=s-i;setText('savingOut',s);setText('investOut',i);setText('caVal',(ca>0?'+':'')+ca+'%');setText('caType',ca>0?'顺差':ca<0?'逆差':'平衡');setText('caNote',ca>0?'储蓄>投资：富余储蓄以顺差形式借给外国。':ca<0?'投资>储蓄：储蓄缺口由逆差（资本流入）弥补。':'储蓄=投资：经常账户平衡。');}
+saving.addEventListener('input',updateCA);invest.addEventListener('input',updateCA);updateCA();
+
+/* Tool 4: China surplus - not "winning" */
+$$('[data-win]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-win]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.win==='no';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('winFeedback',ok?'正确。顺差只是储蓄率高、消费少，把富余储蓄借给邻居——不是“打赢了邻居”。':'再想想：把会计恒等式当成绩单，就会误读顺差。');
+}));
+
+/* Tool 6: capital chain reveal */
+$('#revealChain').addEventListener('click',()=>{const r=$('#chainReveal');const show=!r.classList.contains('show');r.classList.toggle('show',show);$('#revealChain').textContent=show?'收起':'为什么美国能一直当逆差国？'});
+
+/* Tool 7: saving glut */
+$$('[data-glut]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-glut]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.glut==='yes';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('glutFeedback',ok?'正确。危机后回报率下降但储蓄率仍高，说明全球储蓄过剩仍在、资金找不到高回报去处。':'再想想：课件图示显示储蓄率仍处高位，并非必然大幅下降。');
+}));
+
+/* Tool 8: China's contribution */
+$$('[data-global]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-global]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.global==='cause';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('globalFeedback',ok?'正确。按课件逻辑，中国富余储蓄供给全球资本市场，压低长期利率。':'再想想：伯南克传统与课件都把中国高储蓄视为全球储蓄过剩主因。');
+}));
+
+/* Tool 9: theta simulation */
+const theta=$('#theta');
+function updateTheta(){const t=Number(theta.value)/100;setText('thetaOut',t.toFixed(2));setText('simCons',(100-40*t).toFixed(0)+' ↓');setText('simForeign',(60+40*t).toFixed(0)+' ↑');setText('simReturn',(5-3*t).toFixed(1)+'% ↓');setText('simWelfare','本国↓ / 外国↑');}
+theta.addEventListener('input',updateTheta);updateTheta();
+
+/* Tool 10: crisis mechanism */
+$$('[data-crisis]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-crisis]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.crisis==='currency';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('crisisFeedback',ok?'正确。美国用本币借外债、可印钞偿还，是唯一不会发生国际收支危机的逆差国。':'再想想：关键不在规模，而在能否用本币偿还外债。');
+}));
+
+/* Tool 12: Brazil/Argentina vs China & theory boundary */
+$$('[data-bound]').forEach(btn=>btn.addEventListener('click',()=>{
+  $$('[data-bound]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
+  const ok=btn.dataset.bound==='no';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
+  setText('boundFeedback',ok?'正确。讲义只排除了“以巴西阿根廷方式”落入陷阱，是否以其他方式落入尚未分析。':'再想想：排除一个路径≠排除所有风险，注意理论的边界。');
+}));
+
+/* Discussion question drawer: no repeats within a round */
+const questions=[
+ {q:'国际收支平衡表为什么采用复式记账？出口应记入借方还是贷方？',h:'有借必有贷、金额相等；贷方使本国资产减少或负债增加。'},
+ {q:'BOP与IIP有什么区别？为什么说只看负债不看资产账永远是歪的？',h:'BOP是流量、IIP是存量；中国2023年底净头寸约2.9万亿美元为正。'},
+ {q:'请用三个数验证“经常账户＝储蓄−投资”这个恒等式。',h:'拿储蓄率、投资率、CA占GDP三个数算一遍，注意符号与口径。'},
+ {q:'为什么贸易顺差与出口竞争力没有必然联系？',h:'顺差=产出>内需=储蓄>投资；竞争力强但内需更旺也可逆差。'},
+ {q:'全球资本流动链条中，中国的顺差为什么变成了美国杠杆率的上升？',h:'顺差国储蓄流向逆差国；中国增持美国金融资产，对应美国加杠杆。'},
+ {q:'伯南克所说的“全球储蓄过剩”如何解释美国赤字与全球低利率？',h:'储蓄供给增加压低长期利率、扩大逆差；新兴市场从借款人变净借出者。'},
+ {q:'θ数值模拟说明：居民拥有资本份额越少，本国与外国福利分别如何变化？',h:'θ越大本国消费越低、回报率越低、本国福利越低、外国福利越高；仅示意。'},
+ {q:'为什么只有美国能长期做逆差国而不爆发国际收支危机？',h:'用本币借外债、可印钞偿还（“嚣张的特权”）；他国逆差累积会危机。'},
+ {q:'1997年亚洲金融危机的国内根源是什么？为什么危机后投资大幅收缩？',h:'投资长期高于储蓄、逆差积累美元外债；短期储蓄难变，只能压缩投资。'},
+ {q:'欧债危机的本质是什么？为什么它不是简单的政府债务过高？',h:'本质是国际收支危机；西班牙国债占比低于德国，问题在逆差与外债。'},
+ {q:'欧元区作为“没有财政联盟的货币联盟”，根本问题在哪里？',h:'共用货币无共同财政、不能印钱；缺财政转移支付平衡区域差异。'},
+ {q:'为什么讲者要求不断追问理论的出发点与边界？',h:'整套分析以“提升消费者福利”为前提，说服力不等于前提正确。'}
+];
+let bag=[],drawn=0;
+function shuffleQuestionBag(){bag=questions.map((_,i)=>i);for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}drawn=0;$('#drawQuestion').disabled=false;$('#drawQuestion').textContent='🎲 抽一道题';setText('questionNo','本轮尚未抽题');setText('questionText','点击下方按钮，抽取一道第6讲讨论题。');setText('questionHint','抽题后将显示思考线索，不直接给出标准答案。');setText('questionStatus','已重新洗牌。本轮共12题，抽过的题目不会重复。')}
+function drawQuestion(){if(!bag.length){setText('questionStatus','本轮12道题已全部抽完，请重新洗牌。');$('#drawQuestion').disabled=true;return}const i=bag.pop(),item=questions[i];drawn++;setText('questionNo','本轮第'+drawn+'/12题');setText('questionText',item.q);setText('questionHint','思考线索：'+item.h);setText('questionStatus','已抽取'+drawn+'题，剩余'+bag.length+'题。');if(!bag.length){$('#drawQuestion').disabled=true;$('#drawQuestion').textContent='本轮已抽完'}}
+$('#drawQuestion').addEventListener('click',drawQuestion);$('#shuffleQuestions').addEventListener('click',shuffleQuestionBag);shuffleQuestionBag();
+
+/* Reflection */
+$('#makeReflection').addEventListener('click',()=>{const a=$('#beforeText').value.trim(),b=$('#afterText').value.trim(),c=$('#evidenceText').value.trim();if(!a&&!b&&!c){$('#reflectionOutput').textContent='请至少填写一项，再生成反思摘要。';$('#reflectionOutput').classList.add('show');return}$('#reflectionOutput').textContent='第6讲课堂反思\n\n1. 我原来认为：\n'+(a||'（尚未填写）')+'\n\n2. 今天我发现：\n'+(b||'（尚未填写）')+'\n\n3. 我还想追问的前提：\n'+(c||'（尚未填写）');$('#reflectionOutput').classList.add('show')});
+
+$('#clearReflection').addEventListener('click',()=>{['#beforeText','#afterText','#evidenceText'].forEach(s=>$(s).value='');$('#reflectionOutput').textContent='';$('#reflectionOutput').classList.remove('show')});
+
+/* Back to top */
+const backTop=$('#backTop');window.addEventListener('scroll',()=>backTop.classList.toggle('show',window.scrollY>500),{passive:true});backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+</script>
+<script>;(()=>{
+ const get=id=>document.getElementById(id), panel=get('practice'), n=panel.dataset.n
+ const storeKey='macro.zh.v2:'+location.pathname.split('/chapters/')[0]+':'
+ function save(k,v){try{localStorage.setItem(storeKey+k,v);return true}catch{return false}}
+ function read(k){try{return localStorage.getItem(storeKey+k)}catch{return null}}
+ save('last',n)
+ const mark=get('lessonDone')
+ function refresh(){const done=read(n)==='1';mark.textContent=done?'已完成 ✓ · 撤销':'标记本讲已完成';mark.setAttribute('aria-pressed',done)}
+ refresh()
+ mark.onclick=()=>{if(save(n,read(n)==='1'?'0':'1'))refresh();else get('lessonMsg').textContent='浏览器未开放本地存储，无法保存进度。'}
+ const xInput=get('caseX'),yInput=get('caseY')
+ function update(){
+  const x=+xInput.value,y=+yInput.value
+  get('xVal').textContent=x;get('yVal').textContent=y
+  get('outCase').textContent=Number((x-y).toFixed(2)).toLocaleString('zh-CN')
+ }
+ xInput.oninput=yInput.oninput=update;update()
+ panel.querySelectorAll('[data-ok]').forEach(b=>b.onclick=()=>{
+  const row=b.parentElement
+  row.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',t===b))
+  row.querySelector('strong').textContent=b.dataset.ok==='1'?'回答正确。':'再想一想。'
+  row.lastElementChild.hidden=false
+ })
+ get('labResetAll').onclick=()=>{
+  for(const e of [xInput,yInput])e.value=e.defaultValue
+  update()
+  panel.querySelectorAll('[data-ok]').forEach(b=>b.setAttribute('aria-pressed','false'))
+  panel.querySelectorAll('.answerCase').forEach(e=>e.hidden=true)
+  panel.querySelectorAll('details').forEach(e=>e.open=false)
+ }
+ const msg=get('copyMsg'),out=get('reflectionOutput'),fields=['beforeText','afterText','evidenceText'].map(get)
+ function summary(){get('makeReflection').click();return fields.some(e=>e.value.trim())?out.textContent:''}
+ function clearMsg(){msg.textContent=''}
+ fields.forEach(e=>e.addEventListener('input',()=>{clearMsg();out.textContent='';out.classList.remove('show')}))
+ get('clearReflection').addEventListener('click',clearMsg)
+ get('makeReflection').addEventListener('click',clearMsg)
+ get('copyReflection').onclick=async()=>{
+  const s=summary();if(!s)return
+  try{await navigator.clipboard.writeText(s);msg.textContent='摘要已复制。'}catch{
+   const r=document.createRange();r.selectNodeContents(out);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r)
+   msg.textContent='已选中摘要，请按 Ctrl+C、⌘C 或长按复制。'
+  }
+ }
+ get('saveNotes').onclick=()=>{
+  const s=summary();if(!s)return
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',s],{type:'text/plain;charset=utf-8'}));a.download='第'+n+'讲课堂反思.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+ }
+ document.querySelectorAll('div.cone-card,.chain-step .top,div.jar-card,div.sys-card,div.money-card,div.regime-card,div.opt-card,div.shock-card,div.lever-card,div.scenario[data-sc],div.contra-card,div.school-card,div.para-card,div.worldview-card,div.boundary-card,div.three-card,div.evidence-card[data-window],div.account-card[data-acct],div.know-card,div.rung').forEach(el=>{
+  if(el.tabIndex>=0)return
+  el.tabIndex=0;el.setAttribute('role','button')
+  el.addEventListener('keydown',e=>{if(e.target===el&&['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+ })
+ document.querySelectorAll('input[type=range]').forEach(e=>{if(!e.labels.length&&!e.hasAttribute('aria-label'))e.setAttribute('aria-label',e.previousElementSibling?.textContent||e.closest('section').querySelector('h2').textContent)})
+ const nav=document.querySelector('nav.nav .wrap')
+ function align(){const a=Array.from(nav.querySelectorAll('a')).find(a=>a.hash===location.hash);if(a)nav.scrollLeft=a.offsetLeft-40}
+ window.addEventListener('hashchange',align);align()
+})()
+</script><script>;(()=>{
+ const n=+document.querySelector('#practice').dataset.n
+ function wire(selector,notes){
+  document.querySelectorAll(selector).forEach((el,j)=>{
+   const content=notes?document.createElement('div'):el.querySelector('p')
+   if(!content)return
+   if(notes){content.textContent=notes[j];el.append(content)}
+   content.classList.add('moreCase')
+   el.classList.add('caseExpand')
+   el.tabIndex=0;el.setAttribute('role','button')
+   const indicator=document.createElement('span')
+   indicator.className='caseToggle';el.append(indicator)
+   function show(open){
+    content.hidden=!open;el.setAttribute('aria-expanded',open)
+    indicator.textContent=open?'收起 −':notes?'展开辨析 ＋':'查看详情 ＋'
+   }
+   show(false)
+   el.addEventListener('click',()=>show(content.hidden))
+   el.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.click()}})
+  })
+ }
+ if(n===6||n===7)wire('.crisis-grid .crisis-card')
+ if(n>=10&&n<=13)wire('.tl-item')
+ if(n===10)wire('.road-step')
+ if(n===11){
+  wire('#t4 .gap-step',['实际产出98、潜在产出100，缺口为−2%。即使今年增长很快，也可能还没有补足过去的缺口。','订单回暖时，企业可能先增加工时再招聘。失业率与缺口的对应关系会随劳动参与率变化。','需求扩张可使产出与价格同向变化。若原材料涨价导致供给收缩，二者可能反向变化。','给定预期和供给条件，短期存在这种经验关系。预期调整后，曲线位置也会改变。'])
+  wire('#t7 .gap-step',['承诺能否影响工资谈判，取决于公众是否相信政策会兑现。','工资合同已确定时，意外的物价上涨可能暂时降低实际工资。','理性预期下，劳动者会把可预见的偏离提前计入合同。','讨论规则和信誉如何改变决策者事后偏离承诺的激励。'])
+  wire('.steril-card .chain>div',['商业银行买入客户外汇。若央行不参与，不必然新增基础货币。','央行买入外汇并增加商业银行准备金，资产负债表两侧同时扩大。','发行央票可吸收准备金。上调法定准备金率主要改变可用准备金结构，两种操作要区分。'])
+ }
+ if(n===12){
+  wire('.soft-step',['比较居民、企业和政府部门的储蓄，避免把总量当成单一主体的选择。','检查股权集中度、利润分配方案和小股东表决权。','低分红也可能源于高回报再投资，需结合未来可分配现金流估值。','资本利得可能反映盈利改善，不能全部归为投机。','比较不同市场的换手率、估值与新股融资规模。','股权和债务可以并存。抵押条件、税制和风险分担都会影响选择。'])
+  wire('.land-step',['核对政策针对的土地用途与实施日期。','地方政府还需权衡招商、就业与公共服务目标。','观察住宅用地成交、开工和竣工之间的时间差。','区分信贷收紧与供给调整，比较不同城市的人口流入和库存。'])
+ }
+ if(n===13)wire('.mirror-card',['查资金流量表，核对居民财产收入与企业留存收益的关系。','查社会融资与贷款投向。增量、存量和期限不能混作同一个指标。'])
+ if(n===14){wire('.dig-card');wire('.bond-card')}
+ if(n===15){
+  wire('#t5 .grid3 .panel')
+  wire('.rate-step',['先问原有利率限制是否造成资金错配。','若借款人预期有人兜底，报价就未必反映项目真实回报。','核对国发〔2014〕43号文件中政府债务与企业债务的界限。','区分维持在建项目与新开低回报项目的成本。','比较置换前后的付息负担、偿债期限和责任主体。'])
+ }
+})()
+document.querySelectorAll('.quickCheck').forEach(el=>el.addEventListener('click',()=>{
+ const p=el.nextElementSibling;p.hidden=!p.hidden
+ el.textContent=p.hidden?'查看解析 ＋':'收起解析 −'
+ el.setAttribute('aria-expanded',!p.hidden)
+}))
+</script></body>
+</html>
