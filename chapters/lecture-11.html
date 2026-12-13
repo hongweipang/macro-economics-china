@@ -159,12 +159,12 @@ section[id]{scroll-margin-top:6px}
  <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：产出缺口为正时，失业率通常？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-okun="high">上升</button><button class="choice" type="button" data-okun="low">下降（奥肯法则）</button></div><div class="feedback" id="okunFeedback" aria-live="polite"></div></div>
 </div></div></section>
 
-<section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>顺时针螺旋 · 通胀预期如何画出滞胀轨迹</h2><p>对应课件第17—18页：菲利普斯曲线平移，经济在(u, π)平面画出顺时针螺旋。</p><span class="tag">点击阶段，追踪1970s美国的轨迹</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>通胀预期变化带来菲利普斯曲线本身的平移，经济在失业率—通胀平面画出顺时针螺旋。沃尔克紧缩初期通胀预期未降、失业大升；直到公众相信货币超发结束，预期回落、曲线下移。</div></div>
- <div class="tabs"><button class="tab active" type="button" data-spiral="1">① 低预期·沿曲线移动</button><button class="tab" type="button" data-spiral="2">② 预期上升·曲线上移</button><button class="tab" type="button" data-spiral="3">③ 紧缩·失业大升</button><button class="tab" type="button" data-spiral="4">④ 预期回落·曲线下移</button></div>
+<section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>沃尔克紧缩 · 通胀与失业为何呈现顺时针螺旋？</h2><p>对应课件第17—18页：菲利普斯曲线平移，经济在(u, π)平面画出顺时针螺旋。</p><span class="tag">点击四个阶段，比较20世纪70年代至80年代初的变化</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>在通胀预期给定时，需求变化可使经济沿短期菲利普斯曲线移动。预期和供给冲击还会使整条曲线移动。以下用简化模型解释美国的历史经历。</div></div>
+ <div class="tabs"><button class="tab active" type="button" data-spiral="1">① 低预期·沿曲线移动</button><button class="tab" type="button" data-spiral="2">② 预期上升·曲线上移</button><button class="tab" type="button" data-spiral="3">③ 紧缩·失业上升</button><button class="tab" type="button" data-spiral="4">④ 预期回落·曲线下移</button></div>
  <div class="panel" id="spiralPanel"><h3 id="spiralTitle">阶段①：低通胀预期</h3><p id="spiralText">沿菲利普斯曲线移动：失业率下降、通胀上升，政策看似可以“用通胀换就业”。</p></div>
- <div class="note warn">顺时针螺旋说明：预期是核心。任何试图长期用通胀换就业的努力，最终只会推高预期、恶化滞胀。货币政策是调控预期的艺术。</div>
-</div></div></section>
+ <div class="note warn">思辨：若失业率上升时通胀仍高，应同时检查通胀预期和能源等供给冲击。仅凭两条时间序列，无法确定每种因素的作用有多大。</div>
+<div class="note"><b>同一人，两种政策</b>　这里的沃尔克紧缩讨论美联储如何抑制通胀。<a href="lecture-15.html#volckerRule">第15讲的沃尔克规则</a>讨论银行可以从事哪些交易。两者因同一个人得名，政策目标和工具不同。</div></div></div></section>
 
 <section id="t6"><div class="wrap"><div class="sec-head"><div class="sec-num">6</div><div><h2>潜在产出 · 一个悬而未决的关键问题</h2><p>对应课件第20页：潜在产出水平的三种表述如何调和？</p><span class="tag">辨析：三种定义指向同一件事吗</span></div></div>
 <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>潜在产出水平有三重表述——经济不受干扰时自然运行的水平（自然产出）、经济长期运行的趋势、供需平衡产能充分利用时的产出。如何调和这些认知，是货币政策遗留的关键问题（呼应第5、6讲对潜在产出估计的讨论）。</div></div>
@@ -286,7 +286,7 @@ $$('[data-okun]').forEach(btn=>btn.addEventListener('click',()=>{
 }));
 
 /* Tool 5: spiral tabs */
-const spiralData={1:{h:'阶段①：低通胀预期',p:'沿菲利普斯曲线移动：失业率下降、通胀上升，政策看似可以“用通胀换就业”。'},2:{h:'阶段②：预期上升，曲线上移',p:'持续宽松让通胀预期上升，菲利普斯曲线整体上移：同样失业率对应更高通胀，滞胀出现。'},3:{h:'阶段③：紧缩，失业大升',p:'沃尔克大幅加息反通胀，但初期通胀预期未降，失业率大幅上升——紧缩的阵痛期。'},4:{h:'阶段④：预期回落，曲线下移',p:'公众相信货币超发结束后，通胀预期回落，菲利普斯曲线下移，经济走出螺旋，回到低通胀。'}};
+const spiralData={1:{h:'阶段①：低通胀预期',p:'沿菲利普斯曲线移动：失业率下降、通胀上升，政策看似可以“用通胀换就业”。'},2:{h:'阶段②：预期上升，曲线上移',p:'持续宽松让通胀预期上升，菲利普斯曲线整体上移：同样失业率对应更高通胀，滞胀出现。'},3:{h:'阶段③：紧缩，失业率上升',p:'1979 年起，沃尔克领导的美联储采取紧缩政策。高利率抑制部分投资与消费，失业率在衰退期间明显上升。此时要区分实际通胀下降与通胀预期调整的速度。'},4:{h:'阶段④：预期回落，曲线下移',p:'随着通胀预期回落，在其他条件不变时，同一失业率对应的通胀率降低，短期菲利普斯曲线下移。'}};
 $$('[data-spiral]').forEach(btn=>btn.addEventListener('click',()=>{
   $$('[data-spiral]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
   const d=spiralData[btn.dataset.spiral];setText('spiralTitle',d.h);setText('spiralText',d.p);

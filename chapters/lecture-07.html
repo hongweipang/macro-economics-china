@@ -192,7 +192,7 @@ section[id]{scroll-margin-top:6px}
 <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>法币体系下顺序相反——贷款创造存款。形而下定义：货币就是银行的负债。央行负债是基础货币，商业银行负债是广义货币。遇事不决画资产负债表。</div></div>
  <div class="tabs"><button class="tab active" type="button" data-bs="cb">① 央行放贷1亿 → 基础货币</button><button class="tab" type="button" data-bs="bank">② 商行放贷1亿 → 广义货币</button></div>
  <div class="tab-panel active" id="bs-cb"><p class="small muted">央行向商业银行发放1亿元贷款，双方资产负债表同时扩张：</p><table class="bs-table"><thead><tr><th>主体</th><th>资产端</th><th>负债端</th></tr></thead><tbody><tr><td>中央银行</td><td class="new">+对商业银行贷款 1亿</td><td class="new">+商行存款准备金 1亿</td></tr><tr><td>商业银行</td><td class="new">+在央行存款准备金 1亿</td><td class="new">+对央行贷款 1亿</td></tr></tbody></table><div class="note good">这就是基础货币的“无中生有”。央行工具：再贷款、再贴现、MLF、SLF，本质都是向商业银行放贷。</div></div>
- <div class="tab-panel" id="bs-bank"><p class="small muted">商业银行向企业发放1亿元贷款：</p><table class="bs-table"><thead><tr><th>主体</th><th>资产端</th><th>负债端</th></tr></thead><tbody><tr><td>商业银行</td><td class="new">+对企业贷款 1亿</td><td class="new">+企业存款 1亿</td></tr><tr><td>企业</td><td class="new">+银行存款 1亿</td><td class="new">+对银行负债 1亿</td></tr></tbody></table><div class="note good">贷款同时创造出存款。原超额准备金按比例锁定为法定准备金，剩余继续放贷，形成货币乘数（上限≈1/法定准备金率）。降准即提高乘数。</div></div>
+ <div class="tab-panel" id="bs-bank"><p class="small muted">商业银行向企业发放1亿元贷款：</p><table class="bs-table"><thead><tr><th>主体</th><th>资产端</th><th>负债端</th></tr></thead><tbody><tr><td>商业银行</td><td class="new">+对企业贷款 1亿</td><td class="new">+企业存款 1亿</td></tr><tr><td>企业</td><td class="new">+银行存款 1亿</td><td class="new">+对银行负债 1亿</td></tr></tbody></table><div class="note good">贷款同时创造出存款。新增存款会带来准备金需求。降准提高简单模型中的存款乘数，但实际贷款还受信贷需求、银行资本与风险约束影响。</div></div>
  <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：银行放贷的正确顺序是？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-loan="deposit">先吸收存款，再放贷</button><button class="choice" type="button" data-loan="loan">先放贷，贷款创造存款</button></div><div class="feedback" id="loanFeedback" aria-live="polite"></div></div>
 </div></div></section>
 
@@ -328,7 +328,7 @@ const questions=[
  {q:'五种替代美元的方案为什么都难以成功？',h:'金本位、SDR、超主权、多中心、区块链——障碍主要是政治与网络效应；做表对比。'},
  {q:'为什么说货币金融是实体经济上的一层面纱？两个穿透是什么？',h:'穿透金融看实体、穿透表象看复杂现实；遇事不决画资产负债表。'},
  {q:'“贷款创造存款”是什么意思？用资产负债表说明央行放贷。',h:'央行资产+贷款、负债+准备金；商行资产+准备金、负债+贷款，双方同时扩张。'},
- {q:'法定准备金率、超额准备金与货币乘数是什么关系？降准为何提高乘数？',h:'乘数上限≈1/法定准备金率；降准释放超额准备金、提高派生能力。'},
+ {q:'法定准备金率、超额准备金与货币乘数是什么关系？降准怎样影响简单模型中的存款乘数？',h:'在无现金漏损、银行不留超额准备金等假设下，简单存款乘数等于法定准备金率的倒数。降准不保证实际贷款等比例增加。'},
  {q:'“M2/GDP上升说明货币超发”的逻辑错在哪里？请用两期大米模型说明。',h:'比率反映储蓄真实购买力占比；超发压低、紧缩抬高。亲手算基准/超发/紧缩三情形。'},
  {q:'学者与网红的根本区别是什么？为什么讲者坚持讲真话？',h:'学者不在乎大众想听什么，只在乎什么观点是对的；专业共识影响政策。'}
 ];

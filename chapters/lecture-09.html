@@ -91,7 +91,11 @@ section[id]{scroll-margin-top:6px}
 .steril-card .chain>div{margin:12px 0}
 @media print{.caseExpand .moreCase[hidden]{display:block!important}.caseToggle{display:none}}
 .quickCheck{background:#155951;border:none;border-radius:6px;color:white;font:inherit;margin-top:10px;cursor:pointer;padding:6px 13px}
-</style></head>
+</style><style>
+ .rrChoices{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.rrChoices button{font:inherit;font-size:14px;padding:9px 13px;cursor:pointer;background:white;color:#1d476c;border-radius:9px;border:1px solid #b8ccdf}.rrChoices button[aria-pressed=true]{background:#154e86;color:white}
+ #round9{max-height:none;grid-template-columns:repeat(2,minmax(0,1fr))}#round9 .round-item{font-size:14px;gap:4px;padding:9px}#total9{font-size:14px}#rrHistory p{margin:10px 0}#rrHistory .stat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}#rrHistory .v{font-size:23px}
+ @media(max-width:540px){#rrHistory .stat-grid{grid-template-columns:1fr}#rrHistory .stat{display:flex;justify-content:space-between;align-items:center;gap:12px}#rrHistory .l{text-align:right}.rrChoices button{font-size:13px;padding:8px}}
+ </style></head>
 <body>
 
 <div class="site-topbar" role="region" aria-label="全站导航">
@@ -129,7 +133,7 @@ section[id]{scroll-margin-top:6px}
   <div class="c"><div class="k">板块三 · 传导与体系</div><h3>利率、预期与国际体系</h3><p>传导四层级、真实与名义利率、超预期冲击、动态不一致；国际货币体系三问题与五种方案。</p></div>
  </div>
  <div class="note"><b>材料使用说明：</b>本工具箱依据第9讲课件《理解货币》（PPT共37页）与第9讲讲义《理解货币政策传导路径》制作，并吸收第6讲讲义《国际货币体系中的中国与美国》与第7讲讲义《货币创造过程与中国货币超发谬论》的相关论述。课件覆盖货币创造两环节、两轮广义货币创造、货币乘数、转账提现、货币即记忆、最优货币数量、M2/GDP、国际体系现状与五种方案；传导四层级、利率决定、超预期与菲利普斯曲线、动态不一致、银行与企业算账、美联储实践主要来自讲义。</div>
- <div class="note warn"><b>数据口径提醒：</b>资产负债表数字（课件为示意、讲义2024年9月）、法定准备金率（2024年11月大型银行9.5%）、RRR与货币乘数走势、黄金存量约19万吨、SDR权重与占比、超额准备金2009年近1万亿美元等，均为材料引用的特定年份历史数据或课堂示意（源Wind、CEIC、IMF、BIS）。授课时请标明年份，勿作当前实时数据引用。</div>
+ <div class="note warn"><b>数据口径提醒：</b>资产负债表数字（课件为示意、讲义2024年9月）、RRR与货币乘数走势、黄金存量约19万吨、SDR权重与占比、超额准备金2009年近1万亿美元等，均为材料引用的特定年份历史数据或课堂示意（源Wind、CEIC、IMF、BIS）。授课时请标明年份，勿作当前实时数据引用。</div>
 </div></section>
 
 <section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>货币=银行负债 · 形而下定义辨析</h2><p>对应课件第3页：法定货币体系下，货币是银行的负债。</p><span class="tag">两个层次：基础货币 vs 广义货币</span></div></div>
@@ -147,19 +151,24 @@ section[id]{scroll-margin-top:6px}
  <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：银行放贷的顺序是？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-order="deposit">先有存款，才能放贷</button><button class="choice" type="button" data-order="loan">先放贷，贷款创造存款</button></div><div class="feedback" id="orderFeedback" aria-live="polite"></div></div>
 </div></div></section>
 
-<section id="t3"><div class="wrap"><div class="sec-head"><div class="sec-num">3</div><div><h2>存款准备金 · 法定锁定，超额可动</h2><p>对应课件第6页：存款准备金=法定存款准备金+超额存款准备金。</p><span class="tag">判断：哪部分是银行的支付工具？</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>法定存款准备金被央行锁定、不能自由动用；超额存款准备金（超储）可自由动用，是银行的支付工具、开展业务的前提。法定存款准备金率RRR决定锁定比例，其调整对货币供应影响很大。</div></div>
- <div class="grid2"><div class="panel"><h3>🔒 法定存款准备金</h3><p>被央行锁定的存款准备金，商业银行不能自由动用。中国法定存款准备金数额远大于超额部分。</p></div><div class="panel"><h3>🔓 超额存款准备金（超储）</h3><p>超出法定部分，可自由动用；是银行间支付工具，是银行开展业务的前提。A行向B行转账，划的就是超储。</p></div></div>
- <div class="formula">RRR = 法定存款准备金 ÷ 吸收的存款</div>
- <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：居民从A银行转账1万到B银行，真正划转的是什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-res="cash">现金</button><button class="choice" type="button" data-res="excess">A银行在央行的超额准备金</button></div><div class="feedback" id="resFeedback" aria-live="polite"></div></div>
- <div class="note">银行间超储支付通过央行清算系统完成。若A行超储不足，需向央行借入并接受惩罚性罚息。欧债危机中，欧央行TARGET2清算系统让南欧央行挂账、德国央行盈余挂在欧央行，隐蔽完成了内部跨境转移支付。</div>
+<section id="t3"><div class="wrap"><div class="sec-head"><div class="sec-num">3</div><div><h2>存款准备金率 · 降准释放多少资金？</h2><p>对应课件第6页：存款准备金=法定存款准备金+超额存款准备金。</p><span class="tag">判断：哪部分是银行的支付工具？</span></div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>法定存款准备金率（RRR）规定银行应按缴存基数的一定比例缴存准备金。比较不同银行的数据时，先确认适用机构和生效日期。</div></div>
+ <div class="grid2"><div class="panel"><h3>法定存款准备金</h3><p>银行按规定必须维持的准备金。缴存基数不一定等于资产负债表上的全部存款。</p></div><div class="panel"><h3>超额存款准备金</h3><p>超过法定要求的准备金，可用于日常支付清算和应对流动性需求。</p></div></div>
+ <div class="formula">法定存款准备金 = 缴存基数 × 适用的存款准备金率</div>
+ <div class="note" id="rrHistory"><b>历史案例　2024 年 9 月 27 日降准</b><p>中国人民银行下调金融机构存款准备金率 0.5 个百分点，已执行 5% 准备金率的金融机构除外。按当时公布的分类口径，调整后的水平如下。</p>
+ <div class="stat-grid"><div class="stat"><div class="v">8%</div><div class="l">大型银行<br>调整前 8.5%</div></div><div class="stat"><div class="v">6%</div><div class="l">中型银行<br>调整前 6.5%</div></div><div class="stat"><div class="v">约 6.6%</div><div class="l">金融机构加权平均<br>涵盖不同类型机构</div></div></div>
+ <p><b>算一算</b>　若一家大型银行缴存基数保持 100 亿元，法定准备金从 8.5 亿元降至 8 亿元，减少 0.5 亿元，即 5000 万元。加权平均值不能直接用作这家银行的缴存比例。</p>
+ <small>资料依据　国务院新闻办公室 2024 年 9 月 24 日新闻发布会、中国人民银行 2024 年 9 月 27 日降准公告。以上为当次调整的历史口径。</small></div>
+ <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：客户跨行汇款时，假设两家银行直接通过央行账户逐笔结算，银行间划转的是什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-res="cash">现金</button><button class="choice" type="button" data-res="excess">银行在央行的准备金账户余额</button></div><div class="feedback" id="resFeedback" aria-live="polite"></div></div>
+ <div class="note">若可用准备金不足，银行可在同业市场融入资金、出售流动资产，或在符合条件时使用央行流动性工具。</div>
 </div></div></section>
 
-<section id="t4"><div class="wrap"><div class="sec-head"><div class="sec-num">4</div><div><h2>货币乘数模拟器 · 一单位基础货币能派生多少广义货币？</h2><p>对应课件第7—14页：货币乘数=广义货币/基础货币，上限=1/RRR。</p><span class="tag">拖动RRR，看乘数与逐轮创造</span></div></div>
-<div class="tool"><details class="boundaryQ"><summary>辨析　准备金率下降，实际贷款会按模拟比例增加吗？</summary><p>简单乘数要求无现金漏损、无超额准备金且贷款需求充分。资本约束、信用风险与银行资金成本都会影响现实结果。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>给定基础货币H，第一轮创造H、第二轮创造(1−RRR)H……总量=H/RRR，即乘数上限=1/RRR。真实世界中创造未必充分，乘数未必达上限，但走势一致。广义货币=基础货币×货币乘数。</div></div>
- <div class="scenario-grid"><div><div class="range-row"><label for="rrr9">法定存款准备金率 RRR</label><output id="rrr9Out">10%</output><input id="rrr9" type="range" min="5" max="50" step="5" value="10"></div><div class="range-row"><label for="base9">基础货币 H（亿元）</label><output id="base9Out">100</output><input id="base9" type="range" min="50" max="500" step="50" value="100"></div><div class="mult-box"><div style="font-size:12px;color:var(--muted)">货币乘数上限 1/RRR</div><div class="big" id="mult9">—</div><div class="cap" style="font-size:12px;color:var(--muted)" id="broad9">—</div></div></div>
- <div><p class="small muted">逐轮派生（示意）：</p><div class="round-grid" id="round9"></div></div></div>
- <div class="note warn"><b>模型边界：</b>课件强调真实世界中广义货币创造未必进行无数轮（有人提现、银行留超储、企业不贷款），货币乘数未必等于上限1/RRR，但二者走势明显相关。降准降低RRR→提高乘数，是同时改变货币供应量的两大手段之一（另一是改变基础货币）。</div>
+<section id="t4"><div class="wrap"><div class="sec-head"><div class="sec-num">4</div><div><h2>货币乘数模拟器 · 准备金率怎样影响存款扩张？</h2><p>比较同一笔基础货币在不同准备金率假设下可以支持的存款总额。</p><span class="tag">拖动RRR，看乘数与逐轮创造</span></div></div>
+<div class="tool"><details class="boundaryQ"><summary>辨析　准备金率下降，实际贷款会按模拟比例增加吗？</summary><p>简单乘数要求无现金漏损、无超额准备金且贷款需求充分。资本约束、信用风险与银行资金成本都会影响现实结果。</p></details><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>假设基础货币 H 全部成为银行准备金。第一轮存款为 H，第二轮为（1 − RRR）× H，依次递减。无限轮次的存款总额为 H ÷ RRR。选择下方情景，观察前八轮累计与理论总额的差距。</div></div>
+ <div class="rrChoices" role="group" aria-label="选择模拟准备金率"><button data-r="8.5">大型银行降准前 8.5%</button><button data-r="8">降准后 8%</button><button data-r="6">中型银行降准后 6%</button><button data-r="10">自选示例 10%</button></div>
+ <div class="scenario-grid"><div><div class="range-row"><label for="rrr9">模拟准备金率 RRR</label><output id="rrr9Out" for="rrr9">8%</output><input id="rrr9" type="range" min="5" max="50" step="0.1" value="8"></div><div class="range-row"><label for="base9">基础货币 H（亿元）</label><output id="base9Out">100</output><input id="base9" type="range" min="50" max="500" step="50" value="100"></div><div class="mult-box"><div style="font-size:12px;color:var(--muted)">简单存款乘数 1 / RRR</div><div class="big" id="mult9">—</div><div class="cap" style="font-size:12px;color:var(--muted)" id="broad9">—</div></div></div>
+ <div><p class="small muted">前八轮新增存款（亿元）</p><div class="round-grid" id="round9"></div><p id="total9" class="note" aria-live="polite"></p></div></div>
+ <div class="note warn"><b>模型边界：</b>这里将所选比例统一用于整个模拟银行体系。实际货币乘数通常用广义货币与基础货币的比值衡量。各类机构的缴存比例不同，公众还会持有现金，银行也会保留超额准备金，因此不能用某类银行准备金率的倒数预测实际货币供应量。</div>
 </div></div></section>
 
 <section id="t5"><div class="wrap"><div class="sec-head"><div class="sec-num">5</div><div><h2>提现与春节效应 · 现金需求如何影响资金面</h2><p>对应课件第17—18页：储户提现降低商业银行的超额准备金。</p><span class="tag">资产负债表视角看“钱荒”</span></div></div>
@@ -199,9 +208,9 @@ section[id]{scroll-margin-top:6px}
  <div class="note warn"><b>动手建议：</b>讨论题第8、9题最好算一遍——把真实利率、通胀预期、名义利率三个数摆出来，再把通胀预期改成2%，看名义利率该定多少。算过一遍，费雪方程就不再是公式。</div>
 </div></div></section>
 
-<section id="t10"><div class="wrap"><div class="sec-head"><div class="sec-num">10</div><div><h2>超预期、菲利普斯曲线与动态不一致</h2><p>对应第9讲讲义：预期是核心，货币政策是调控预期的艺术。</p><span class="tag">马拉多纳两球与央行的“神秘操作”</span></div></div>
+<section id="t10"><div class="wrap"><div class="sec-head"><div class="sec-num">10</div><div><h2>菲利普斯曲线与沃尔克紧缩 · 预期如何影响政策效果？</h2><p>对应第9讲讲义：预期是核心，货币政策是调控预期的艺术。</p><span class="tag">马拉多纳两球与央行的“神秘操作”</span></div></div>
 <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>价格完全灵活时货币中性；现实有名义刚性，货币主要通过“超预期”部分影响真实经济。一旦厂商把通胀纳入预期、上调价格，产出回到原水平只剩通胀——所以货币刺激必须不断超预期，最终菲利普斯曲线消失。</div></div>
- <div class="grid3"><div class="panel"><h3>超预期才有效</h3><p>厂商按预期通胀定价；央行超预期宽松，需求上升而价格已定 → 误读为繁荣、扩产 → 真实产出上升。识破后只剩通胀。</p></div><div class="panel"><h3>菲利普斯曲线消失</h3><p>1970年代推高通胀后，公众认识到高通胀来自印钞，预期上升、曲线整体上移；沃尔克紧缩初期失业大升，预期回落后曲线才下移——走出顺时针螺旋。</p></div><div class="panel"><h3>动态不一致</h3><p>政府想让民众先形成低通胀预期，事后又有动力多发票子；民众预期到就一开始形成高通胀预期——高通胀与低就业并存。</p></div></div>
+ <div class="grid3"><div class="panel"><h3>超预期才有效</h3><p>厂商按预期通胀定价；央行超预期宽松，需求上升而价格已定 → 误读为繁荣、扩产 → 真实产出上升。识破后只剩通胀。</p></div><div class="panel"><h3>沃尔克紧缩与通胀预期</h3><p>1979 年起，保罗·沃尔克（Paul Volcker）领导的美联储收紧货币政策以抑制高通胀。美国经济在 1981 至 1982 年衰退期间失业率明显上升，通胀逐步回落。</p><a href="lecture-11.html#t5">到第11讲观察曲线如何移动 →</a></div><div class="panel"><h3>动态不一致</h3><p>政府想让民众先形成低通胀预期，事后又有动力多发票子；民众预期到就一开始形成高通胀预期——高通胀与低就业并存。</p></div></div>
  <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：解决动态不一致的三类办法，不包括？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-exp="tax">通胀目标制、央行独立性、保守行长</button><button class="choice" type="button" data-exp="more">继续超预期多发货币</button></div><div class="feedback" id="expFeedback" aria-live="polite"></div></div>
  <div class="reveal" id="maradonaReveal">英国央行前行长默文金（Mervyn King）在 2005 年用马拉多纳的两粒进球解释货币政策。第一球强调出其不意。第二球中，防守队员预判变向，马拉多纳反而可以接近直线推进。类似地，可信的政策信号可以在央行实际调息之前影响长期利率。<p><b>延伸研究：</b>阿莱西纳和萨默斯（Alesina &amp; Summers, 1993）发现，在其研究的工业化国家样本中，央行独立性与平均通胀率呈负相关。单凭这一结果还不能认定因果关系。</p></div>
  <div style="text-align:center;margin-top:12px"><button class="btn secondary" type="button" id="revealMaradona">展开马拉多纳两球的类比</button></div>
@@ -273,12 +282,25 @@ $$('[data-order]').forEach(btn=>btn.addEventListener('click',()=>{
 $$('[data-res]').forEach(btn=>btn.addEventListener('click',()=>{
   $$('[data-res]').forEach(b=>{b.classList.remove('correct','incorrect');b.setAttribute('aria-pressed','false')});
   const ok=btn.dataset.res==='excess';btn.classList.add(ok?'correct':'incorrect');btn.setAttribute('aria-pressed','true');
-  setText('resFeedback',ok?'正确。转账真正划转的是两家银行在央行的超额存款准备金，由央行清算。':'再想想：A行负债减1万、超储减1万；B行负债加1万、超储加1万——划的是超储。');
+  setText('resFeedback',ok?'正确。银行之间通过央行准备金账户结算，付款行余额减少，收款行余额增加。':'再想想，跨行转账不需要运送等额纸币。');
 }));
 
 /* Tool 4: money multiplier */
 const rrr9=$('#rrr9'),base9=$('#base9');
-function updateMult9(){const r=Number(rrr9.value)/100,h=Number(base9.value),m=1/r,broad=h*m;setText('rrr9Out',Number(rrr9.value)+'%');setText('base9Out',h);setText('mult9',m.toFixed(1));setText('broad9','派生广义货币上限 '+broad.toFixed(0)+' 亿元');let amt=h,html='',sum=0;for(let i=1;i<=8;i++){sum+=amt;html+='<div class="round-item"><span>第'+i+'轮</span><b>+'+amt.toFixed(2)+' 亿</b></div>';amt*=(1-r);}html+='<div class="round-item" style="border-color:var(--accent2)"><span>累计（趋近上限）</span><b>≈'+sum.toFixed(0)+' 亿</b></div>';$('#round9').innerHTML=html;}
+const presets9=$$('.rrChoices button')
+function updateMult9(){
+ const rate=Number(rrr9.value), r=rate/100, h=Number(base9.value)
+ const fmt=x=>Number(x.toFixed(2)).toLocaleString('zh-CN')
+ presets9.forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.r)===rate))
+ setText('rrr9Out',rate+'%');setText('base9Out',h)
+ setText('mult9',fmt(100/rate)+' 倍')
+ setText('broad9','理论存款总额 '+fmt(100*h/rate)+' 亿元')
+ let amt=h,html='',sum=0
+ for(let i=1;i<=8;i++){sum+=amt;html+='<div class="round-item"><span>第'+i+'轮</span><b>'+amt.toFixed(2)+'</b></div>';amt*=1-r}
+ $('#round9').innerHTML=html
+ setText('total9','前八轮累计 '+fmt(sum)+' 亿元，占理论存款总额的 '+fmt(100*sum*r/h)+'%。按未舍入金额计算。')
+}
+presets9.forEach(b=>b.addEventListener('click',()=>{rrr9.value=b.dataset.r;updateMult9()}))
 rrr9.addEventListener('input',updateMult9);base9.addEventListener('input',updateMult9);updateMult9();
 
 /* Tool 5: cash withdrawal */
@@ -346,7 +368,7 @@ const questions=[
  {q:'为什么“央行增加基础货币一定导致利率下降”是错的？',h:'增加供给可能被解读为宽松、刺激需求；若需求扩张更猛，利率反而上升。'},
  {q:'真实利率与名义利率如何联系？费雪方程为什么靠套利成立？',h:'名义≈真实+通胀预期；不满足就能在名义与真实间套利（大米算例）。'},
  {q:'什么是货币中性、货币超中性？价格黏性如何打破中性？',h:'价格完全灵活时货币被瞬时吸收；名义刚性使超预期货币能影响真实产出。'},
- {q:'菲利普斯曲线为什么在1970年代消失？顺时针螺旋说明什么？',h:'预期上升使曲线上移；沃尔克紧缩初期失业大升、预期回落后曲线下移。'},
+ {q:'20世纪70年代，为什么美国通胀与失业的关系发生变化？沃尔克紧缩说明了什么？',h:'考虑供给冲击和通胀预期变化。紧缩政策可能伴随短期产出下降与失业上升。'},
  {q:'默文金如何用马拉多纳的两粒进球说明货币政策与市场预期的关系？',h:'上帝之手=神秘操作；连过五人=利用市场预期突破，预期引导。'},
  {q:'什么是动态不一致？三种解法分别是什么？',h:'双目标损害低通胀承诺；通胀目标制、央行独立性、保守行长声誉。'},
  {q:'美联储为什么调控最短端利率？预期引导如何传导到长端？',h:'短端易收放、保留自主权；预期引导改变长债供需，套利传导到广谱利率。'}
