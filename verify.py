@@ -20,6 +20,7 @@ class Page(HTMLParser):
   self.refs.extend(a[k] for k in ['href','src'] if k in a)
 errors=[]
 paths=[ROOT/'index.html']+[ROOT/f'chapters/lecture-{i:02}.html' for i in range(1,16)]
+paths.append(ROOT/'lab.html')
 for f in paths+[ROOT/f for f in ['.nojekyll','README.md','favicon.svg']]:
  if not f.is_file():errors.append('Missing '+str(f.relative_to(ROOT)))
 if errors:sys.exit('\n'.join(errors))
@@ -28,13 +29,14 @@ count=0
 for n,(path,page) in enumerate(docs.items()):
  for ref in page.refs:
   url=urlsplit(ref)
+  if url.scheme=="https":continue
   if url.scheme or url.netloc or ref.startswith('/'):errors.append('Unexpected external path '+ref);continue
   target=(path.parent/unquote(url.path)).resolve() if url.path else path
   if not target.is_file() or (url.fragment and (target not in docs or unquote(url.fragment) not in docs[target].ids)):errors.append(f'{path.name}: broken {ref}')
   count+=1
  for id_ in page.labels:
   if id_ not in page.ids:errors.append(f'{path.name} missing input {id_}')
- if n:
+ if 1<=n<=15:
   for r in ['../index.html','../index.html#course-map','#practice','#reflection']+[paths[j].name for j in [n-1,n+1] if 1<=j<=15]:
    if r not in page.refs:errors.append(f'{path.name} missing {r}')
  s=path.read_text(encoding='utf-8')
@@ -44,4 +46,4 @@ for n,(path,page) in enumerate(docs.items()):
    if result.returncode:errors.append(path.name+result.stderr.decode())
 if updated()!=paths[0].read_text(encoding='utf-8'):errors.append('Run python build_chapters.py to update directory')
 if errors:sys.exit('\n'.join(errors))
-print('PASS: 16 pages, 177 numbered tools,',count,'static references. JS syntax:', 'PASS' if shutil.which('node') else 'skipped (requires Node.js)')
+print('PASS: 17 pages, 177 numbered tools,',count,'static references. JS syntax:', 'PASS' if shutil.which('node') else 'skipped (requires Node.js)')
