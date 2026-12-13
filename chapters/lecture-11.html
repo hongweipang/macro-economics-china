@@ -123,7 +123,7 @@ section[id]{scroll-margin-top:6px}
 <section id="overview"><div class="wrap">
  <div class="sec-head"><div class="sec-num">◎</div><div><h2>本讲定位与互动工具总览</h2><p>两条主线：货币政策如何作用于真实经济（总供给、预期、菲利普斯曲线、动态不一致）；开放经济下汇率如何决定（不可能三角、冲销、汇率超调、8·11汇改）。</p><span class="tag">教学主线：货币→产出与通胀 → 汇率→政策取舍</span></div></div>
  <div class="ov">
-  <div class="c"><div class="k">板块一 · 货币与宏观</div><h3>货币冲击如何传到实体</h3><p>总供给曲线斜率、价格粘性、只有超预期冲击有效、菲利普斯曲线消失、顺时针螺旋、动态不一致。</p></div>
+  <div class="c"><div class="k">板块一 · 货币与宏观</div><h3>货币冲击如何传到实体</h3><p>总供给曲线斜率、价格黏性、只有超预期冲击有效、菲利普斯曲线消失、顺时针螺旋、动态不一致。</p></div>
   <div class="c"><div class="k">板块二 · 汇率基础</div><h3>汇率由什么决定</h3><p>标价法、一价定律、利率平价、蒙代尔不可能三角与2.5元悖论、冲销、汇率超调。</p></div>
   <div class="c"><div class="k">板块三 · 中国实践</div><h3>人民币汇率与8·11汇改</h3><p>四个阶段三个时点、中间价制度、升值压力与外汇占款、两率合一与预期反转。</p></div>
  </div>
@@ -131,16 +131,16 @@ section[id]{scroll-margin-top:6px}
  <div class="note warn"><b>数据口径与立场提醒：</b>全球外汇交易美元占比88.4%（BIS 2022）、人民币占7%、美元外汇现货日均约6.6万亿美元、外储汇改后减少近1万亿美元、中美利差与汇率数据等为材料引用的特定年份数据（源Wind/万得、BIS、IMF）。8·11汇改评价（“值得肯定的市场化改革”）、两率合一与SDR的因果判断、“出口→汇率而非汇率→出口”、顺差国可绕开三元悖论等为讲者立场或判断，课堂宜呈现理由与反驳。</div>
 </div></section>
 
-<section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>总供给曲线 · 价格粘性决定货币有没有“ real effect”</h2><p>对应课件第4—8页：垂直的总供给曲线（古典）vs 倾斜的总供给曲线（粘性）。</p><span class="tag">拖动价格灵活性，看货币冲击的去向</span></div></div>
+<section id="t1"><div class="wrap"><div class="sec-head"><div class="sec-num">1</div><div><h2>总供给曲线 · 价格黏性如何影响货币政策的实际效应（real effect）</h2><p>对应课件第4—8页：垂直的总供给曲线（古典）vs 倾斜的总供给曲线（粘性）。</p><span class="tag">拖动价格灵活性，看货币冲击的去向</span></div></div>
 <div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>总供给曲线垂直与否，意味着货币冲击对真实经济是否有影响。价格灵活→货币变化被价格完全吸收（古典两分、货币中性）；存在名义刚性（粘性价格、粘性工资）→价格不能完全吸收冲击，货币影响真实经济。宏观总供给曲线不能由微观供给曲线加总得到。</div></div>
  <div class="as-grid"><div><div class="range-row"><label for="flex11">价格灵活程度</label><output id="flex11Out">中</output><input id="flex11" type="range" min="0" max="100" step="5" value="50"></div><p class="small muted">拖动看货币冲击被谁吸收：</p><div class="stat-grid"><div class="stat"><div class="v" id="absorb11">—</div><div class="l">冲击主要被谁吸收</div></div><div class="stat"><div class="v" id="realEffect11">—</div><div class="l">对真实经济影响</div></div></div></div>
  <div class="svgbox"><svg viewBox="0 0 460 240" role="img" aria-label="总供给曲线：垂直（古典）与倾斜（粘性）"><line x1="55" y1="200" x2="440" y2="200" stroke="#9aa8bf" stroke-width="2"/><line x1="55" y1="200" x2="55" y2="25" stroke="#9aa8bf" stroke-width="2"/><line x1="220" y1="40" x2="220" y2="200" stroke="#e8663c" stroke-width="3" stroke-dasharray="6 4"/><path d="M90 175 C200 150 300 100 420 55" fill="none" stroke="#2f5fd0" stroke-width="4"/><text x="230" y="38" font-size="11" fill="#e8663c">垂直AS（古典）</text><text x="330" y="140" font-size="11" fill="#2f5fd0">倾斜AS（粘性）</text><text x="440" y="220" text-anchor="end" font-size="11" fill="#6b7894">真实产出 →</text><text x="18" y="30" font-size="11" fill="#6b7894">价格 ↑</text></svg></div></div>
  <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：价格完全灵活时，货币数量增加会带来什么？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-as="real">真实产出增加</button><button class="choice" type="button" data-as="price">价格同比例上升，真实经济不变</button></div><div class="feedback" id="asFeedback" aria-live="polite"></div></div>
- <div class="note">中国的总供给曲线不是垂直的——通胀率与真实经济增长明显正相关；美国也非垂直，但正相关明显弱于中国。价格粘性越强，总供给曲线越平，货币对真实经济影响越大。</div>
+ <div class="note">中国的总供给曲线不是垂直的——通胀率与真实经济增长明显正相关；美国也非垂直，但正相关明显弱于中国。价格黏性越强，总供给曲线越平，货币对真实经济影响越大。</div>
 </div></div></section>
 
 <section id="t2"><div class="wrap"><div class="sec-head"><div class="sec-num">2</div><div><h2>超预期货币冲击 · 为什么“短期”并不长</h2><p>对应课件第9页：只有超预期的货币冲击才对真实经济有影响。</p><span class="tag">点击两种情形，看预期如何吸收冲击</span></div></div>
-<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>存在价格粘性时，厂商基于通胀预期设定价格。被预期到的货币冲击会被价格完全吸收，不影响真实经济；只有超预期冲击才有效。“短期”也就是几个季度——预期和价格调整到位后，冲击被吸收。想持续刺激增长，货币增长必须持续超过预期，最终走向通胀失控。</div></div>
+<div class="tool"><div class="tool-tip"><span class="ic">💡</span><div><b>使用引导：</b>存在价格黏性时，厂商基于通胀预期设定价格。被预期到的货币冲击会被价格完全吸收，不影响真实经济；只有超预期冲击才有效。“短期”也就是几个季度——预期和价格调整到位后，冲击被吸收。想持续刺激增长，货币增长必须持续超过预期，最终走向通胀失控。</div></div>
  <div class="shock-stage"><div class="shock-card" data-shock="expected"><h3>✅ 被预期到的冲击</h3><p>厂商早已把通胀纳入定价 → 货币冲击被价格吸收 → 真实经济不变。</p></div><div class="shock-card" data-shock="unexpected"><h3>⚡ 超预期冲击</h3><p>价格已定、需求上升被误读为繁荣 → 扩产增员 → 真实产出上升（仅几个季度）。</p></div></div>
  <div class="hypothesis" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px"><b style="font-size:14px">判断：央行想长期靠货币刺激增长，可能吗？</b><div class="choice-row" style="margin-top:10px"><button class="choice" type="button" data-longrun="yes">可以，保持固定速度增发即可</button><button class="choice" type="button" data-longrun="no">不行，必须不断超预期，最终通胀失控</button></div><div class="feedback" id="longrunFeedback" aria-live="polite"></div></div>
  <div class="note">这解释了为什么“稳定的货币增长规则”与“相机抉择刺激”之争里，货币主义的规则更受推崇：固定速度增发早晚被预期到、失效。</div>
@@ -355,7 +355,7 @@ $$('[data-export]').forEach(btn=>btn.addEventListener('click',()=>{
 
 /* Discussion question drawer: no repeats within a round */
 const questions=[
- {q:'总供给曲线垂直与否，意味着什么？价格粘性如何让它倾斜？',h:'垂直则货币被价格完全吸收（中性）；粘性价格/工资使货币影响真实经济。'},
+ {q:'总供给曲线垂直与否，意味着什么？价格黏性如何让它倾斜？',h:'垂直则货币被价格完全吸收（中性）；粘性价格/工资使货币影响真实经济。'},
  {q:'为什么只有超预期的货币冲击才影响真实经济？',h:'被预期到的冲击被价格吸收；厂商按预期定价，超预期部分才改变真实产出（仅几个季度）。'},
  {q:'为什么说总供给曲线就是菲利普斯曲线？中间桥梁是什么？',h:'总供给（通胀—产出缺口）+ 奥肯法则（产出缺口—失业率）= 菲利普斯（通胀—失业率）。'},
  {q:'菲利普斯曲线为什么在1970年代消失？顺时针螺旋说明什么？',h:'通胀预期上升使曲线整体上移；预期变化带来平移，经济画出顺时针螺旋。'},
