@@ -236,13 +236,13 @@ td.name{color:var(--ink);font-weight:600;white-space:nowrap}
 .model,#exit{scroll-margin-top:80px}.model-body p,.card p{font-size:16px;line-height:1.85}.readout,.src,.caption{font-size:14px}
 @media(max-width:650px){.lesson{padding:14px}.grid>*{min-width:0}.formula{overflow:auto}.lesson button{font-size:15px}}
 </style>
-<link rel="stylesheet" href="v6.css"><style>@media(max-width:620px){.nav-brand{display:none}.nav-links{gap:13px;scrollbar-width:thin}.nav-links a{flex-shrink:0}}.model .s-inline{border-bottom:1px solid #dfebea}.model input[type=range]{touch-action:pan-y}</style></head>
+<link rel="stylesheet" href="v6.css"><style>@media(max-width:620px){.nav-brand{display:none}.nav-links{gap:13px;scrollbar-width:thin}.nav-links a{flex-shrink:0}}.model .s-inline{border-bottom:1px solid #dfebea}.model input[type=range]{touch-action:pan-y}</style><style>.return61{flex:none;background:#105b58;color:#fff!important;text-decoration:none;border-radius:7px;font:600 14px/1.6 system-ui;padding:7px 13px}.return61:hover{background:#102641}.nav-inner{min-width:0}.nav-links{min-width:0}#data{scroll-margin-top:68px}@media(max-width:960px){.nav-brand{display:none}.nav-inner{gap:12px;padding:0 12px}.nav-links a{flex-shrink:0}.return61{padding:7px 10px}}</style></head>
 <body>
 
 <!-- ================= 导航 ================= -->
-<div class="s-nav" role="navigation" aria-label="课程分区"><a href="index.html">宏观经济学 · V6.0</a><a href="index.html#course-map">15 讲</a><a href="index.html#hub">实验目录</a><a href="models.html#data">数据中心</a><a href="stats.html">实证工作台</a><a href="notes.html">研究档案</a></div><header class="nav">
+<div class="s-nav" role="navigation" aria-label="课程分区"><a href="index.html">← 回到首页</a><a href="index.html#course-map">15 讲</a><a href="index.html#hub">实验目录</a><a href="models.html#data">数据中心</a><a href="stats.html">实证工作台</a><a href="notes.html">研究档案</a><a href="code.html">复现程序库</a></div><header class="nav">
   <div class="nav-inner">
-    <div class="nav-brand"><em>进阶研习</em></div>
+    <a class="return61" href="index.html">← 回到首页</a><div class="nav-brand"><em>进阶研习</em></div>
     <nav class="nav-links" id="navLinks">
       <a href="#intro" class="on">导论</a>
       <a href="#method">方法论</a>
@@ -368,7 +368,7 @@ td.name{color:var(--ink);font-weight:600;white-space:nowrap}
 </section>
 
 <!-- ================= 二、数据体系 ================= -->
-<section id="data"><div class="wrap"><div class="s-inline"><a href="lab.html#data">官方数据表 ↗</a><a href="data.csv" download>下载 28 条统计观测</a><a href="dictionary.csv" download>下载 31 项指标字典</a><a href="stats.html">用自己的数据分析 →</a></div></div>
+<section id="data"><div class="wrap"><div class="s-inline"><a href="index.html#hub">← 返回研究路径</a><a href="lab.html#data">官方数据表 ↗</a><a href="data.csv" download>下载 28 条统计观测</a><a href="dictionary.csv" download>下载 31 项指标字典</a><a href="stats.html">用自己的数据分析 →</a></div></div>
   <div class="wrap">
     <div class="sec-head"><span class="sec-num">02 / 数据</span><h2>六组数据与它们的位置</h2></div>
     <p class="sec-desc">
@@ -524,7 +524,7 @@ td.name{color:var(--ink);font-weight:600;white-space:nowrap}
     </p>
 
     <!-- ---------- 模型一 ---------- -->
-    <div class="model" id="lab1" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-02.html#vStart">第 2 讲</a><a href="chapters/lecture-03.html#vStart">第 3 讲</a><a href="replicate.py" download>Python 复现</a></div>
+    <div class="model" id="lab1" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-02.html#vStart">第 2 讲</a><a href="chapters/lecture-03.html#vStart">第 3 讲</a><a href="code.html?p=5#reader">Stata 复现 →</a><a href="replicate.py" download>Python 脚本</a></div>
       <div class="model-head">
         <span class="model-idx">实验 07</span>
         <h3>增长核算与参数敏感性</h3>
@@ -559,7 +559,7 @@ td.name{color:var(--ink);font-weight:600;white-space:nowrap}
     </div>
 
     <!-- ---------- 模型二 ---------- -->
-    <div class="model" id="lab2" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-01.html#vStart">第 1 讲</a><a href="chapters/lecture-04.html#vStart">第 4 讲</a><a href="chapters/lecture-11.html#vStart">第 11 讲</a><a href="chapters/lecture-15.html#vStart">第 15 讲</a><a href="replicate.py" download>Python 复现</a></div>
+    <div class="model" id="lab2" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-01.html#vStart">第 1 讲</a><a href="chapters/lecture-04.html#vStart">第 4 讲</a><a href="chapters/lecture-11.html#vStart">第 11 讲</a><a href="chapters/lecture-15.html#vStart">第 15 讲</a><a href="code.html?p=12#reader">Stata 复现 →</a><a href="replicate.py" download>Python 脚本</a></div>
       <div class="model-head">
         <span class="model-idx">实验 08</span>
         <h3>供需冲击与结构识别</h3>
@@ -593,7 +593,7 @@ td.name{color:var(--ink);font-weight:600;white-space:nowrap}
     </div>
 
     <!-- ---------- 模型三 ---------- -->
-    <div class="model" id="lab3" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-04.html#vStart">第 4 讲</a><a href="chapters/lecture-05.html#vStart">第 5 讲</a><a href="replicate.py" download>Python 复现</a></div>
+    <div class="model" id="lab3" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-04.html#vStart">第 4 讲</a><a href="chapters/lecture-05.html#vStart">第 5 讲</a><a href="code.html?p=7#reader">Stata 复现 →</a><a href="replicate.py" download>Python 脚本</a></div>
       <div class="model-head">
         <span class="model-idx">实验 09</span>
         <h3>跨期消费与欧拉方程</h3>
@@ -631,7 +631,7 @@ td.name{color:var(--ink);font-weight:600;white-space:nowrap}
     </div>
 
     <!-- ---------- 模型四 ---------- -->
-    <div class="model" id="lab4" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-02.html#vStart">第 2 讲</a><a href="chapters/lecture-08.html#vStart">第 8 讲</a><a href="chapters/lecture-11.html#vStart">第 11 讲</a><a href="replicate.py" download>Python 复现</a></div>
+    <div class="model" id="lab4" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-02.html#vStart">第 2 讲</a><a href="chapters/lecture-08.html#vStart">第 8 讲</a><a href="chapters/lecture-11.html#vStart">第 11 讲</a><a href="code.html?p=8#reader">Stata 复现 →</a><a href="replicate.py" download>Python 脚本</a></div>
       <div class="model-head">
         <span class="model-idx">实验 10</span>
         <h3>HP 滤波与产出缺口</h3>
@@ -664,7 +664,7 @@ td.name{color:var(--ink);font-weight:600;white-space:nowrap}
     </div>
 
     <!-- ---------- 模型五 ---------- -->
-    <div class="model" id="lab5" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-07.html#vStart">第 7 讲</a><a href="chapters/lecture-09.html#vStart">第 9 讲</a><a href="chapters/lecture-10.html#vStart">第 10 讲</a><a href="chapters/lecture-12.html#vStart">第 12 讲</a><a href="chapters/lecture-13.html#vStart">第 13 讲</a><a href="chapters/lecture-14.html#vStart">第 14 讲</a><a href="replicate.py" download>Python 复现</a></div>
+    <div class="model" id="lab5" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-07.html#vStart">第 7 讲</a><a href="chapters/lecture-09.html#vStart">第 9 讲</a><a href="chapters/lecture-10.html#vStart">第 10 讲</a><a href="chapters/lecture-12.html#vStart">第 12 讲</a><a href="chapters/lecture-13.html#vStart">第 13 讲</a><a href="chapters/lecture-14.html#vStart">第 14 讲</a><a href="code.html?p=13#reader">Stata 复现 →</a><a href="replicate.py" download>Python 脚本</a></div>
       <div class="model-head">
         <span class="model-idx">实验 11</span>
         <h3>杠杆率与风险溢价</h3>
@@ -731,7 +731,7 @@ td.name{color:var(--ink);font-weight:600;white-space:nowrap}
     </div>
 
     <!-- ---------- 模型六 ---------- -->
-    <div class="model" id="lab6" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-03.html#vStart">第 3 讲</a><a href="chapters/lecture-06.html#vStart">第 6 讲</a><a href="chapters/lecture-11.html#vStart">第 11 讲</a><a href="replicate.py" download>Python 复现</a></div>
+    <div class="model" id="lab6" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-03.html#vStart">第 3 讲</a><a href="chapters/lecture-06.html#vStart">第 6 讲</a><a href="chapters/lecture-11.html#vStart">第 11 讲</a><a href="code.html?p=14#reader">Stata 复现 →</a><a href="replicate.py" download>Python 脚本</a></div>
       <div class="model-head">
         <span class="model-idx">实验 12</span>
         <h3>生产率与实际汇率</h3>
@@ -846,10 +846,7 @@ td.name{color:var(--ink);font-weight:600;white-space:nowrap}
     <div class="quote">
       离开教室前，写下今天最可能让你改变观点的一条证据。
     </div>
-    <div class="footer">
-      本页为教学用途的交互式讲义。中国案例与文献沿用原讲义，未逐项复核；合成序列不代表官方统计。
-      图表为示意重绘，用于呈现机制与敏感性，不作为实证结论引用。
-    </div>
+    
   </div>
 </section>
 
@@ -1623,6 +1620,6 @@ m.querySelector('[role=status]').textContent=b.dataset.set?'已切换至'+b.text
 })
 inputs.forEach(i=>i.addEventListener('input',()=>{m.querySelector('[role=status]').textContent='';m.querySelectorAll('button').forEach(x=>x.removeAttribute('aria-pressed'))}))
 })
-</script><script>;(()=>{const a=document.querySelector('#exit textarea'),key='case6:'+location.pathname.replace(/models.html$/,'');try{a.value=localStorage.getItem(key)||''}catch{}document.getElementById('saveCase').onclick=()=>{try{localStorage.setItem(key,a.value);document.getElementById('msg6').textContent='已保存到本机'}catch{document.getElementById('msg6').textContent='无法保存，请复制文字'}}})();</script></body>
+</script><script>;(()=>{const a=document.querySelector('#exit textarea'),key='case6:'+location.pathname.replace(/models.html$/,'');try{a.value=localStorage.getItem(key)||''}catch{}document.getElementById('saveCase').onclick=()=>{try{localStorage.setItem(key,a.value);document.getElementById('msg6').textContent='已保存到本机'}catch{document.getElementById('msg6').textContent='无法保存，请复制文字'}}})();</script><script src="local-download.js"></script></body>
 </html>
 <!-- （注：内容由AI生成） -->

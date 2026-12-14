@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0f1d3d">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta name="description" content="西藏大学庞洪伟教授《宏观经济学：中国视角》课程网站——15讲互动教学工具箱，177个互动工具，帮你透过表象直达本质，形成对中国经济的独立思考。">
-<title>宏观经济学：中国视角｜课程学习网站 V6.0 · 西藏大学</title>
+<title>宏观经济学：中国视角｜课程学习网站 · 西藏大学</title>
 <style>
 :root{
   --ink:#1a2744;--ink2:#33436a;--muted:#6b7894;--line:#e3e8f2;
@@ -180,14 +180,14 @@ body.vShow .tool,body.vShow .v5,body.vShow .tool p,body.vShow .tool button,body.
   <div class="wrap">
     <a class="brand" href="#top" aria-label="返回顶部">
       <span class="logo">宏</span>
-      <span class="brand-txt"><b>宏观经济学：中国视角</b><small>西藏大学 · 庞洪伟教授 · 课程学习网站 V6.0</small></span>
+      <span class="brand-txt"><b>宏观经济学：中国视角</b><small>西藏大学 · 庞洪伟教授 · 课程学习网站</small></span>
     </a>
     <nav class="topnav" aria-label="主导航">
       <a href="#intro">课程介绍</a>
       <a href="#goals">教学目标</a>
       <a href="#path">学习路径</a>
 
-      <a href="#hub">实验与研究</a>
+      <a href="#hub">实验与研究</a><a href="code.html">复现程序库</a>
       <a class="cta" href="#course-map">浏览课程 →</a>
     </nav>
   </div>
@@ -198,7 +198,7 @@ body.vShow .tool,body.vShow .v5,body.vShow .tool p,body.vShow .tool button,body.
 <h1>宏观经济学<span class="hl">中国视角</span></h1>
 <p class="lead">从中国经济中的真实问题出发，用数据检验直觉，用模型解释机制，再讨论政策的适用条件。</p>
 <div class="hero-actions"><a class="btn btn-primary" id="resume" href="chapters/lecture-01.html">从第 1 讲开始 →</a><a class="btn btn-ghost" href="#course-map">理论课程 ↓</a><a class="btn btn-ghost" href="#hub">数据与实证研究 →</a></div>
-<div id="progressInfo">V6.0　 /　15 讲　 /　177 个互动工具　 /　12 项实验</div></div>
+<div id="progressInfo">15 讲　 /　177 个互动工具　 /　12 项实验</div></div>
 <aside class="sample" aria-label="中国数据课堂">
 <div class="kicker">中国数据课堂　 /　2024 年</div>
 <h2>每 100 元可支配收入，<br>有多少用于消费？</h2>
@@ -232,7 +232,7 @@ body.vShow .tool,body.vShow .v5,body.vShow .tool p,body.vShow .tool button,body.
 <a class="s-card" href="models.html#data"><em>01　查口径</em><strong>宏观数据中心 →</strong><span>检索 31 项指标，核对频率和来源</span></a>
 <a class="s-card" href="models.html"><em>02　辨机制</em><strong>进阶模型课 →</strong><span>用房价分化案例练习识别与反证</span></a>
 <a class="s-card" href="stats.html"><em>03　做估计</em><strong>实证工作台 →</strong><span>导入 CSV，绘图、估计和导出</span></a>
-<a class="s-card" href="notes.html"><em>04　写报告</em><strong>研究档案 →</strong><span>整理 15 讲笔记和四句话研究设计</span></a></div></div>
+<a class="s-card" href="notes.html"><em>04　写报告</em><strong>研究档案 →</strong><span>整理 15 讲笔记和四句话研究设计</span></a></div><div class="s-inline"><mark>程序复现</mark><a href="code.html">Stata 教学程序库 →</a><a href="stata-course.zip" download>下载全套程序与样本</a><a href="replicate.py" download>Python 脚本</a></div></div>
 <div class="pane"><small>实验目录　 /　12 项</small><h2>从理论到模型</h2><div class="s-row"><label>层次 <select id="level6"><option value="">全部层次</option><option>基础</option><option>进阶</option></select></label><label>关联课程 <select id="lesson6"><option value="">全部讲次</option><option value="1">第 1 讲</option><option value="2">第 2 讲</option><option value="3">第 3 讲</option><option value="4">第 4 讲</option><option value="5">第 5 讲</option><option value="6">第 6 讲</option><option value="7">第 7 讲</option><option value="8">第 8 讲</option><option value="9">第 9 讲</option><option value="10">第 10 讲</option><option value="11">第 11 讲</option><option value="12">第 12 讲</option><option value="13">第 13 讲</option><option value="14">第 14 讲</option><option value="15">第 15 讲</option></select></label><button id="reset6" class="alt">重置</button><span id="count6" role="status"></span></div><div class="s-grid" id="cards6"><a class="s-card" data-tier="基础" data-lessons="2,4,5" href="lab.html#split"><em>01　/　基础</em><strong>消费率分解 ↗</strong><span>第 2、4、5 讲</span></a><a class="s-card" data-tier="基础" data-lessons="5,12" href="lab.html#dividend"><em>02　/　基础</em><strong>分红与总需求 ↗</strong><span>第 5、12 讲</span></a><a class="s-card" data-tier="基础" data-lessons="7,9,13" href="lab.html#balance"><em>03　/　基础</em><strong>部门资产负债表 ↗</strong><span>第 7、9、13 讲</span></a><a class="s-card" data-tier="基础" data-lessons="8,12,14" href="lab.html#debt"><em>04　/　基础</em><strong>债务率动态 ↗</strong><span>第 8、12、14 讲</span></a><a class="s-card" data-tier="基础" data-lessons="10,11" href="lab.html#cycle"><em>05　/　基础</em><strong>通胀与产出 ↗</strong><span>第 10、11 讲</span></a><a class="s-card" data-tier="基础" data-lessons="1,14,15" href="lab.html#policy"><em>06　/　基础</em><strong>政策组合 ↗</strong><span>第 1、14、15 讲</span></a><a class="s-card" data-tier="进阶" data-lessons="2,3" href="models.html#lab1"><em>07　/　进阶</em><strong>增长核算与参数敏感性 ↗</strong><span>第 2、3 讲</span></a><a class="s-card" data-tier="进阶" data-lessons="1,4,11,15" href="models.html#lab2"><em>08　/　进阶</em><strong>供需冲击与结构识别 ↗</strong><span>第 1、4、11、15 讲</span></a><a class="s-card" data-tier="进阶" data-lessons="4,5" href="models.html#lab3"><em>09　/　进阶</em><strong>跨期消费与欧拉方程 ↗</strong><span>第 4、5 讲</span></a><a class="s-card" data-tier="进阶" data-lessons="2,8,11" href="models.html#lab4"><em>10　/　进阶</em><strong>HP 滤波与产出缺口 ↗</strong><span>第 2、8、11 讲</span></a><a class="s-card" data-tier="进阶" data-lessons="7,9,10,12,13,14" href="models.html#lab5"><em>11　/　进阶</em><strong>杠杆率与风险溢价 ↗</strong><span>第 7、9、10、12、13、14 讲</span></a><a class="s-card" data-tier="进阶" data-lessons="3,6,11" href="models.html#lab6"><em>12　/　进阶</em><strong>生产率与实际汇率 ↗</strong><span>第 3、6、11 讲</span></a></div></div></div><script>;(()=>{const $=id=>document.getElementById(id),l=$('level6'),n=$('lesson6');function update(){let c=0;for(let a of $('cards6').children){a.hidden=!!((l.value&&l.value!==a.dataset.tier)||(n.value&&!a.dataset.lessons.split(',').includes(n.value)));if(!a.hidden)c++}$('count6').textContent=c?'显示 '+c+' 项':'无匹配实验，请切换层次'}l.onchange=n.onchange=update;$('reset6').onclick=()=>{l.value=n.value='';update()};update()})();</script><div id="topics" class="v5"><small>跨讲研习　 /　问题地图</small><h2>带着一个问题，串起几讲课</h2><div class="vGrid"><div><b>增长从何而来？</b><a href="chapters/lecture-02.html#t6">02　核算增加值 →</a><a href="chapters/lecture-03.html#t3">03　分解增长残差 →</a><a href="chapters/lecture-11.html#t6">11　估计潜在产出 →</a></div><div><b>利润去了哪里？</b><a href="chapters/lecture-04.html#t7">04　家庭如何平滑消费 →</a><a href="chapters/lecture-05.html#t6">05　企业留存或分红 →</a><a href="chapters/lecture-12.html#t2">12　追踪家庭实际所得 →</a><a href="chapters/lecture-06.html#t3">06　推导储蓄与顺差 →</a></div><div><b>降息如何传到企业？</b><a href="chapters/lecture-09.html#t2">09　贷款创造存款 →</a><a href="chapters/lecture-10.html#t6">10　分解融资成本 →</a><a href="chapters/lecture-11.html#t4">11　判断产出缺口 →</a><a href="chapters/lecture-13.html#t11">13　识别融资渠道变化 →</a></div><div><b>一条公路值得修吗？</b><a href="chapters/lecture-01.html#t7">01　识别机会成本 →</a><a href="chapters/lecture-08.html#t9">08　估算短期乘数 →</a><a href="chapters/lecture-14.html#t10">14　对照三本账 →</a><a href="chapters/lecture-15.html#t2">15　构建政策反事实 →</a></div></div><a href="lab.html">进入实验室，比较真实数据与模型情景 →</a></div><section id="intro">
   <div class="wrap">
     <div class="sec-head"><span class="eyebrow">ABOUT THE COURSE</span><h2>怎样用宏观经济学分析中国问题？</h2><p>企业利润增加，居民消费就会跟着增长吗？政策利率下调，企业融资就会更便宜吗？</p></div>
@@ -291,7 +291,7 @@ body.vShow .tool,body.vShow .v5,body.vShow .tool p,body.vShow .tool button,body.
 
 <footer>
   <div class="wrap">
-    <b>宏观经济学：中国视角</b> · 西藏大学 庞洪伟教授 课程学习网站 V6.0
+    <b>宏观经济学：中国视角</b> · 西藏大学 庞洪伟教授 课程学习网站
   </div>
 </footer>
 
@@ -369,7 +369,7 @@ function refreshHome(){
  const last=Number(saved('last')),a=document.getElementById('resume')
  if(Number.isInteger(last)&&last>=1&&last<=15){a.href=url(last);a.textContent='继续第 '+last+' 讲 →'}
  const total=LECTURES.filter(L=>saved(L.n)==='1').length
- document.getElementById('progressInfo').textContent='V6.0　 /　15 讲　 /　177 个互动工具　 /　12 项实验'+(total?'　·　手动完成 '+total+' 讲':'')
+ document.getElementById('progressInfo').textContent='15 讲　 /　177 个互动工具　 /　12 项实验'+(total?'　·　手动完成 '+total+' 讲':'')
  render()
 }
 refreshHome()
@@ -460,5 +460,5 @@ backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:matchMedia(
 :focus-visible{outline:3px solid #dc752d!important;outline-offset:2px}
 @media(max-width:970px){.topnav a:not(.cta){display:none}.sample{padding:20px}.heroGrid{gap:4%}}
 @media(max-width:740px){.heroGrid{grid-template-columns:1fr;gap:28px}.hero{padding:32px 0}.hero h1 .hl{display:inline-block;margin-left:.25em}.hero h1{font-size:clamp(27px,8vw,44px)}.hero .lead{font-size:15px}.hero-actions .btn{padding:10px;font-size:14px}.hero-actions{margin-top:18px}.brand-txt small{display:none}.topbar .wrap{gap:4px}.topnav .cta{padding:8px;font-size:12px}.brand-txt b{font-size:14px}.logo{width:30px;height:30px}.sample h2{font-size:21px}.search{flex-basis:100%}.map-toolbar{padding:12px}.filters .fbtn{padding:6px 9px}.wrap{padding-inline:14px}}
-</style></body>
+</style><script src="local-download.js"></script></body>
 </html>

@@ -1,4 +1,10 @@
-# 宏观经济学：中国视角 V6.0
+# 网站发布说明
+
+请完整解压网站 ZIP。将其根目录全部文件以及 chapters 和 stata 两个文件夹上传到同一分支根目录。根目录内的 stata-course.zip 是供学生下载的资源，也要原样上传。不要把整个网站 ZIP 作为单一文件上传。保留 .nojekyll，并在 Settings → Pages 选择实际发布分支和 / (root)。
+
+发布后从 models.html#data 检查常驻“回到首页”，再试“返回研究路径”。进入 code.html，切换 Stata 与 Python，测试下载与复制。代码复制受浏览器安全设置限制时，页面会选中代码供手动复制。程序在本地 Stata 中运行，安装与使用见 stata/README.md。更新教学代码时同步维护 library.js 内展示文本、local-download.js 离线副本和下载包。不要上传本地生成的结果目录、个人数据和运行日志。
+
+# 宏观经济学：中国视角
 
 西藏大学 · 庞洪伟教授
 
@@ -21,9 +27,9 @@
 
 
 
-1. 解压 macro-economics-china-v6.0.zip。打开解压后的目录，确认能直接看到 index.html、lab.html、data.csv 和 chapters 文件夹。不要上传压缩包本身。
+1. 解压 macro-economics-china-v6.1.zip。打开解压后的目录，确认能直接看到 index.html、lab.html、data.csv、chapters 和 stata 等。上传解压后的全部内容，保留内层 stata-course.zip。
 2. 在 GitHub 新建公开仓库，建议命名 macro-economics-china。使用个人免费账户时选择 Public。若在已有仓库更新，先保留旧版提交或下载旧版备份，再使用原仓库名与原分支。
-3. 在仓库 Code 页面使用 Add file → Upload files。空仓库也可以点击 uploading an existing file。一次拖入解压目录内的全部文件和 chapters 文件夹，保持原有层级，提交到 main。不要把外层文件夹一起拖入。仓库首页应直接显示 index.html。若浏览器漏传 .nojekyll，可用 Add file → Create new file 创建同名文件，内容可留一空行。
+3. 在仓库 Code 页面使用 Add file → Upload files。空仓库也可以点击 uploading an existing file。一次拖入解压目录内的全部文件以及 chapters、stata 两个文件夹，保持原有层级，提交到 main。不要把外层文件夹一起拖入。仓库首页应直接显示 index.html。若浏览器漏传 .nojekyll，可用 Add file → Create new file 创建同名文件，内容可留一空行。
 4. 进入 Settings → Pages。在 Build and deployment 中选 Deploy from a branch，选择 main 与 / (root)，保存。若使用其他分支，请选实际存放上述文件的分支。不需要配置自定义 Actions 或服务器。
 5. 在 Actions 确认 Pages 部署完成，再从 Settings → Pages 的 Visit site 打开。项目站地址通常形如 https://用户名.github.io/macro-economics-china/ 。如仓库名不同，以 Pages 显示的地址为准。
 6. 后续更新同样提交到发布分支。若页面未更新，先查看部署状态，再强制刷新。需要回退时可在版本控制中还原本次变更或重新提交旧版备份。

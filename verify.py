@@ -20,11 +20,16 @@ class Page(HTMLParser):
   self.refs.extend(a[k] for k in ['href','src'] if k in a)
 errors=[]
 paths=[ROOT/'index.html']+[ROOT/f'chapters/lecture-{i:02}.html' for i in range(1,16)]
-paths.extend(ROOT/f for f in ['lab.html','models.html','stats.html','notes.html'])
+paths.extend(ROOT/f for f in ['lab.html','models.html','stats.html','notes.html','code.html'])
 for f in paths+[ROOT/f for f in ['.nojekyll','README.md','favicon.svg']]:
  if not f.is_file():errors.append('Missing '+str(f.relative_to(ROOT)))
 if errors:sys.exit('\n'.join(errors))
 docs={f:Page(f) for f in paths}
+import json
+library=json.loads((ROOT/'library.js').read_text(encoding='utf8').splitlines()[0][len('const programs='):-1])
+assert len(library)==21
+for row in library:
+ assert (ROOT/'stata'/row['file']).read_text(encoding='utf8')==row['code']
 count=0
 for n,(path,page) in enumerate(docs.items()):
  for ref in page.refs:
@@ -49,4 +54,4 @@ if shutil.which('node'):
   if subprocess.run(['node','--check',str(js)]).returncode:errors.append(js.name)
 if updated()!=paths[0].read_text(encoding='utf-8'):errors.append('Run python build_chapters.py to update directory')
 if errors:sys.exit('\n'.join(errors))
-print('PASS: 20 pages, 177 numbered tools,',count,'static references. JS syntax:', 'PASS' if shutil.which('node') else 'skipped (requires Node.js)')
+print('PASS: 21 pages, 177 numbered tools,',count,'static references. JS syntax:', 'PASS' if shutil.which('node') else 'skipped (requires Node.js)')

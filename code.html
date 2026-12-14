@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>复现程序库 · 宏观经济学：中国视角</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="v6.css"><style>
+#codeHome{display:flex;align-items:center;justify-content:space-between;gap:10px;position:sticky;top:0;background:#fff;border-bottom:1px solid #d5e4e5;padding:10px max(4%,calc((100% - 1100px)/2));z-index:2}#codeHome a{color:#115d59;font-weight:650;font-size:15px;text-decoration:none}.program{display:grid;grid-template-columns:280px minmax(0,1fr);gap:18px}.program .pane{margin:0}.six .program aside{padding:12px;align-self:start;max-height:80vh;overflow:auto;position:sticky;top:60px}.six .program aside button{background:none;color:#27465b;display:block;font-size:14px;text-align:left;padding:8px;width:100%;margin:1px 0}.six .program aside [aria-current=true]{background:#def0eb;color:#075849}.program aside small{display:block;margin:10px}.six .langs button[aria-pressed=false]{background:#edf2f4;color:#324e60}.six pre{white-space:pre;overflow:auto;background:#102641;color:#e6f4f8;padding:18px;border-radius:12px;font:14px/1.85 Consolas,monospace;max-height:72vh;tab-size:4}.six #choose{display:none}.six .file{color:#145e5d;font:600 15px/1.7 Consolas,monospace}.bench{background:#edf7f4;padding:12px 16px;border-radius:8px}.six button:focus-visible,.six pre:focus-visible{outline:3px solid #b65618}
+@media(max-width:800px){.program{display:block}.six .program aside{display:none}.six #choose{display:block;width:100%;margin-bottom:12px}.six pre{font-size:13px;padding:12px}#codeHome a{font-size:13px}}
+</style></head><body class="s-body"><div id="codeHome"><a href="index.html">← 回到首页</a><a href="index.html#hub">实验目录</a><a href="models.html#data">数据中心</a><a href="stats.html">实证工作台</a></div><header class="s-hero"><b>宏观经济学：中国视角　 /　西藏大学</b><h1>复现程序库</h1>先在网页上做实验，再用同一份样本核对计算结果。</header>
+<main class="six"><div class="pane"><div class="s-row"><a href="stata-course.zip" download>下载 Stata 全套程序与数据 ↓</a>　<a href="replicate.py" download>下载 Python 脚本 ↓</a></div>
+<details><summary>第一次使用？查看运行方法与数据说明</summary>
+<p>Stata 需要本地授权，建议使用 Stata 17 或以上。解压完整包，在独立会话中保存已有数据，依次执行下列命令。把示例目录换成本机包含 00_master.do 的目录。</p><pre>cd "D:/macro/stata"
+do 00_master.do</pre><p>程序会读入模拟数据并覆盖 results 目录下的同名输出。可选单个文件运行。独立下载 .do 时请把所需 CSV 放在同一目录。网页代码供阅读、复制和下载。</p>
+<p>Python 使用 NumPy。将 <a href="example.csv" download>example.csv</a>、<a href="did.csv" download>did.csv</a> 和 replicate.py 放在一起，再运行 python replicate.py。Python 脚本覆盖原进阶实验与实证示例，县域面板等拓展内容使用 Stata。</p></details></div>
+<div class="program"><aside class="pane" id="list" aria-label="教学程序"></aside><section class="pane" id="reader"><select aria-label="选择教学程序" id="choose"></select>
+<div class="s-row langs"><button id="stata" aria-pressed="true">Stata</button><button id="python" aria-pressed="false">Python</button><span class="file" id="fname"></span></div>
+<h2 id="title"></h2><p id="question"></p><div class="bench" id="expect"></div><div class="s-row"><button id="copy">复制代码</button><a id="get" download>下载程序</a><span id="files"></span></div><span id="notice" role="status"></span><pre id="source" aria-label="复现源代码" tabindex="0"></pre><p id="tip"></p><div class="s-row"><button id="prev" class="alt">← 上一项</button><button id="next" class="alt">下一项 →</button></div></section></div></main>
+<script src="library.js"></script><script>
+(()=>{const $=id=>document.getElementById(id),list=$('list'),picker=$('choose');let i=0,py=false
+function select(n,lang=false){i=n;py=lang;picker.value=i;const item=py?pythonScript:programs[i]
+$('fname').textContent=item.file;$('title').textContent=item.title;$('question').textContent=item.q;$('tip').textContent=item.tip;$('source').textContent=item.code;$('source').scrollTop=$('source').scrollLeft=0;$('notice').textContent=''
+$('expect').textContent=item.expect;$('get').href=(py?'':'stata/')+item.file;$('get').textContent=py?'下载 .py':'下载 .do';$('files').replaceChildren()
+for(let f of (py?['example.csv','did.csv']:i===8?['growth.csv','example.csv']:i===15?['did.csv','panel.csv']:item.src?[item.src]:[])){const a=document.createElement('a');a.href=(py?'':'stata/')+f;a.textContent='　'+f+' ↓';a.download=f;$('files').append(a)}
+$('stata').setAttribute('aria-pressed',!py);$('python').setAttribute('aria-pressed',py)
+list.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-current',!py&&j===i));$('prev').disabled=py||i===0;$('next').disabled=py||i===20}
+function change(n){select(n);$('reader').scrollIntoView({block:'start'})}
+programs.forEach((p,j)=>{let head=({0:'总控',1:'一　数据与回归',5:'二　增长与跨期选择',8:'三　时间序列与识别',13:'四　金融与汇率',15:'五　政策评估',19:'六　结果导出'})[j];if(head){let h=document.createElement('small');h.textContent=head;list.append(h)}
+let b=document.createElement('button');b.textContent=String(j).padStart(2,'0')+'　'+p.title;b.onclick=()=>change(j);list.append(b);picker.add(new Option(b.textContent,j))})
+picker.onchange=()=>select(+picker.value);$('stata').onclick=()=>select(i);$('python').onclick=()=>select(i,true);$('prev').onclick=()=>change(i-1);$('next').onclick=()=>change(i+1)
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('source').textContent);$('notice').textContent='已复制。'}catch{let r=document.createRange();r.selectNodeContents($('source'));let s=getSelection();s.removeAllRanges();s.addRange(r);$('notice').textContent='已选中代码，请按 Ctrl+C 或用系统菜单复制。'}}
+let n=Number(new URLSearchParams(location.search).get('p'));select(Number.isInteger(n)&&n>=0&&n<=20?n:0)
+})()
+</script><script src="local-download.js"></script></body></html>
