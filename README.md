@@ -1,10 +1,10 @@
-# 宏观经济学：中国视角 · V5
+# 宏观经济学：中国视角 · V5.1
 
 西藏大学 · 庞洪伟教授
 
 ## 最短发布步骤
 
-1. 解压 macro-economics-china-v5.zip。打开解压后的目录，确认能直接看到 index.html、lab.html、data.csv 和 chapters 文件夹。不要上传压缩包本身。
+1. 解压 macro-economics-china-v5.1.zip。打开解压后的目录，确认能直接看到 index.html、lab.html、data.csv 和 chapters 文件夹。不要上传压缩包本身。
 2. 在 GitHub 新建公开仓库，建议命名 macro-economics-china。使用个人免费账户时选择 Public。若在已有仓库更新，先保留旧版提交或下载旧版备份，再使用原仓库名与原分支。
 3. 在仓库 Code 页面使用 Add file → Upload files。空仓库也可以点击 uploading an existing file。一次拖入解压目录内的全部文件和 chapters 文件夹，保持原有层级，提交到 main。不要把外层文件夹一起拖入。仓库首页应直接显示 index.html。若浏览器漏传 .nojekyll，可用 Add file → Create new file 创建同名文件，内容可留一空行。
 4. 进入 Settings → Pages。在 Build and deployment 中选 Deploy from a branch，选择 main 与 / (root)，保存。若使用其他分支，请选实际存放上述文件的分支。不需要配置自定义 Actions 或服务器。
