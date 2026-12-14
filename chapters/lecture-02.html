@@ -102,7 +102,7 @@ body.vShow .tool,body.vShow .v5,body.vShow .tool p,body.vShow .tool button,body.
 @media(max-width:720px){.v5{margin:14px 10px}.vBar{gap:3px}.vBar button,.vBar select{font-size:13px;padding:7px 6px}.vBar select{flex:1}.vBar a{font-size:12px}body .vBar+nav.nav{display:none}.v5 button{font-size:14px}body .hero-actions{flex-wrap:wrap}}
 @media print{.vBar,.v5 button,.v5 textarea,.v5 select{display:none}.v5{break-inside:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*:before,*:after{animation:none!important;transition:none!important}}
-</style></head>
+</style><link rel="stylesheet" href="../v6.css"></head>
 <body>
 
 <div class="site-topbar" role="region" aria-label="全站导航">
@@ -135,7 +135,7 @@ body.vShow .tool,body.vShow .v5,body.vShow .tool p,body.vShow .tool button,body.
 <div class="v5" id="vStart"><small>第 02 讲　 /　概念定义</small><h2>销售额增长中，有多少来自真实产量？</h2>
  <div id="vModes"><button aria-pressed="true">课堂 · 核心</button><button aria-pressed="false">自学 · 拓展</button><button aria-pressed="false">研究 · 探索</button></div>
  <div id="vRoute"><div><p>先预测，再操作以下三个工具。最后用案例检验判断。</p><a class="vBtn" href="#t5">5　GDP边界审判</a><a class="vBtn" href="#t6">6　GDP三种核算镜像</a><a class="vBtn" href="#t10">10　增长实验室</a></div><div hidden><p>完成核心工具后，选一个假设，比较调整前后的结果。</p><a class="vBtn" href="#t1">1　科学方法检验台</a><a class="vBtn" href="#t7">7　数据质量侦探</a><a class="vBtn" href="#t11">11　增长计量拆黑箱</a><a class="vBtn" href="#t12">12　人口结构与刘易斯拐点</a></div><div hidden><p>从以下工具中选择一个，提出竞争解释并写出所需证据。</p><a class="vBtn" href="#t2">2　台球赌局模拟器</a><a class="vBtn" href="#t3">3　理性人与均衡拼图</a><a class="vBtn" href="#t4">4　想象现实识别器</a><a class="vBtn" href="#t8">8　供给能力与有效需求</a><a class="vBtn" href="#t9">9　萨伊定律与凯恩斯</a></div></div><p><a href="#practice">两题自测</a>　 /　<a href="#vStudy">高原案例与错题本</a>　 /　<a href="../lab.html#data">配套实验 →</a></p>
- <details><summary>分析五问与知识类型</summary>事实是什么？如何度量？机制是什么？还有什么解释？什么证据能改变判断？<p>概念定义划清口径。会计恒等式约束总量。理论模型依赖假设。经验规律需用样本检验。政策争议还涉及价值取舍。</p>原讲义中的历史数字与观点供讨论，引用前请查原始年份和统计口径。</details></div><section id="overview"><div class="wrap">
+ <div class="s-inline"><mark>进阶研习</mark><a href="../models.html#lab1">增长核算与参数敏感性 ↗</a><a href="../models.html#lab4">HP 滤波与产出缺口 ↗</a><a href="../notes.html?n=2">研究档案 →</a></div><details><summary>分析五问与知识类型</summary>事实是什么？如何度量？机制是什么？还有什么解释？什么证据能改变判断？<p>概念定义划清口径。会计恒等式约束总量。理论模型依赖假设。经验规律需用样本检验。政策争议还涉及价值取舍。</p>原讲义中的历史数字与观点供讨论，引用前请查原始年份和统计口径。</details></div><section id="overview"><div class="wrap">
  <div class="sec-head"><div class="sec-num">◎</div><div><h2>本讲定位与互动工具总览</h2><p>三个板块形成一条教学链：方法论提供判断标准，数据分析提供事实基础，供给面分析提供解释框架。</p><span class="tag">教学主线：提出问题 → 检验理论 → 读懂数据 → 分析增长</span></div></div>
  <div class="ov">
   <div class="c"><div class="k">第一部分 · 方法论</div><h3>经济学如何成为一门科学</h3><p>从科学方法、证伪与预测力，进入理性人假设、竞争筛选、均衡和工具性假设。</p></div>
@@ -277,7 +277,7 @@ body.vShow .tool,body.vShow .v5,body.vShow .tool p,body.vShow .tool button,body.
  <h3>检验你的判断</h3><div class="caseQ"><b>名义销售额与价格都上涨10%，实际产出不变。</b><br><button data-ok="1" aria-pressed="false">正确</button><button data-ok="0" aria-pressed="false">错误</button><p class="answerCase" aria-live="polite" hidden><strong></strong>两个指数均为110，相除得到1。</p></div><div class="caseQ"><b>加工厂采购鲜奶40万元，产出100万元，无其他中间投入。该厂增加值是多少？</b><br><button data-ok="0" aria-pressed="false">140万元</button><button data-ok="1" aria-pressed="false">60万元</button><p class="answerCase" aria-live="polite" hidden><strong></strong>产出减中间投入。鲜奶生产环节另计。</p></div>
  <details><summary>课堂追问 · 把牧户自用的鲜奶也计入产出，需要补充哪些信息？</summary><p>记录自用数量并寻找可比市场价格，核实统计边界，避免与出售部分重复。</p></details><p>查证线索　国家统计局《中国统计年鉴》国民经济核算篇，核对现价总量与不变价指数。</p>
  <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
- <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section><section id="vStudy"><div class="v5"><small>从西藏看中国　 /　假设情景 · 非统计观测</small><h2>把本讲方法用到一个新问题</h2><div id="vTask"><p class="vNote">牧场去年售奶100吨，每吨4000元。今年售110吨，每吨4400元。</p><p><b>01　计算与解释　</b>求名义增速、按上年价格计算的实际增速和价格指数。</p><p><b>02　辨认证据　</b>若高品质奶占比上升，均价能否代表纯价格变化？</p><p><b>03　政策写作　</b>给统计部门设计一份记录品质差异的调查表。</p></div>
+ <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section><section id="vStudy"><div class="v5"><small>从西藏看中国　 /　假设情景 · 非统计观测</small><h2>把本讲方法用到一个新问题</h2><div id="vTask"><a href="../notes.html?n=2">记录四句话研究设计 →</a><p class="vNote">牧场去年售奶100吨，每吨4000元。今年售110吨，每吨4400元。</p><p><b>01　计算与解释　</b>求名义增速、按上年价格计算的实际增速和价格指数。</p><p><b>02　辨认证据　</b>若高品质奶占比上升，均价能否代表纯价格变化？</p><p><b>03　政策写作　</b>给统计部门设计一份记录品质差异的调查表。</p></div>
  <label for="vNotes">研究笔记</label><textarea id="vNotes" rows="4" placeholder="写下估算、关键假设、另一种解释和政策代价。"></textarea>
  <details><summary>核对计算与评分标准</summary>名义增速21%，实际增速10%，价格指数110（上年为100）。这是单品销售，核算增加值还需扣除中间投入。<p>自评 10 分。计算和口径 3 分，机制与假设 2 分，对照与反证 3 分，政策取舍 2 分。开放题由师生评议。</p></details>
  <h3>本讲自测记录</h3><div id="vRecord" role="status"></div><div id="vWrong"></div><p id="vStore">首次与最近结果仅存本机浏览器。重置题面保留历史。手动完成标记单独记录。研究笔记自动暂存，公用设备请导出后清除。</p><button id="vExport">下载研究笔记</button><button id="vClear">清除本讲笔记与自测记录</button>　<a href="#practice">返回自测 ↑</a></div></section>

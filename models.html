@@ -1,0 +1,1628 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>宏观分析的数据体系与实证模型 · 中国视角</title>
+
+<script src="echarts.js"></script>
+<style>
+:root{
+  --paper:#f6f4ef;
+  --card:#fffdf9;
+  --ink:#1f2933;
+  --ink2:#4d5866;
+  --ink3:#828b96;
+  --rule:#ddd7ca;
+  --rule2:#ebe6da;
+  --accent:#9d3a24;
+  --green:#2f5d58;
+  --gold:#a8802f;
+  --blue:#39546e;
+  --serif:"Noto Serif SC","Songti SC","SimSun",serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:"SFMono-Regular",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{
+  background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:15px;line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+/* ================= 导航 ================= */
+.nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,244,239,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--rule);
+}
+.nav-inner{
+  max-width:1180px;margin:0 auto;padding:0 28px;
+  display:flex;align-items:center;gap:26px;height:56px;
+}
+.nav-brand{
+  font-family:var(--serif);font-weight:700;font-size:15px;letter-spacing:.04em;
+  color:var(--ink);white-space:nowrap;
+}
+.nav-brand em{color:var(--accent);font-style:normal}
+.nav-links{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{
+  color:var(--ink2);text-decoration:none;font-size:13.5px;
+  padding:4px 0;border-bottom:1.5px solid transparent;white-space:nowrap;
+  transition:color .2s,border-color .2s;
+}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a.on{color:var(--accent);border-bottom-color:var(--accent)}
+/* ================= 版式 ================= */
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.hero{padding:86px 0 54px;border-bottom:1px solid var(--rule)}
+.kicker{
+  font-size:12px;letter-spacing:.22em;color:var(--accent);
+  font-weight:500;margin-bottom:22px;text-transform:uppercase;
+}
+h1{
+  font-family:var(--serif);font-weight:900;font-size:clamp(30px,4.4vw,50px);
+  line-height:1.28;letter-spacing:-.01em;
+}
+h1 .thin{font-weight:400;color:var(--ink2);display:block;font-size:.52em;margin-top:14px;letter-spacing:.02em}
+.hero-lead{
+  margin-top:28px;max-width:660px;color:var(--ink2);font-size:15.5px;line-height:1.95;
+}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);margin-top:52px;border:1px solid var(--rule)}
+.fact{background:var(--card);padding:22px 20px}
+.fact-num{font-family:var(--serif);font-size:30px;font-weight:700;line-height:1.1;color:var(--ink)}
+.fact-num small{font-size:14px;font-weight:400;color:var(--ink3);margin-left:3px}
+.fact-label{font-size:12.5px;color:var(--ink2);margin-top:8px;line-height:1.6}
+section{padding:74px 0;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:none}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:12px}
+.sec-num{
+  font-family:var(--serif);font-size:13px;font-weight:600;color:var(--accent);
+  letter-spacing:.08em;white-space:nowrap;
+}
+h2{font-family:var(--serif);font-size:clamp(24px,2.9vw,32px);font-weight:700;letter-spacing:-.01em;line-height:1.35}
+.sec-desc{color:var(--ink2);max-width:720px;margin-bottom:40px;font-size:14.5px;line-height:1.95}
+h3{font-family:var(--serif);font-size:19px;font-weight:600;margin-bottom:12px;letter-spacing:.01em}
+h4{font-size:14px;font-weight:700;letter-spacing:.05em;color:var(--ink);margin-bottom:10px}
+p+p{margin-top:14px}
+/* ================= 卡片/网格 ================= */
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--rule);
+  padding:24px;position:relative;
+}
+.card:hover{border-color:#c8c0ae}
+.card h4{display:flex;align-items:center;gap:8px}
+.card p{font-size:13.5px;color:var(--ink2);line-height:1.85}
+.tag{
+  display:inline-block;font-size:11px;letter-spacing:.06em;
+  padding:2px 7px;border:1px solid var(--rule);color:var(--ink3);
+  background:#faf8f3;margin-right:6px;margin-bottom:6px;
+}
+.tag.warn{border-color:#e3c3b8;color:#a4442c;background:#fdf4f0}
+.tag.ok{border-color:#bfd4cf;color:var(--green);background:#f2f8f6}
+.badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;
+  font-size:11px;font-weight:700;flex:none;
+}
+/* ================= 公式 ================= */
+.formula{
+  font-family:var(--serif);font-size:16px;line-height:1.9;
+  background:#faf8f2;border-left:2px solid var(--gold);
+  padding:14px 18px;margin:16px 0;color:var(--ink);
+  overflow-x:auto;white-space:nowrap;
+}
+.formula .note{font-family:var(--sans);font-size:12.5px;color:var(--ink3);white-space:normal}
+sup,sub{font-size:.72em}
+/* ================= 交互控件 ================= */
+.panel{
+  background:var(--card);border:1px solid var(--rule);
+  padding:26px;display:grid;grid-template-columns:290px 1fr;gap:30px;
+}
+.panel.full{grid-template-columns:1fr}
+.controls{display:flex;flex-direction:column;gap:19px}
+.ctl label{display:flex;justify-content:space-between;align-items:baseline;font-size:12.5px;color:var(--ink2);margin-bottom:6px}
+.ctl label b{font-family:var(--mono);font-size:13px;color:var(--accent);font-weight:600}
+input[type=range]{
+  -webkit-appearance:none;width:100%;height:2px;background:var(--rule);outline:none;border-radius:2px;
+}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;width:14px;height:14px;border-radius:50%;
+  background:var(--card);border:2px solid var(--accent);cursor:pointer;
+}
+input[type=range]::-moz-range-thumb{
+  width:12px;height:12px;border-radius:50%;background:var(--card);
+  border:2px solid var(--accent);cursor:pointer;
+}
+.readout{
+  border-top:1px solid var(--rule2);padding-top:14px;margin-top:2px;
+  font-size:12.5px;color:var(--ink2);line-height:1.75;
+}
+.readout b{font-family:var(--mono);color:var(--ink);font-size:13px}
+.chart{width:100%;height:330px}
+.chart.sm{height:250px}
+.caption{font-size:12px;color:var(--ink3);line-height:1.7;margin-top:8px}
+/* ================= 时间轴 ================= */
+.timeline{position:relative;margin:36px 0 10px;padding:0 0 4px}
+.tl-track{height:1px;background:var(--rule);position:relative;margin:0 6px}
+.tl-items{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:-1px}
+.tl-item{padding-top:26px;position:relative}
+.tl-item::before{
+  content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;
+  background:var(--paper);border:2px solid var(--accent);
+}
+.tl-date{font-family:var(--mono);font-size:12px;color:var(--accent);font-weight:600;margin-bottom:4px}
+.tl-txt{font-size:12.5px;color:var(--ink2);line-height:1.7}
+/* ================= 表格 ================= */
+.tbl-wrap{border:1px solid var(--rule);background:var(--card);overflow:hidden}
+.tbl-bar{display:flex;gap:8px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--rule2);flex-wrap:wrap}
+.tbl-bar input{
+  flex:1;min-width:180px;border:1px solid var(--rule);background:#faf8f3;
+  padding:7px 11px;font-size:13px;font-family:var(--sans);color:var(--ink);outline:none;
+}
+.tbl-bar input:focus{border-color:var(--ink3)}
+.chip{
+  font-size:12px;padding:4px 11px;border:1px solid var(--rule);background:#faf8f3;
+  color:var(--ink2);cursor:pointer;white-space:nowrap;transition:.15s;
+}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.scroll{max-height:520px;overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+thead th{
+  position:sticky;top:0;background:#efece2;text-align:left;font-weight:700;
+  padding:10px 14px;border-bottom:1px solid var(--rule);white-space:nowrap;font-size:12.5px;z-index:2;
+}
+tbody td{padding:11px 14px;border-bottom:1px solid var(--rule2);color:var(--ink2);vertical-align:top;line-height:1.7}
+tbody tr:hover td{background:#faf8f2}
+td.name{color:var(--ink);font-weight:600;white-space:nowrap}
+/* ================= 模型块 ================= */
+.model{border-top:1px solid var(--rule);padding:46px 0 8px}
+.model:first-of-type{border-top:none;padding-top:0}
+.model-head{display:flex;gap:16px;align-items:baseline;margin-bottom:6px}
+.model-idx{font-family:var(--serif);font-size:12px;color:var(--accent);letter-spacing:.1em;white-space:nowrap;font-weight:600}
+.model h3{font-size:21px;margin:0}
+.model-sub{color:var(--ink3);font-size:13px;margin-left:auto;white-space:nowrap}
+.model-body{margin-top:22px}
+/* ================= 命题 ================= */
+.prop{border:1px solid var(--rule);background:var(--card);padding:26px;display:grid;grid-template-columns:36px 1fr;gap:16px}
+.prop-n{font-family:var(--serif);font-size:22px;color:var(--accent);font-weight:700;line-height:1.2}
+.prop h4{font-size:15.5px;margin-bottom:8px}
+.prop p{font-size:13.5px;color:var(--ink2)}
+.prop-test{
+  margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);
+  font-size:12.5px;color:var(--green);line-height:1.75;
+}
+/* ================= 引用/脚注 ================= */
+.src{font-size:12px;color:var(--ink3);margin-top:10px;line-height:1.7}
+.quote{
+  border-left:2px solid var(--ink);padding:6px 0 6px 20px;margin:22px 0;
+  font-family:var(--serif);font-size:16px;color:var(--ink2);line-height:1.95;
+}
+/* ================= 英雄区插画 ================= */
+.rock-svg{width:100%;height:auto;display:block;margin-top:8px}
+/* ================= 响应式 ================= */
+@media (max-width:900px){
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .panel{grid-template-columns:1fr;gap:20px}
+  .g2,.g3{grid-template-columns:1fr}
+  .grid[style*="repeat(5,1fr)"]{grid-template-columns:1fr !important}
+  .nav-links{gap:14px}
+  .nav-inner{gap:16px;padding:0 18px}
+  .wrap{padding:0 18px}
+  .hero{padding:56px 0 40px}
+  section{padding:52px 0}
+  .tl-items{grid-template-columns:1fr;gap:18px}
+  .tl-track{display:none}
+  .tl-item{padding-top:0;padding-left:18px}
+  .tl-item::before{top:7px;left:0}
+  .model-sub{display:none}
+}
+.footer{padding:44px 0 70px;color:var(--ink3);font-size:12.5px;line-height:1.9}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.fade.in{opacity:1;transform:none}
+
+.hero{padding:36px 0}.hero h1{font-size:clamp(28px,4vw,48px);line-height:1.4;margin:14px 0}
+.lesson{background:#e9efeb;padding:20px 24px;border-left:4px solid var(--green);font:16px/1.8 var(--sans);margin:0 0 22px;color:var(--ink)}
+.lesson b,summary{color:var(--green)}.lesson button,.lesson a{display:inline-block;border:1px solid #73928b;padding:8px 13px;margin:6px 8px 4px 0;background:var(--card);border-radius:5px;font:inherit;color:var(--green);cursor:pointer;text-decoration:none}
+.lesson button:hover,.lesson a:hover,.lesson button[aria-pressed=true]{background:var(--green);color:white}
+.lesson summary{cursor:pointer;font-weight:600;margin-top:9px}
+.lesson textarea{display:block;width:100%;padding:12px;font:inherit;margin-top:12px}
+.lesson [role=status]:not(:empty){padding:12px;background:white;margin-top:8px}
+.model,#exit{scroll-margin-top:80px}.model-body p,.card p{font-size:16px;line-height:1.85}.readout,.src,.caption{font-size:14px}
+@media(max-width:650px){.lesson{padding:14px}.grid>*{min-width:0}.formula{overflow:auto}.lesson button{font-size:15px}}
+</style>
+<link rel="stylesheet" href="v6.css"><style>@media(max-width:620px){.nav-brand{display:none}.nav-links{gap:13px;scrollbar-width:thin}.nav-links a{flex-shrink:0}}.model .s-inline{border-bottom:1px solid #dfebea}.model input[type=range]{touch-action:pan-y}</style></head>
+<body>
+
+<!-- ================= 导航 ================= -->
+<div class="s-nav" role="navigation" aria-label="课程分区"><a href="index.html">宏观经济学 · V6.0</a><a href="index.html#course-map">15 讲</a><a href="index.html#hub">实验目录</a><a href="models.html#data">数据中心</a><a href="stats.html">实证工作台</a><a href="notes.html">研究档案</a></div><header class="nav">
+  <div class="nav-inner">
+    <div class="nav-brand"><em>进阶研习</em></div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#intro" class="on">导论</a>
+      <a href="#method">方法论</a>
+      <a href="#data">数据体系</a>
+      <a href="#break">口径断点</a>
+      <a href="#models">六大模型</a>
+      <a href="#props">可检验命题</a>
+      <a href="#refs">文献</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= 首屏 ================= -->
+<div class="wrap">
+  <div class="hero" id="intro">
+    
+<div class="kicker">中国宏观经济学　/　研究生研讨课　·　约束先于模型</div>
+<h1>货币扩张时，为什么不同城市的房价涨幅相差悬殊？</h1>
+<p class="hero-lead">假设情景（原稿数字缺少完整统计口径，仅作课堂推演）。设同一时期，全国广义货币 M2 增长约 106%，一线城市房价涨了 69%，三线城市涨了 4%。你能据此排除货币对房价的影响吗？</p>
+<div class="lesson"><b>先选一个判断，再和同桌交换理由。</b><br>
+<button data-v="0">能，涨幅应该接近</button><button data-v="1">不能，各地反应可能不同</button><button data-v="2">能证明是一线城市缺地</button>
+<div role="status" id="vote"></div>
+<details><summary>两分钟推演 · 假如两座城市都多了 100 户买家</summary>
+甲城当年只能新增 10 套住房，乙城能新增 100 套。假定户均购买一套，其他条件相同，哪座城市价格压力更大？如果两地供给一样，人口流入不同呢？<br>
+<b>研究任务</b>　选取政策前供给弹性不同、人口趋势相近的城市，比较一次意外信贷宽松前后的房价和成交量。先查政策前趋势，再查同期是否有差异化限购。</details></div>
+<div class="lesson"><b>45 分钟课堂路线</b>　下课前，用一个反例说明为什么同一组数据可以有多种解释。<br>
+<a href="#method">① 提出机制 · 8 分钟</a><a href="#lab2">② 分辨冲击 · 12 分钟</a><a href="#lab5">③ 比较融资成本 · 10 分钟</a><a href="#exit">④ 设计检验 · 15 分钟</a>
+<details><summary>自学与备查</summary>先读每个实验的提问，做完对照再展开解析。图中模拟数值仅用于教学。历史数字沿用原稿，使用前须核对原始统计表、分组和截止月份。<br>
+<a href="#data">数据字典</a><a href="#break">口径检查</a><a href="#lab1">增长</a><a href="#lab3">消费</a><a href="#lab4">产出缺口</a><a href="#lab6">汇率</a></details></div>
+  </div>
+</div>
+
+<!-- ================= 一、方法论 ================= -->
+<section id="method">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">01 / 方法论</span><h2>水与石头：约束条件决定模型选择</h2></div>
+    <p class="sec-desc">
+      市场经济像水，会顺着地形调整；转型期残留的计划经济成分、行政管制、土地制度像河床里的石头。
+      各地都有制度约束。把比喻变成研究问题，先说清哪块“石头”限制了谁，再指出能观察到的结果。
+    </p>
+
+    <svg class="rock-svg" viewBox="0 0 1100 250" xmlns="http://www.w3.org/2000/svg" aria-label="水与石头的示意图">
+      <defs>
+        <linearGradient id="wgrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#c9dbd7"/><stop offset="0.55" stop-color="#dbe8e5"/><stop offset="1" stop-color="#e9efec"/>
+        </linearGradient>
+        <linearGradient id="sgrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#ded7c7"/><stop offset="1" stop-color="#eae5d8"/>
+        </linearGradient>
+        <clipPath id="clipwater">
+          <path d="M0 112 C 140 104, 250 120, 380 110 S 640 122, 810 108 S 980 116, 1100 106 L1100 205 C 980 214, 850 198, 700 208 S 300 200, 150 210 S 40 202, 0 208 Z"/>
+        </clipPath>
+      </defs>
+
+      <!-- 河床 -->
+      <path d="M0 168 C 170 172, 260 160, 420 168 S 700 186, 880 172 S 1020 166, 1100 172 L1100 250 L0 250 Z" fill="url(#sgrad)"/>
+
+      <!-- 水体 -->
+      <g clip-path="url(#clipwater)">
+        <rect x="0" y="100" width="1100" height="120" fill="url(#wgrad)"/>
+        <!-- 流向 -->
+        <path d="M0 130 C 200 126, 340 134, 520 128 S 820 132, 1100 124" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.6" fill="none"/>
+        <path d="M0 158 C 220 154, 380 162, 560 156 S 840 160, 1100 152" stroke="#ffffff" stroke-opacity=".4" stroke-width="1.2" fill="none"/>
+        <path d="M0 184 C 240 180, 400 188, 600 182 S 860 186, 1100 178" stroke="#ffffff" stroke-opacity=".3" stroke-width="1" fill="none"/>
+      </g>
+      <!-- 水面高光 -->
+      <path d="M0 112 C 140 104, 250 120, 380 110 S 640 122, 810 108 S 980 116, 1100 106"
+            stroke="#a8c2bd" stroke-width="1.6" fill="none"/>
+
+      <!-- 石头一：土地供给垄断 -->
+      <g>
+        <ellipse cx="300" cy="152" rx="52" ry="34" fill="#6f6759"/>
+        <ellipse cx="286" cy="143" rx="30" ry="18" fill="#877e6e" opacity=".85"/>
+      </g>
+      <!-- 石头二：行政管制 -->
+      <g>
+        <ellipse cx="640" cy="150" rx="56" ry="34" fill="#5f5849"/>
+        <ellipse cx="622" cy="141" rx="30" ry="18" fill="#7b7261" opacity=".85"/>
+      </g>
+      <!-- 石头三：户籍与社保 -->
+      <g>
+        <ellipse cx="888" cy="158" rx="44" ry="28" fill="#776f60"/>
+        <ellipse cx="876" cy="150" rx="25" ry="15" fill="#8d8474" opacity=".85"/>
+      </g>
+
+      <!-- 浪花 -->
+      <path d="M240 114 q16 -15 33 -3 q13 11 29 -2" stroke="#fff" stroke-opacity=".95" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <path d="M568 112 q18 -17 37 -3 q15 13 33 -3" stroke="#fff" stroke-opacity=".9" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <path d="M836 120 q13 -12 27 -2 q10 9 23 -2" stroke="#fff" stroke-opacity=".8" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+      <!-- 标注 -->
+      <line x1="300" y1="188" x2="300" y2="212" stroke="#b6ad9a" stroke-width="1"/>
+      <line x1="640" y1="188" x2="640" y2="212" stroke="#b6ad9a" stroke-width="1"/>
+      <line x1="888" y1="188" x2="888" y2="212" stroke="#b6ad9a" stroke-width="1"/>
+      <g font-family="Noto Sans SC" font-size="12.5" fill="#5c564a" text-anchor="middle">
+        <text x="300" y="230">土地供给垄断</text>
+        <text x="640" y="230">行政管制 · 价格双轨</text>
+        <text x="888" y="230">户籍与社保分割</text>
+      </g>
+      <text x="24" y="94" font-size="12" fill="#2f5d58" font-family="Noto Serif SC" font-weight="600">市场经济：像水一样顺势调整</text>
+      <text x="1076" y="90" font-size="11.5" fill="#828b96" text-anchor="end" font-family="Noto Sans SC">模型能算的，只是给定约束下的最优反应</text>
+    </svg>
+
+    <div class="grid g2" style="margin-top:34px">
+      <div class="card">
+        <h4><span class="badge">1</span>约束先行</h4>
+        <p>先写清制度与统计约束，再选模型。不要用模型的假设去「校正」现实——那是把石头当成水。</p>
+      </div>
+      <div class="card">
+        <h4><span class="badge">2</span>识别优于拟合</h4>
+        <p>拟合优度不能确立因果。长期限制、工具变量的排除限制和双重差分的平行趋势假设各有条件。试说出一种会破坏它的机制。</p>
+      </div>
+      <div class="card">
+        <h4><span class="badge">3</span>校准必报敏感性</h4>
+        <p>资本产出弹性取 0.4 还是 0.6，足以让 TFP 贡献相差一个百分点以上，结论方向都可能翻转。</p>
+      </div>
+      <div class="card">
+        <h4><span class="badge">4</span>区分相关与因果</h4>
+        <p>全国 M2 是共同背景。要解释城市间的差异，还需比较当地信贷、人口流动和住房供给。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 二、数据体系 ================= -->
+<section id="data"><div class="wrap"><div class="s-inline"><a href="lab.html#data">官方数据表 ↗</a><a href="data.csv" download>下载 28 条统计观测</a><a href="dictionary.csv" download>下载 31 项指标字典</a><a href="stats.html">用自己的数据分析 →</a></div></div>
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">02 / 数据</span><h2>六组数据与它们的位置</h2></div>
+    <p class="sec-desc">
+      六组数据对应不同机制。请为开场问题选两个变量，说明还缺什么数据。
+      选择左侧任一数据组，右侧会给出该组数据最容易被误用的一处细节。
+    </p>
+
+    <div class="panel">
+      <div class="controls" style="gap:10px">
+        <div class="ctl">
+          <label><span>选择数据组</span></label>
+          <div style="display:flex;flex-direction:column;gap:7px" id="dataBtns"></div>
+        </div>
+      </div>
+      <div>
+        <div id="dataDetail" style="min-height:200px"></div>
+      </div>
+    </div>
+
+    <div class="grid g2" style="margin-top:26px">
+      <div class="card">
+        <h4>讨论一 · 储蓄率能告诉我们谁还得起债吗？</h4>
+        <p style="margin-bottom:14px">储蓄是期间流量，债务余额是时点存量。居民储蓄多与一家企业还款困难可以同时发生。</p>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink2)"><span>中国（2025）</span><b style="font-family:var(--mono);color:var(--accent)">43%</b></div>
+            <div style="height:9px;background:var(--rule2);margin-top:6px"><div style="height:9px;width:100%;background:var(--accent)"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink2)"><span>其他国家和地区均值（不含中国）</span><b style="font-family:var(--mono);color:var(--ink3)">≈21%</b></div>
+            <div style="height:9px;background:var(--rule2);margin-top:6px"><div style="height:9px;width:49%;background:#b8b0a0"></div></div>
+          </div>
+        </div>
+        <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--rule2)">
+          <div style="font-size:12.5px;color:var(--ink2);line-height:1.85">
+            即使国债收益率下降，企业融资风险也可能上升。请同时查看企业信用利差和偿债现金流。
+          </div>
+        </div>
+        <p class="caption">储蓄占 GDP 比重。数据引自中银证券研究，为近似值，用于教学示意。</p>
+      </div>
+
+      <div class="card">
+        <h4>讨论二 · 哪些城市对信贷更敏感？</h4>
+        <p style="margin-bottom:6px">假设同一期间，M2 累计增长约 106%，而房价涨幅在能级之间高度分化。比较地方信贷变化前，能否确定各地受到的冲击一样大？</p>
+        <div id="chartM2" class="chart sm"></div>
+        <p class="caption">假设情景 · 累计涨幅（%）。起止月份、房价指数和城市分组尚未核实，不作统计事实引用。</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:52px">建库五步</h3>
+    <p class="sec-desc" style="margin-bottom:26px">不要等到写论文才动手建库。第二周就该把下面五步走一遍，每一步都留下可追溯的痕迹。</p>
+    <div class="grid" style="grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:54px">
+      <div class="card" style="padding:20px">
+        <div style="font-family:var(--serif);font-size:12px;color:var(--accent);letter-spacing:.1em;margin-bottom:8px">STEP 1</div>
+        <h4 style="font-size:13.5px">定口径</h4>
+        <p style="font-size:12.5px">频率、价格基期、部门划分，写成半页纸的口径备忘。</p>
+      </div>
+      <div class="card" style="padding:20px">
+        <div style="font-family:var(--serif);font-size:12px;color:var(--accent);letter-spacing:.1em;margin-bottom:8px">STEP 2</div>
+        <h4 style="font-size:13.5px">存原始</h4>
+        <p style="font-size:12.5px">保留抓取文件与抓取日期，清洗只在副本上做。</p>
+      </div>
+      <div class="card" style="padding:20px">
+        <div style="font-family:var(--serif);font-size:12px;color:var(--accent);letter-spacing:.1em;margin-bottom:8px">STEP 3</div>
+        <h4 style="font-size:13.5px">对恒等式</h4>
+        <p style="font-size:12.5px">三大需求加总等于 GDP；社融与 M2 的统计范围不同，另做口径核对。</p>
+      </div>
+      <div class="card" style="padding:20px">
+        <div style="font-family:var(--serif);font-size:12px;color:var(--accent);letter-spacing:.1em;margin-bottom:8px">STEP 4</div>
+        <h4 style="font-size:13.5px">标断点</h4>
+        <p style="font-size:12.5px">在时间轴上标出所有口径变化，画图用竖线提示读者。</p>
+      </div>
+      <div class="card" style="padding:20px">
+        <div style="font-family:var(--serif);font-size:12px;color:var(--accent);letter-spacing:.1em;margin-bottom:8px">STEP 5</div>
+        <h4 style="font-size:13.5px">留版本</h4>
+        <p style="font-size:12.5px">每次更新另存版本号，图表注明所用版本。</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:10px">数据字典 · <span id="dictCount">31</span> 项核心指标</h3>
+    <p class="sec-desc" style="margin-bottom:22px">
+      每项都标注了频率、来源、口径陷阱与本框架中的用途。可直接当建库模板：先定口径，再谈模型。
+    </p>
+
+    <div class="tbl-wrap">
+      <div class="tbl-bar">
+        <input id="dictSearch" type="search" placeholder="搜索指标、来源或陷阱，例如：社融 / 就业 / 断点">
+        <button class="chip on" data-f="all">全部</button>
+        <button class="chip" data-f="年">年度</button>
+        <button class="chip" data-f="季">季度</button>
+        <button class="chip" data-f="月">月度</button>
+      </div>
+      <div class="scroll">
+        <table>
+          <thead><tr><th style="width:150px">指标</th><th style="width:62px">频率</th><th style="width:130px">来源</th><th>口径要点与常见陷阱</th><th style="width:160px">在本框架中的用途</th></tr></thead>
+          <tbody id="dictBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 三、断点 ================= -->
+<section id="break">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">03 / 陷阱</span><h2>跨期比较前，先检查口径</h2></div>
+    <p class="sec-desc">
+      中国宏观数据的风险不是缺失，而是断点与口径漂移。一旦跨断点直接比较，再精巧的模型也只是把口径误差放大。
+      以下为原稿列出的核查线索，日期须按官方发布和数据所属期分别核对。
+    </p>
+
+    <div class="timeline">
+      <div class="tl-track"></div>
+      <div class="tl-items">
+        <div class="tl-item">
+          <div class="tl-date">2011</div>
+          <div class="tl-txt"><b>固定资产投资</b>统计起点由 50 万元提高到 500 万元，前后不可直接比较。</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2018.07</div>
+          <div class="tl-txt"><b>社融口径</b>纳入地方政府专项债；2019.12 又纳入国债、地方一般债与交易所 ABS。</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2018</div>
+          <div class="tl-txt"><b>城镇调查失业率</b>正式发布；此前公布的登记失业率不可与之混用。</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2023.06</div>
+          <div class="tl-txt"><b>青年失业率</b>暂停发布，2024.01 起改为「不含在校生」新口径。</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">年度</div>
+          <div class="tl-txt"><b>季度 GDP</b>区分季度需求贡献与年度支出法金额，跨频率比较前核对可得序列。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid g3" style="margin-top:40px">
+      <div class="card"><h4>资本形成 ≠ 固定资产投资</h4><p>前者含存货变动且经国民核算调整，后者是统计口径的投资完成额。用错会让投资率虚高或虚低。</p></div>
+      <div class="card"><h4>三套债务口径不可互换</h4><p>BIS（含境外债）、NIFD 分部门杠杆率、社融存量，三者分母与统计边界都不同。全篇只用一套并在脚注交代。</p></div>
+      <div class="card"><h4>价格指标选错，结论就错</h4><p>CPI 关注居民消费价格，工业 PPI 关注工业生产者价格，GDP 平减指数覆盖国内最终产出。研究利润还需成本和销量。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 四、模型 ================= -->
+<section id="models">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">04 / 模型</span><h2>六个进阶实验</h2></div>
+    <p class="sec-desc">
+      每个模型都只回答一个问题：约束是什么、识别假设是什么、结论对哪个参数最敏感。
+      拖动滑块，观察结论如何被参数移动——这比记住结论有用得多。
+    </p>
+
+    <!-- ---------- 模型一 ---------- -->
+    <div class="model" id="lab1" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-02.html#vStart">第 2 讲</a><a href="chapters/lecture-03.html#vStart">第 3 讲</a><a href="replicate.py" download>Python 复现</a></div>
+      <div class="model-head">
+        <span class="model-idx">实验 07</span>
+        <h3>增长核算与参数敏感性</h3>
+        <span class="model-sub">供给面分解 · TFP 作为余值</span>
+      </div>
+      <div class="model-body"><div class="lesson"><b>同一份 GDP 数据，换个参数就能让技术进步变慢吗？</b><br>固定折旧率，比较末期的全要素生产率（TFP）贡献。<br><button data-set="gaAlpha" data-num="0.4">情境 A</button><button data-set="gaAlpha" data-num="0.6">情境 B</button><button data-reset>恢复初值</button><span role="status"></span><details><summary>做完对照，展开解析与追问</summary>把核算式移项。α 每增加 0.1，余值的变化等于资本与有效劳动增速差的 −0.1 倍。实际产出没变，变的是我们分给资本的份额。若两种投入增长一样快呢？</details></div>
+        <div class="grid g2" style="align-items:start">
+          <div>
+            <p>含人力资本的生产函数 <i>Y</i> = <i>A</i>·<i>K</i><sup>α</sup>·(<i>hL</i>)<sup>1−α</sup>，取对数差分即为核算方程。TFP 增长率是余值，也就意味着它吸收一切设定错误。</p>
+            <div class="formula">g<sub>Y</sub> = g<sub>A</sub> + α·g<sub>K</sub> + (1−α)·(g<sub>h</sub> + g<sub>L</sub>)</div>
+            <div class="formula">K<sub>t</sub> = (1−δ)·K<sub>t−1</sub> + I<sub>t</sub> <span class="note">，初始值 K<sub>0</sub> = I<sub>0</sub>/(g<sub>I</sub>+δ)</span></div>
+            <p style="margin-top:16px">三个设定会显著改变结论：资本产出弹性 α、折旧率 δ、劳动投入用人数还是有效劳动。下方滑块控制前两个。</p>
+            <p>索洛模型在此充当理论骨架：稳态附近人均产出增长由技术进步决定，资本深化只有<strong>水平效应</strong>、没有增长效应。它还有一个可直接检验的推论——<strong>条件收敛</strong>：初始人均产出越低、离稳态越远的经济体，增长越快。省际面板是检验它的天然样本，可作为课后研究设计。</p>
+          </div>
+          <div class="panel" style="grid-template-columns:1fr">
+            <div id="chartGA" class="chart"></div>
+            <div class="controls" style="gap:16px;margin-top:4px">
+              <div class="ctl">
+                <label><span>资本产出弹性 α</span><b id="gaAlphaVal">0.50</b></label>
+                <input type="range" id="gaAlpha" min="0.30" max="0.70" step="0.01" value="0.50">
+              </div>
+              <div class="ctl">
+                <label><span>折旧率 δ</span><b id="gaDeltaVal">9.6%</b></label>
+                <input type="range" id="gaDelta" min="0.04" max="0.12" step="0.002" value="0.096">
+              </div>
+              <div class="readout" id="gaReadout"></div>
+            </div>
+          </div>
+        </div>
+        <p class="src">图为演示数据：按 1980—2019 年增长路径合成的序列，用于展示参数敏感性，不代表中国官方核算结果。</p>
+      </div>
+    </div>
+
+    <!-- ---------- 模型二 ---------- -->
+    <div class="model" id="lab2" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-01.html#vStart">第 1 讲</a><a href="chapters/lecture-04.html#vStart">第 4 讲</a><a href="chapters/lecture-11.html#vStart">第 11 讲</a><a href="chapters/lecture-15.html#vStart">第 15 讲</a><a href="replicate.py" download>Python 复现</a></div>
+      <div class="model-head">
+        <span class="model-idx">实验 08</span>
+        <h3>供需冲击与结构识别</h3>
+        <span class="model-sub">Blanchard–Quah · 斜率之谜</span>
+      </div>
+      <div class="model-body"><div class="lesson"><b>房价和成交量一起涨，就能画出需求曲线吗？</b><br>把住房市场当作类比。固定需求斜率，只改变供给斜率，观察绿色点。<br><button data-set="svarAs" data-num="0.5">情境 A</button><button data-set="svarAs" data-num="-0.5">情境 B</button><button data-reset>恢复初值</button><span role="status"></span><details><summary>做完对照，展开解析与追问</summary>供给曲线不动时，需求移动带来的交点沿供给曲线排列。两条曲线同时移动时，观测点没有颜色标签。这里直接指定斜率，没有估计 SVAR。若需求冲击通过投资长期改变产能，长期限制还可信吗？</details></div>
+        <div class="grid g2" style="align-items:start">
+          <div>
+            <p>总供给与总需求都不可直接观测，看到的只是产出与价格的同时变动。要分别估计两条曲线的斜率，必须先把供给冲击与需求冲击分开。</p>
+            <div class="formula">u<sub>t</sub> = A<sub>0</sub>·e<sub>t</sub>，Σ = A<sub>0</sub>A<sub>0</sub>′<br><span class="note">长期约束：需求冲击对产出水平无永久影响 ⇒ C(1)·A<sub>0</sub> 为下三角</span></div>
+            <p>把 <i>C</i>(1)·Σ·<i>C</i>(1)′ 作 Cholesky 分解得下三角 <i>L</i>，则 <i>A</i><sub>0</sub> = <i>C</i>(1)<sup>−1</sup>·<i>L</i>。这一步是全部识别的关键：Cholesky 本身不含经济学，是长期约束把「下三角」变成了经济学命题。</p>
+            <p style="color:var(--accent)">徐高（2008）的估计给出：短期总供给曲线斜率为负、总需求曲线斜率为正，与教科书相反——「斜率之谜」。</p>
+          </div>
+          <div class="panel" style="grid-template-columns:1fr">
+            <div id="chartSVAR" class="chart"></div>
+            <div class="controls" style="gap:16px;margin-top:4px">
+              <div class="ctl">
+                <label><span>供给曲线斜率 θ<sub>AS</sub></span><b id="svarAsVal">+0.50</b></label>
+                <input type="range" id="svarAs" min="-1.5" max="1.5" step="0.05" value="0.5">
+              </div>
+              <div class="ctl">
+                <label><span>需求曲线斜率 θ<sub>AD</sub></span><b id="svarAdVal">−0.80</b></label>
+                <input type="range" id="svarAd" min="-2" max="1.5" step="0.05" value="-0.8">
+              </div>
+              <div class="readout" id="svarReadout"></div>
+            </div>
+          </div>
+        </div>
+        <p class="src">散点按指定斜率合成。原论文使用产出与失业率，这里借用长期限制的思路讨论产出与价格。<a href="https://www.nber.org/papers/w2737">查阅原研究</a></p>
+      </div>
+    </div>
+
+    <!-- ---------- 模型三 ---------- -->
+    <div class="model" id="lab3" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-04.html#vStart">第 4 讲</a><a href="chapters/lecture-05.html#vStart">第 5 讲</a><a href="replicate.py" download>Python 复现</a></div>
+      <div class="model-head">
+        <span class="model-idx">实验 09</span>
+        <h3>跨期消费与欧拉方程</h3>
+        <span class="model-sub">跨期最优化 · 欧拉方程</span>
+      </div>
+      <div class="model-body"><div class="lesson"><b>利率低于贴现率，消费会立刻变成零吗？</b><br>固定 ρ 为 2%、σ 为 2，对比消费曲线。<br><button data-set="rRate" data-num="0.02">情境 A</button><button data-set="rRate" data-num="0.01">情境 B</button><button data-reset>恢复初值</button><span role="status"></span><details><summary>做完对照，展开解析与追问</summary>从初值 100 出发，零增长意味着下一期仍是 100。负增长 0.5% 意味着下一期约为 99.5。要算消费占收入的比重，还缺收入路径。</details></div>
+        <div class="grid g2" style="align-items:start">
+          <div>
+            <p>代表性家庭最大化贴现效用，一阶条件给出欧拉方程。稳态时 β(1+<i>r</i>) = 1，资本回报率由贴现率决定。</p>
+            <div class="formula">c<sub>t+1</sub>/c<sub>t</sub> = [β(1+r<sub>t+1</sub>)]<sup>1/σ</sup><br><span class="note">对数线性化：g<sub>c</sub> = (r − ρ)/σ</span></div>
+            <p>欧拉方程描述最优消费如何跨期变化。给定利率和偏好，还需要预算约束才能确定消费水平。</p>
+            <p>居民消费占 GDP 的比重等于居民消费占居民可支配收入的比重乘以居民可支配收入占 GDP 的比重。哪一项在变？</p>
+            <p>教材把模型拆成两种设定讲：<strong>仅居民积累资本</strong>与<strong>仅企业积累资本</strong>。两者对消费路径的含义不同，而中国更接近后者——企业留存利润主导投资，居民主要通过存款间接持有资本。设定错，储蓄率的解释就会错。</p>
+          </div>
+          <div class="panel" style="grid-template-columns:1fr">
+            <div id="chartRamsey" class="chart"></div>
+            <div class="controls" style="gap:16px;margin-top:4px">
+              <div class="ctl">
+                <label><span>跨期替代弹性倒数 σ</span><b id="rSigmaVal">2.0</b></label>
+                <input type="range" id="rSigma" min="0.5" max="4" step="0.1" value="2">
+              </div>
+              <div class="ctl">
+                <label><span>实际利率 r</span><b id="rRateVal">4.0%</b></label>
+                <input type="range" id="rRate" min="0" max="0.10" step="0.002" value="0.04">
+              </div>
+              <div class="ctl">
+                <label><span>贴现率 ρ</span><b id="rRhoVal">2.0%</b></label>
+                <input type="range" id="rRho" min="0" max="0.06" step="0.002" value="0.02">
+              </div>
+              <div class="readout" id="rReadout"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------- 模型四 ---------- -->
+    <div class="model" id="lab4" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-02.html#vStart">第 2 讲</a><a href="chapters/lecture-08.html#vStart">第 8 讲</a><a href="chapters/lecture-11.html#vStart">第 11 讲</a><a href="replicate.py" download>Python 复现</a></div>
+      <div class="model-head">
+        <span class="model-idx">实验 10</span>
+        <h3>HP 滤波与产出缺口</h3>
+        <span class="model-sub">三方程 · 菲利普斯曲线 · HP 滤波</span>
+      </div>
+      <div class="model-body"><div class="lesson"><b>同一年，经济究竟偏热还是偏冷？</b><br>比较两种趋势线平滑程度，找一个判断容易改变的年份。<br><button data-set="gapLam" data-num="29">情境 A</button><button data-set="gapLam" data-num="65">情境 B</button><button data-reset>恢复初值</button><span role="status"></span><details><summary>做完对照，展开解析与追问</summary>HP 滤波把产出拆成平滑趋势和偏离趋势的部分。λ 越大，趋势越难弯曲。两条线在零轴两侧时符号才翻转。请再用就业或产能利用率交叉检验。</details></div>
+        <div class="grid g2" style="align-items:start">
+          <div>
+            <p>动态 IS 曲线、菲利普斯曲线与货币政策规则构成三个方程，分别对应总需求、总供给与政策反应。</p>
+            <div class="formula">x<sub>t</sub> = E<sub>t</sub>x<sub>t+1</sub> − (1/σ)(i<sub>t</sub> − E<sub>t</sub>π<sub>t+1</sub> − r<sup>n</sup><sub>t</sub>)</div>
+            <div class="formula">π<sub>t</sub> = β·E<sub>t</sub>π<sub>t+1</sub> + κ·x<sub>t</sub></div>
+            <div class="formula">i<sub>t</sub> = ρ·i<sub>t−1</sub> + (1−ρ)[φ<sub>π</sub>π<sub>t</sub> + φ<sub>x</sub>x<sub>t</sub>]</div>
+            <p>产出缺口是政策讨论里最常用、也最不稳健的变量。HP 滤波的平滑参数 λ 一旦改变，「经济是否过热」的判断就可能翻转——下方滑块让你亲眼看到这一点。</p>
+            <p style="color:var(--accent)">年度数据 λ 常取 100，但主张 6.25 的文献也不少。两种取值给出的政策含义可能相反。</p>
+            <p>政策规则之外还有一层：零利率下限、资产负债表工具，以及中国的结构性货币政策工具。教材用专门一讲处理「非常规」，因为它把标准的利率规则扩展到了数量与结构维度——只盯政策利率，会漏掉中国货币政策的主要操作方式。</p>
+          </div>
+          <div class="panel" style="grid-template-columns:1fr">
+            <div id="chartGap" class="chart"></div>
+            <div class="controls" style="gap:16px;margin-top:4px">
+              <div class="ctl">
+                <label><span>HP 平滑参数 λ（对数刻度）</span><b id="gapLamVal">100</b></label>
+                <input type="range" id="gapLam" min="0" max="100" step="1" value="65">
+              </div>
+              <div class="readout" id="gapReadout"></div>
+            </div>
+          </div>
+        </div>
+        <p class="src">演示数据：合成产出序列，含固定周期成分。虚线为 λ=100 的参照缺口，实线为当前 λ。两者差距即「方法选择」的代价。</p>
+      </div>
+    </div>
+
+    <!-- ---------- 模型五 ---------- -->
+    <div class="model" id="lab5" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-07.html#vStart">第 7 讲</a><a href="chapters/lecture-09.html#vStart">第 9 讲</a><a href="chapters/lecture-10.html#vStart">第 10 讲</a><a href="chapters/lecture-12.html#vStart">第 12 讲</a><a href="chapters/lecture-13.html#vStart">第 13 讲</a><a href="chapters/lecture-14.html#vStart">第 14 讲</a><a href="replicate.py" download>Python 复现</a></div>
+      <div class="model-head">
+        <span class="model-idx">实验 11</span>
+        <h3>杠杆率与风险溢价</h3>
+        <span class="model-sub">信贷配给 · 金融加速器 · 银行挤兑</span>
+      </div>
+      <div class="model-body"><div class="lesson"><b>同样多借一笔钱，谁的融资成本上升更多？</b><br>保持资产规模相同，分别从 40% 和 70% 出发，各加 10 个百分点。比较溢价增量。<br><button data-set="ffLev" data-num="40">情境 A</button><button data-set="ffLev" data-num="70">情境 B</button><button data-reset>恢复初值</button><span role="status"></span><details><summary>做完对照，展开解析与追问</summary>分别算 50% 与 40%、80% 与 70% 的溢价差。凸曲线下，第二个差更大。100 个基点（bp）等于 1 个百分点。回到住房市场，若开发商杠杆不同，融资成本会怎样影响新房供给？</details></div>
+        <div class="grid g2" style="align-items:start">
+          <div>
+            <p>三条主线处理同一个问题：融资条件如何放大实体波动。</p>
+            <div class="formula">外部融资溢价 = F(杠杆率)，F′ &gt; 0<br><span class="note">净值下降 → 溢价上升 → 投资下降 → 净值再下降</span></div>
+            <p><b>信贷配给</b>：利率上升会通过逆向选择恶化借款人构成，银行宁愿配给而非提价，均衡可能出现信贷短缺。<br>
+            <b>金融加速器</b>：溢价与净值负相关，冲击通过净值渠道自我放大，投资反应呈驼峰形。<br>
+            <b>银行挤兑</b>：期限转换使体系存在多重均衡，存款保险与最后贷款人是制度回应。</p>
+            <p>映射到中国：影子银行对应监管套利下的期限与信用转换；地方融资平台对应政府信用与企业信用边界模糊；「宽货币、紧信用」对应基础货币投放与广义货币派生两个环节的脱节。</p>
+          </div>
+          <div class="card" style="padding:26px">
+            <h4 style="margin-bottom:18px">金融加速器的自我强化回路</h4>
+            <svg viewBox="0 0 420 300" style="width:100%;height:auto">
+                <defs>
+                  <marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+                    <path d="M0,0 L0,6 L7,3 z" fill="#828b96"/>
+                  </marker>
+                  <marker id="ar2" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+                    <path d="M0,0 L0,6 L7,3 z" fill="#9d3a24"/>
+                  </marker>
+                </defs>
+                <g font-family="Noto Sans SC" font-size="12.5" text-anchor="middle">
+                  <rect x="130" y="14" width="160" height="46" rx="2" fill="#fffdf9" stroke="#c9c2b2"/>
+                  <text x="210" y="43" fill="#1f2933">负面冲击</text>
+
+                  <rect x="130" y="104" width="160" height="46" rx="2" fill="#fffdf9" stroke="#c9c2b2"/>
+                  <text x="210" y="133" fill="#1f2933">企业净值下降</text>
+
+                  <rect x="130" y="194" width="160" height="46" rx="2" fill="#fffdf9" stroke="#c9c2b2"/>
+                  <text x="210" y="223" fill="#1f2933">外部融资溢价上升</text>
+
+                  <rect x="130" y="264" width="160" height="30" rx="2" fill="#fdf4f0" stroke="#e3c3b8"/>
+                  <text x="210" y="284" fill="#9d3a24">投资与产出下降</text>
+
+                  <line x1="210" y1="60" x2="210" y2="100" stroke="#828b96" stroke-width="1.4" marker-end="url(#ar)"/>
+                  <line x1="210" y1="150" x2="210" y2="190" stroke="#828b96" stroke-width="1.4" marker-end="url(#ar)"/>
+                  <line x1="210" y1="240" x2="210" y2="260" stroke="#828b96" stroke-width="1.4" marker-end="url(#ar)"/>
+                  <!-- 反馈 -->
+                  <path d="M130 279 C 40 279, 34 120, 126 112" fill="none" stroke="#9d3a24" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ar2)"/>
+                  <text x="66" y="200" fill="#9d3a24" font-size="11.5" transform="rotate(-90 66 200)">反馈：净值再下降</text>
+                </g>
+              </svg>
+            <p class="caption">回路每转一圈，冲击被放大一次。这就是为什么「宽货币」未必带来「宽信用」。</p>
+          </div>
+        </div>
+
+        <div class="panel" style="grid-template-columns:250px 1fr;margin-top:22px">
+          <div class="controls" style="gap:18px">
+            <div class="ctl">
+              <label><span>企业杠杆率（债务/资产）</span><b id="ffLevVal">60%</b></label>
+              <input type="range" id="ffLev" min="30" max="90" step="1" value="60">
+            </div>
+            <div class="readout" id="ffReadout"></div>
+          </div>
+          <div id="chartFF" class="chart"></div>
+        </div>
+        <p class="src">溢价曲线为机制示意（按凸函数校准），用于展示「杠杆越高、溢价上升越快」的定性特征，不代表任何具体样本的估计值。</p>
+      </div>
+    </div>
+
+    <!-- ---------- 模型六 ---------- -->
+    <div class="model" id="lab6" style="scroll-margin-top:90px"><div class="s-inline" style="padding:12px 18px"><mark>教学模拟 · 非实测数据</mark><a href="chapters/lecture-03.html#vStart">第 3 讲</a><a href="chapters/lecture-06.html#vStart">第 6 讲</a><a href="chapters/lecture-11.html#vStart">第 11 讲</a><a href="replicate.py" download>Python 复现</a></div>
+      <div class="model-head">
+        <span class="model-idx">实验 12</span>
+        <h3>生产率与实际汇率</h3>
+        <span class="model-sub">两部门 · 结构性通胀</span>
+      </div>
+      <div class="model-body"><div class="lesson"><b>工厂效率提高，为什么理发也可能变贵？</b><br>让两部门生产率增速差保持 3 个百分点，改变本地服务的权重。<br><button data-set="bsW" data-num="0.3">情境 A</button><button data-set="bsW" data-num="0.7">情境 B</button><button data-reset>恢复初值</button><span role="status"></span><details><summary>做完对照，展开解析与追问</summary>工厂提高工资后，理发店可能也得加薪才能留住人。若理发效率没变，成本就会上升。在国外相对价格不变等假设下，模型给出 0.9% 与 2.1%。若国外也有同样变化呢？</details></div>
+        <div class="grid g2" style="align-items:start">
+          <div>
+            <p>把经济分为可贸易品部门与不可贸易品部门，前者生产率增长更快。在工资均等化与可贸易品购买力平价下，两部门生产率差会推高不可贸易品相对价格，从而整体价格上升、实际汇率升值。</p>
+            <div class="formula">p<sub>N</sub> − p<sub>T</sub> = a<sub>T</sub> − a<sub>N</sub></div>
+            <p>中国的情形适合用扩展版本：劳动力无限供给压低了工资上涨速度，使巴萨效应弱于典型经济体，但在农民工工资快速上涨的阶段仍然可观测。</p>
+            <p>这一机制同时解释了为什么高增长经济体往往「实际汇率升值 + 结构性通胀」并存——而这与汇率操纵是两件不同的事。</p>
+          </div>
+          <div class="panel" style="grid-template-columns:1fr">
+            <div>
+              <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:6px">
+                <span style="font-family:var(--serif);font-size:44px;font-weight:700;line-height:1" id="bsNum">2.1</span>
+                <span style="font-size:14px;color:var(--ink2)">% 实际汇率升值（首年）</span>
+              </div>
+              <div style="height:10px;background:var(--rule2);margin:12px 0 20px">
+                <div id="bsBar" style="height:10px;background:var(--green);width:42%;transition:width .25s"></div>
+              </div>
+              <div id="chartBS" class="chart sm"></div>
+            </div>
+            <div class="controls" style="gap:16px;margin-top:4px">
+              <div class="ctl">
+                <label><span>两部门生产率增速差 (a<sub>T</sub>−a<sub>N</sub>)</span><b id="bsDiffVal">3.0%</b></label>
+                <input type="range" id="bsDiff" min="0" max="6" step="0.1" value="3">
+              </div>
+              <div class="ctl">
+                <label><span>不可贸易品部门权重</span><b id="bsWVal">0.70</b></label>
+                <input type="range" id="bsW" min="0.3" max="0.9" step="0.01" value="0.7">
+              </div>
+              <div class="readout" id="bsReadout"></div>
+            </div>
+          </div>
+        </div>
+        <p class="src">假设国外相对价格不变的简化演示：升值幅度 ≈ 部门权重 × 生产率增速差。这是机制演示，不是对中国实际汇率升值的估计。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 五、命题 ================= -->
+<section id="props">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">05 / 命题</span><h2>把模型还原成可检验的预测</h2></div>
+    <p class="sec-desc">
+      下面三条不是结论清单，而是「命题—机制—预测」的对应关系。课堂上应当鼓励学生逐条设计反驳检验，而不是记住结论。
+    </p>
+    <div class="grid" style="gap:16px">
+      <div class="prop">
+        <div class="prop-n">Ⅰ</div>
+        <div>
+          <h4>收入分配如何影响居民消费？</h4>
+          <p>居民部门收入占比偏低、劳动报酬份额下降，限制了居民消费能力。竞争解释是收入风险上升带来的预防性储蓄。</p>
+          <div class="prop-test">可检验预测：劳动报酬份额与居民消费率正相关，控制收入水平后仍成立；分配改善后消费率上升。数据：资金流量表、省际面板、面板固定效应与工具变量。</div>
+        </div>
+      </div>
+      <div class="prop">
+        <div class="prop-n">Ⅱ</div>
+        <div>
+          <h4>需求低迷时，新增投资能否带动就业？</h4>
+          <p>分别检验短期就业效应与长期项目收益。若政府在就业下滑时追加投资，简单相关会受到怎样的影响？</p>
+          <div class="prop-test">可检验预测：投资增速与产能利用率、就业的相关性在需求不足期更强；投资下滑先于就业恶化。数据：固定资产投资、产能利用率调查、VAR 脉冲响应。</div>
+        </div>
+      </div>
+      <div class="prop">
+        <div class="prop-n">Ⅲ</div>
+        <div>
+          <h4>高储蓄与局部偿债困难能否并存？</h4>
+          <p>总量储蓄能否转化为特定企业的融资，取决于信用风险和资金配置。</p>
+          <div class="prop-test">可检验预测：即使国债收益率下降，现金流弱的高杠杆企业仍可能面临更高的信用利差。比较同行业、同期限企业债，并检查担保差异。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 六、文献 ================= -->
+<section id="exit" style="scroll-margin-top:85px"><div class="wrap"><div class="sec-head"><span class="sec-num">随堂作业</span><h2>解释假设情景中 65 个百分点的差距</h2></div>
+<div class="lesson">一位同学说，房价涨幅差异全由土地供给决定。用四句话回应他。同桌负责找出你最难守住的一条假设。
+<textarea rows="5" aria-label="四句话研究设计" placeholder="我观察到……&#10;另一种解释是……&#10;如果我的解释成立，我预计……&#10;如果发现……我会改判。"></textarea><div class="s-inline"><button class="s-btn" id="saveCase">保存至研究档案</button><a href="notes.html?n=12">查看第 12 讲档案 →</a><span id="msg6" role="status"></span></div>
+<small>仅在当前页面练习，刷新后清空。</small>
+<details><summary>互评标准 · 每项 1 分</summary>区分全国货币量和地方信贷、提出另一种机制、给出可比较的分组和结果变量、明确什么结果会削弱自己的解释。<br>
+<b>示例</b>　涨幅差距只能描述城市分化。人口流入也可能推高房价。若供给约束放大共同需求冲击，在人口趋势与信贷变化相近的城市中，供给受限组应出现更大的价格涨幅和更小的新房供应增幅。若多次冲击中两组量价反应都很接近，且估计足够精确，我会下调对该机制的信心。</details>
+<a href="#intro">回到开场，重新投票</a></div></div></section><section id="refs">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">06 / 文献</span><h2>必读与争论</h2></div>
+    <div class="grid g2">
+      <div class="card">
+        <h4>必读</h4>
+        <p style="line-height:2">
+          徐高：《宏观经济学二十五讲：中国视角》，中国人民大学出版社，2019。<br>
+          徐高：《斜率之谜：对中国短期总供给/总需求曲线的估计》，《世界经济》2008 年第 1 期，47—56。<br>
+          Blanchard, O. &amp; D. Quah (1989), “The Dynamic Effects of Aggregate Demand and Supply Disturbances”, <i>AER</i>.
+        </p>
+      </div>
+      <div class="card">
+        <h4>争论与延伸</h4>
+        <p style="line-height:2">
+          高士成（2010），《世界经济》第 9 期：引入贸易依存度，认为不存在「斜率之谜」。<br>
+          吕光明（2009），《统计研究》第 7 期：季度数据分解供求冲击贡献。<br>
+          薛鹤翔（2010），《经济学（季刊）》：工资刚性比价格刚性更能解释中国产出持续性。<br>
+          时变参数 VAR 的再检验：认为结构参数不稳定，「谜」随之消失。
+        </p>
+        <p style="margin-top:14px;font-size:13px;color:var(--ink2)">
+          <b>数据与方法手册</b>：统计局年鉴与季度库；人民银行社融存量表与货币政策执行报告；外汇局国际投资头寸表；BIS 信贷缺口与债务库；NIFD 杠杆率报告。方法层面常备 Hamilton 的时间序列教材与 Canova 的《应用宏观计量方法》。
+        </p>
+      </div>
+    </div>
+    <div class="quote">
+      离开教室前，写下今天最可能让你改变观点的一条证据。
+    </div>
+    <div class="footer">
+      本页为教学用途的交互式讲义。中国案例与文献沿用原讲义，未逐项复核；合成序列不代表官方统计。
+      图表为示意重绘，用于呈现机制与敏感性，不作为实证结论引用。
+    </div>
+  </div>
+</section>
+
+<script>
+/* ============================================================
+   工具函数
+   ============================================================ */
+const $ = (id) => document.getElementById(id);
+
+function mulberry32(a){
+  return function(){
+    a |= 0; a = a + 0x6D2B79F5 | 0;
+    let t = Math.imul(a ^ a >>> 15, 1 | a);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+/* 图表库兜底：CDN 不可达时页面文字与交互仍可用，图表区给出提示 */
+if (typeof echarts === 'undefined') {
+  window.echarts = {
+    init: () => ({ setOption(){}, resize(){}, getOption(){ return {}; } }),
+    getInstanceByDom: () => null
+  };
+  window.__noEcharts = true;
+}
+const FONT = '"Noto Sans SC","PingFang SC",sans-serif';
+const AXIS = {
+  axisLine:{lineStyle:{color:'#ddd7ca'}},
+  axisTick:{show:false},
+  axisLabel:{color:'#828b96',fontSize:11,fontFamily:FONT},
+  splitLine:{lineStyle:{color:'#efece2'}}
+};
+
+/* ============================================================
+   数据字典
+   ============================================================ */
+const DICT = [
+ {
+  "name": "GDP不变价指数",
+  "freq": "季/年",
+  "src": "国家统计局",
+  "trap": "区分现价金额与不变价增速、当季与累计、初步核算与修订值",
+  "use": "增长核算的被解释变量"
+ },
+ {
+  "name": "GDP支出法三大需求",
+  "freq": "年",
+  "src": "国家统计局（支出法GDP表）",
+  "trap": "支出法为年度数据且经过多次修订；\"资本形成总额\"不等于固定资产投资",
+  "use": "判断消费不足与结构失衡"
+ },
+ {
+  "name": "居民消费支出",
+  "freq": "季/年",
+  "src": "统计局（资金流量表/支出法）",
+  "trap": "居民消费与社会消费品零售总额是不同概念，后者含企业购买、不含服务",
+  "use": "计算居民消费/GDP比重"
+ },
+ {
+  "name": "居民可支配收入",
+  "freq": "季/年",
+  "src": "统计局住户调查",
+  "trap": "2013年起城乡一体化住户调查存在口径断点；人均与总量需乘以人口",
+  "use": "解释消费不足的收入端"
+ },
+ {
+  "name": "劳动报酬份额",
+  "freq": "年",
+  "src": "统计局资金流量表",
+  "trap": "资金流量表发布滞后约2年且会修订",
+  "use": "收入分配结构分析"
+ },
+ {
+  "name": "国民储蓄率",
+  "freq": "年",
+  "src": "统计局/IMF",
+  "trap": "分子分母口径须一致；中国常用\"总储蓄/GDP\"约43%",
+  "use": "储蓄过剩与债务判断的基础"
+ },
+ {
+  "name": "全社会固定资产投资",
+  "freq": "月/年",
+  "src": "统计局",
+  "trap": "区分投资额和可比口径增速；2011年统计起点由50万元提高到500万元；不含农户",
+  "use": "投资需求的高频跟踪"
+ },
+ {
+  "name": "基建投资",
+  "freq": "月",
+  "src": "统计局/Wind",
+  "trap": "是否含电力口径不同（\"基建三行业\"vs\"含电力\"）；2020年后基数扰动大",
+  "use": "逆周期政策力度观察"
+ },
+ {
+  "name": "房地产开发投资",
+  "freq": "月",
+  "src": "统计局",
+  "trap": "与固定资产投资中的\"房地产\"口径一致但与企业资金来源不同",
+  "use": "地产周期判断"
+ },
+ {
+  "name": "商品房销售面积/额",
+  "freq": "月",
+  "src": "统计局",
+  "trap": "面积与金额增速常背离（价格因素）；含期房",
+  "use": "地产需求与房价压力"
+ },
+ {
+  "name": "70城房价指数",
+  "freq": "月",
+  "src": "统计局",
+  "trap": "2016年后为\"环比+同比\"公布，定基指数需自建；一二三线划分固定",
+  "use": "房价与货币关系检验"
+ },
+ {
+  "name": "土地成交价款",
+  "freq": "月",
+  "src": "财政部/中指院",
+  "trap": "与土地出让收入口径不同（签约vs入库）",
+  "use": "土地财政与地方财力"
+ },
+ {
+  "name": "社会融资规模存量",
+  "freq": "月",
+  "src": "中国人民银行",
+  "trap": "2018年7月起纳入地方政府专项债、2019年12月起纳入国债与地方一般债及交易所ABS，跨年比较须调整",
+  "use": "广义货币派生与实体流动性"
+ },
+ {
+  "name": "M2",
+  "freq": "月",
+  "src": "中国人民银行",
+  "trap": "2018年后与社融的缺口含义变化；M2不含理财",
+  "use": "货币条件与\"宽货币紧信用\"判断"
+ },
+ {
+  "name": "基础货币",
+  "freq": "月",
+  "src": "中国人民银行",
+  "trap": "与银行间流动性高度相关但不等于实体流动性",
+  "use": "货币政策传导第一环节"
+ },
+ {
+  "name": "各项贷款余额",
+  "freq": "月",
+  "src": "中国人民银行",
+  "trap": "含票据冲量；需看中长期贷款占比",
+  "use": "信用投放结构"
+ },
+ {
+  "name": "贷款加权平均利率",
+  "freq": "季",
+  "src": "中国人民银行货币政策执行报告",
+  "trap": "2019年LPR改革后口径变化",
+  "use": "融资成本与政策利率传导"
+ },
+ {
+  "name": "DR007",
+  "freq": "日/月",
+  "src": "中国外汇交易中心",
+  "trap": "与政策利率（7天逆回购）比较才有意义",
+  "use": "银行间流动性松紧"
+ },
+ {
+  "name": "10年期国债收益率",
+  "freq": "日",
+  "src": "中债登",
+  "trap": "与债券价格反向；期限溢价需分解",
+  "use": "储蓄—债务供需的价格证据"
+ },
+ {
+  "name": "一般公共预算收支",
+  "freq": "月",
+  "src": "财政部",
+  "trap": "四本账须合并看；土地出让属政府性基金",
+  "use": "财政政策力度（凯恩斯vs李嘉图）"
+ },
+ {
+  "name": "地方政府专项债",
+  "freq": "月",
+  "src": "财政部/Wind",
+  "trap": "计入社融，落地到投资有时滞",
+  "use": "基建资金来源"
+ },
+ {
+  "name": "城镇调查失业率",
+  "freq": "月",
+  "src": "统计局",
+  "trap": "2018年正式发布；与登记失业率不可混用",
+  "use": "稳就业与稳增长的关系"
+ },
+ {
+  "name": "16—24岁青年失业率",
+  "freq": "月",
+  "src": "统计局",
+  "trap": "2023年6月起暂停发布，2024年1月起改为\"不含在校生\"新口径，存在断点",
+  "use": "青年就业与经济增速的相关性"
+ },
+ {
+  "name": "CPI",
+  "freq": "月",
+  "src": "统计局",
+  "trap": "食品能源波动大；核心CPI更适合作政策指标",
+  "use": "通胀与 Phillips 曲线估计"
+ },
+ {
+  "name": "PPI",
+  "freq": "月",
+  "src": "统计局",
+  "trap": "与工业品价格、企业利润高度同步",
+  "use": "工业通缩与企业盈利"
+ },
+ {
+  "name": "GDP平减指数",
+  "freq": "季/年",
+  "src": "统计局",
+  "trap": "覆盖投资品，通常比CPI更接近\"总体通胀\"",
+  "use": "实际利率与总需求分析"
+ },
+ {
+  "name": "货物和服务净出口",
+  "freq": "季/年",
+  "src": "统计局/海关",
+  "trap": "海关口径与国民经济核算口径不同（前者含加工贸易重复计算）",
+  "use": "外循环贡献度"
+ },
+ {
+  "name": "外汇储备",
+  "freq": "月",
+  "src": "国家外汇管理局",
+  "trap": "含估值效应（汇率、资产价格），变动不等于干预",
+  "use": "汇率与资本流动"
+ },
+ {
+  "name": "人民币实际有效汇率",
+  "freq": "月",
+  "src": "BIS/IMF",
+  "trap": "实际汇率升值可由巴拉萨—萨缪尔森效应驱动",
+  "use": "结构性通胀与汇率检验"
+ },
+ {
+  "name": "非金融部门债务/GDP",
+  "freq": "季",
+  "src": "BIS/NIFD",
+  "trap": "两套口径不同（BIS含境外债、NIFD分部门），不可混用",
+  "use": "债务与储蓄的供需平衡判断"
+ },
+ {
+  "name": "宏观杠杆率",
+  "freq": "季",
+  "src": "国家金融与发展实验室(NIFD)",
+  "trap": "居民/企业/政府分部门；地方融资平台归类存在争议",
+  "use": "去杠杆政策评估"
+ }
+];
+
+function renderDict(){
+  const q = ($('dictSearch').value || '').trim().toLowerCase();
+  const f = (document.querySelector('.tbl-bar .chip.on') || {}).dataset?.f || 'all';
+  const rows = DICT.filter(d => {
+    const txt = (d.name + d.src + d.trap + d.use + d.freq).toLowerCase();
+    const okQ = !q || txt.includes(q);
+    const okF = f === 'all' || d.freq.includes(f);
+    return okQ && okF;
+  });
+  $('dictCount').textContent=rows.length; $('dictBody').innerHTML = rows.map(d => `
+    <tr>
+      <td class="name"><span>${d.name}</span></td>
+      <td><span>${d.freq}</span></td>
+      <td><span>${d.src}</span></td>
+      <td><span>${d.trap}</span></td>
+      <td><span>${d.use}</span></td>
+    </tr>`).join('') || `<tr><td colspan="5" style="text-align:center;color:#828b96;padding:30px"><span>没有匹配的指标</span></td></tr>`;
+}
+$('dictSearch').addEventListener('input', renderDict);
+document.querySelectorAll('.tbl-bar .chip').forEach(c => c.addEventListener('click', () => {
+  document.querySelectorAll('.tbl-bar .chip').forEach(x => x.classList.remove('on'));
+  c.classList.add('on');
+  renderDict();
+}));
+$('dictCount').textContent = DICT.length;
+renderDict();
+
+/* ============================================================
+   六组数据（左侧按钮 + 右侧详情）
+   ============================================================ */
+const DATA_GROUPS = [
+  {k:'产出与结构', sub:'定位「消费不足」这一起点问题',
+   items:['GDP 支出法三大需求占比','居民消费 / GDP','劳动报酬份额','居民部门收入占比'],
+   trap:'支出法年度金额经多次修订，不能与季度生产法数据直接拼接；居民消费与「社会消费品零售总额」是两个概念——后者含企业购买、不含服务。'},
+  {k:'储蓄与失衡', sub:'内需不足如何转化为外循环依赖',
+   items:['国民储蓄率（总储蓄 / GDP）','储蓄—投资缺口','经常账户顺差'],
+   trap:'分子分母口径必须一致。中国常用「总储蓄 / GDP」约 43%，若换成居民储蓄率则会低得多，两者常被混用。'},
+  {k:'货币与信用', sub:'区分央行投放与广义货币派生两个环节',
+   items:['基础货币','M2','社会融资规模存量','贷款余额','DR007','贷款加权平均利率'],
+   trap:'社融在 2018.07 与 2019.12 两次扩容，跨年比较须做口径调整。央行能压低银行间利率，但若银行风险偏好下降，实体融资成本不会同步下降。'},
+  {k:'地产与土地', sub:'土地供给垄断解释房价的长期趋势',
+   items:['土地成交价款','商品房销售面积与金额','房地产开发投资','70 城房价指数'],
+   trap:'地区差异可能来自土地供给、信贷传导、人口和预期。仅凭涨幅差异不能排除货币作用，也不能识别土地供给的因果效应。'},
+  {k:'债务与杠杆', sub:'判断供需平衡，而非只看规模',
+   items:['非金融部门债务 / GDP','分部门杠杆率','10 年期国债收益率','海外净资产'],
+   trap:'BIS、NIFD、社融三套口径不可互换；地方融资平台的部门归属存在争议。全篇只用一套，并在脚注交代。'},
+  {k:'就业与物价', sub:'稳就业须稳增长；结构性通胀需两部门模型',
+   items:['城镇调查失业率','16—24 岁青年失业率','CPI / 核心 CPI','PPI','GDP 平减指数'],
+   trap:'青年失业率 2023.06 起暂停发布，2024.01 起改为「不含在校生」口径，不可跨断点比较。看同比会误导，须看绝对水平指数判断环比方向。'}
+];
+let dataIdx = 0;
+function renderDataBtns(){
+  $('dataBtns').innerHTML = DATA_GROUPS.map((g,i) =>
+    `<button class="chip ${i===dataIdx?'on':''}" data-i="${i}" style="text-align:left">${g.k}</button>`).join('');
+  $('dataBtns').querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => {
+    dataIdx = +b.dataset.i; renderDataBtns(); renderDataDetail();
+  }));
+}
+function renderDataDetail(){
+  const g = DATA_GROUPS[dataIdx];
+  $('dataDetail').innerHTML = `
+    <div style="display:flex;align-items:baseline;gap:12px;margin-bottom:8px">
+      <h3 style="margin:0">${g.k}</h3>
+      <span style="font-size:12.5px;color:#828b96">${g.sub}</span>
+    </div>
+    <div style="margin:14px 0 18px">${g.items.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
+    <div style="border-left:2px solid #9d3a24;padding:10px 0 10px 16px;background:#fdf8f5">
+      <div style="font-size:11.5px;letter-spacing:.14em;color:#9d3a24;font-weight:600;margin-bottom:6px">最容易被误用的一处</div>
+      <div style="font-size:13.5px;color:#4d5866;line-height:1.85">${g.trap}</div>
+    </div>`;
+}
+renderDataBtns(); renderDataDetail();
+
+/* ============================================================
+   图 1：M2 与房价分化
+   ============================================================ */
+(function(){
+  const chart = echarts.init($('chartM2'));
+  chart.setOption({
+    grid:{left:46,right:18,top:24,bottom:26},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:v=>v+'%'},
+    xAxis:{type:'category',data:['M2 累计','一线新房','二线新房','三线新房'],...AXIS,splitLine:{show:false}},
+    yAxis:{type:'value',...AXIS},
+    series:[{
+      type:'bar',barWidth:'46%',
+      data:[
+        {value:106,itemStyle:{color:'#b8b0a0'}},
+        {value:69,itemStyle:{color:'#9d3a24'}},
+        {value:21,itemStyle:{color:'#c58a72'}},
+        {value:4,itemStyle:{color:'#ddc3b6'}}
+      ],
+      label:{show:true,position:'top',formatter:'{c}%',color:'#4d5866',fontSize:11.5,fontFamily:FONT}
+    }]
+  });
+  window.addEventListener('resize',()=>chart.resize());
+})();
+
+/* ============================================================
+   图 2：增长核算
+   ============================================================ */
+const GA = (function(){
+  const rnd = mulberry32(20261214);
+  const years=[]; for(let y=1980;y<=2019;y++) years.push(y);
+  const n = years.length;
+  const gY = years.map(y=>{
+    let base = y<1990?9.4 : y<2000?9.9 : y<2008?10.6 : (y<2012?9.4 : y<2016?7.4 : 6.6);
+    return base/100 + (rnd()-0.5)*0.018;
+  });
+  const Y=[100];
+  for(let i=1;i<n;i++) Y.push(Y[i-1]*(1+gY[i]));
+  const inv = Y.map((v,i)=> v*(0.30+0.0055*i));
+  const gL = years.map((y,i)=> (1.15-0.018*i)/100 + (rnd()-0.5)*0.004);
+  const gH = years.map((y,i)=> (1.40-0.010*i)/100);
+  return {years, Y, inv, gL, gH, n};
+})();
+
+function runGA(alpha, delta){
+  const {Y, inv, gL, gH, n, years} = GA;
+  const gInv = 0.09;
+  const K = new Array(n); K[0] = inv[0]/(gInv+delta);
+  for(let i=1;i<n;i++) K[i] = (1-delta)*K[i-1] + inv[i];
+  const gY=[NaN], gK=[NaN];
+  for(let i=1;i<n;i++){ gY.push(Math.log(Y[i]/Y[i-1])); gK.push(Math.log(K[i]/K[i-1])); }
+  const contribK=[], contribL=[], tfp=[];
+  for(let i=0;i<n;i++){
+    if(i===0){contribK.push(NaN);contribL.push(NaN);tfp.push(NaN);continue;}
+    const ck = alpha*gK[i];
+    const cl = (1-alpha)*(gL[i]+gH[i]);
+    contribK.push(ck); contribL.push(cl); tfp.push(gY[i]-ck-cl);
+  }
+  const periods = [[1980,1999],[2000,2007],[2008,2019]];
+  const avg = (arr,lo,hi)=>{
+    let s=0,c=0;
+    for(let i=0;i<n;i++){ if(years[i]>=lo&&years[i]<=hi&&!isNaN(arr[i])){s+=arr[i];c++;} }
+    return c? s/c*100 : 0;
+  };
+  return periods.map(([lo,hi])=>({
+    label: lo+'-'+String(hi).slice(2),
+    k: avg(contribK,lo,hi),
+    l: avg(contribL,lo,hi),
+    t: avg(tfp,lo,hi),
+    y: avg(gY,lo,hi)
+  }));
+}
+
+(function(){
+  const chart = echarts.init($('chartGA'));
+  function update(){
+    const a = +$('gaAlpha').value, d = +$('gaDelta').value;
+    $('gaAlphaVal').textContent = a.toFixed(2);
+    $('gaDeltaVal').textContent = (d*100).toFixed(1)+'%';
+    const res = runGA(a,d);
+    const last = res[2];
+    chart.setOption({
+      grid:{left:40,right:14,top:34,bottom:24},
+      legend:{top:0,itemWidth:9,itemHeight:9,textStyle:{color:'#4d5866',fontSize:11,fontFamily:FONT}},
+      tooltip:{trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:v=>v.toFixed(2)+' pp'},
+      xAxis:{type:'category',data:res.map(r=>r.label),...AXIS,splitLine:{show:false}},
+      yAxis:{type:'value',name:'百分点/年',nameLocation:'end',nameGap:12,
+             nameTextStyle:{color:'#828b96',fontSize:10,align:'left'},...AXIS},
+      series:[
+        {name:'资本',type:'bar',stack:'c',data:res.map(r=>+r.k.toFixed(2)),
+         itemStyle:{color:'#2f5d58'},barWidth:'44%'},
+        {name:'劳动',type:'bar',stack:'c',data:res.map(r=>+r.l.toFixed(2)),
+         itemStyle:{color:'#a8802f'}},
+        {name:'TFP（余值）',type:'bar',stack:'c',data:res.map(r=>+r.t.toFixed(2)),
+         itemStyle:{color:'#9d3a24'}},
+        {name:'实际增速',type:'line',data:res.map(r=>+r.y.toFixed(2)),
+         symbol:'circle',symbolSize:6,lineStyle:{color:'#39546e',width:1.6},itemStyle:{color:'#39546e'}}
+      ],
+      animationDuration:280
+    });
+    const a2 = a > 0.60 ? a - 0.10 : a + 0.10;
+    const dTFP = runGA(a2, d)[2].t - last.t;
+    $('gaReadout').innerHTML =
+      `2008—2019 年均贡献：资本 <b>${last.k.toFixed(2)}</b>、劳动 <b>${last.l.toFixed(2)}</b>、TFP <b>${last.t.toFixed(2)}</b> pp<br>
+       TFP 贡献率约 <b>${(last.t/last.y*100).toFixed(0)}%</b>。α 从 ${a.toFixed(2)} 调至 ${a2.toFixed(2)}，TFP 贡献变化 <b>${dTFP.toFixed(2)}</b> pp——这就是为什么敏感性表不可省。`;
+  }
+  ['gaAlpha','gaDelta'].forEach(id=>$(id).addEventListener('input',update));
+  update();
+  window.addEventListener('resize',()=>chart.resize());
+})();
+
+/* ============================================================
+   图 3：SVAR 散点
+   ============================================================ */
+const SVAR_SHOCKS = (function(){
+  const rnd = mulberry32(20080101);
+  const n = 220, es=[], ed=[];
+  for(let i=0;i<n;i++){
+    // Box-Muller
+    const u1 = Math.max(rnd(),1e-9), u2 = rnd();
+    const z1 = Math.sqrt(-2*Math.log(u1))*Math.cos(2*Math.PI*u2);
+    const z2 = Math.sqrt(-2*Math.log(u1))*Math.sin(2*Math.PI*u2);
+    es.push(z1*0.9); ed.push(z2*0.9);
+  }
+  return {es,ed};
+})();
+
+(function(){
+  const chart = echarts.init($('chartSVAR'));
+  function update(){
+    const as = +$('svarAs').value, ad = +$('svarAd').value;
+    $('svarAsVal').textContent = (as>=0?'+':'−') + Math.abs(as).toFixed(2);
+    $('svarAdVal').textContent = (ad>=0?'+':'−') + Math.abs(ad).toFixed(2);
+
+    const sup=[], dem=[];
+    SVAR_SHOCKS.es.forEach((e,i)=>{
+      sup.push([+(e*1.0).toFixed(2), +(as*e*1.0).toFixed(2)]);
+      const d = SVAR_SHOCKS.ed[i];
+      dem.push([+(d*0.8).toFixed(2), +(ad*d*0.8).toFixed(2)]);
+    });
+
+    chart.setOption({
+      grid:{left:44,right:16,top:26,bottom:38},
+      legend:{bottom:0,itemWidth:9,itemHeight:9,textStyle:{color:'#4d5866',fontSize:11,fontFamily:FONT}},
+      tooltip:{trigger:'item'},
+      xAxis:{type:'value',name:'产出增速 Δy',nameLocation:'middle',nameGap:26,
+             min:-3.4,max:3.4,nameTextStyle:{color:'#828b96',fontSize:10.5},...AXIS},
+      yAxis:{type:'value',name:'通胀 Δp',nameLocation:'end',nameGap:10,
+             min:-3.4,max:3.4,nameTextStyle:{color:'#828b96',fontSize:10.5,align:'left'},...AXIS},
+      series:[
+        {name:'需求移动 · 沿 AS',type:'scatter',data:sup,symbolSize:4.5,
+         itemStyle:{color:'rgba(47,93,88,.62)'}},
+        {name:'供给移动 · 沿 AD',type:'scatter',data:dem,symbolSize:4.5,
+         itemStyle:{color:'rgba(157,58,36,.52)'}},
+        {name:'AS 曲线',type:'line',data:[[-3.2,-3.2*as],[3.2,3.2*as]],showSymbol:false,
+         lineStyle:{color:'#2f5d58',width:1.4,type:'dashed'},tooltip:{show:false}},
+        {name:'AD 曲线',type:'line',data:[[-3.2,-3.2*ad],[3.2,3.2*ad]],showSymbol:false,
+         lineStyle:{color:'#9d3a24',width:1.4,type:'dashed'},tooltip:{show:false}}
+      ],
+      animationDuration:260
+    });
+
+    const textbook = (as>0 && ad<0);
+    $('svarReadout').textContent=(textbook?'常规形态，供给向上、需求向下。':as<0&&ad>0?'双向反转，符合文中“斜率之谜”的符号组合。':as===0||ad===0?'至少一条曲线水平。':'两条曲线同向倾斜。')+' 斜率由你设定，图形不能验证识别假设。';
+  }
+  ['svarAs','svarAd'].forEach(id=>$(id).addEventListener('input',update));
+  update();
+  window.addEventListener('resize',()=>chart.resize());
+})();
+
+/* ============================================================
+   图 4：拉姆齐消费路径
+   ============================================================ */
+(function(){
+  const chart = echarts.init($('chartRamsey'));
+  function update(){
+    const sigma=+$('rSigma').value, r=+$('rRate').value, rho=+$('rRho').value;
+    $('rSigmaVal').textContent = sigma.toFixed(1);
+    $('rRateVal').textContent = (r*100).toFixed(1)+'%';
+    $('rRhoVal').textContent = (rho*100).toFixed(1)+'%';
+    const g = (r-rho)/sigma;
+    const years=[], path=[];
+    let c=100;
+    for(let t=0;t<=40;t++){ years.push(1980+t); path.push(+c.toFixed(2)); c*= (1+g); }
+    chart.setOption({
+      grid:{left:52,right:16,top:38,bottom:30},
+      tooltip:{trigger:'axis',valueFormatter:v=>v},
+      xAxis:{type:'category',data:years,...AXIS,splitLine:{show:false},
+             axisLabel:{color:'#828b96',fontSize:10,fontFamily:FONT,interval:9}},
+      yAxis:{type:'value',scale:true,name:'消费（期初=100）',nameLocation:'end',nameGap:12,
+             nameTextStyle:{color:'#828b96',fontSize:10,align:'left'},...AXIS},
+      series:[{
+        type:'line',data:path,smooth:false,showSymbol:false,
+        lineStyle:{color: g>=0?'#2f5d58':'#9d3a24',width:2},
+        areaStyle:{color: g>=0?'rgba(47,93,88,.08)':'rgba(157,58,36,.07)'}
+      }],
+      animationDuration:260
+    });
+    const gpc=(g*100).toFixed(2);
+    $('rReadout').textContent='消费年增速约为 '+gpc+'%，消费水平'+(g===0?'不变':g>0?'逐期上升':'逐期下降')+'。这里只模拟给定利率下的路径，无法单凭它判断消费占 GDP 的比重。';
+  }
+  ['rSigma','rRate','rRho'].forEach(id=>$(id).addEventListener('input',update));
+  update();
+  window.addEventListener('resize',()=>chart.resize());
+})();
+
+/* ============================================================
+   图 5：HP 滤波与产出缺口
+   ============================================================ */
+const OG_DATA = (function(){
+  const n=40, lnY=[];
+  for(let i=0;i<n;i++){
+    const trend = 8.0 + 0.075*i;
+    const cyc = 0.055*Math.sin(i/2.7) + 0.022*Math.sin(i/1.35+1.1);
+    lnY.push(trend + cyc);
+  }
+  return lnY;
+})();
+
+function solve(A, b){
+  const n=b.length;
+  const M = A.map((row,i)=>[...row, b[i]]);
+  for(let c=0;c<n;c++){
+    let p=c;
+    for(let r=c+1;r<n;r++) if(Math.abs(M[r][c])>Math.abs(M[p][c])) p=r;
+    [M[c],M[p]]=[M[p],M[c]];
+    const pv = M[c][c];
+    for(let r=c+1;r<n;r++){
+      const f = M[r][c]/pv;
+      if(!f) continue;
+      for(let k=c;k<=n;k++) M[r][k] -= f*M[c][k];
+    }
+  }
+  const x=new Array(n).fill(0);
+  for(let r=n-1;r>=0;r--){
+    let s=M[r][n];
+    for(let k=r+1;k<n;k++) s -= M[r][k]*x[k];
+    x[r]=s/M[r][r];
+  }
+  return x;
+}
+
+function hpFilter(y, lambda){
+  const n=y.length;
+  const A = Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=> i===j?1:0));
+  const D = [];
+  for(let r=0;r<n-2;r++){ const row=new Array(n).fill(0); row[r]=1;row[r+1]=-2;row[r+2]=1; D.push(row); }
+  D.forEach(row=>{
+    const nz=[];
+    row.forEach((v,i)=>{ if(v) nz.push([i,v]); });
+    nz.forEach(([a,va])=> nz.forEach(([c,vc])=> { A[a][c] += lambda*va*vc; }));
+  });
+  return solve(A, y);
+}
+
+(function(){
+  const chart = echarts.init($('chartGap'));
+  const y = OG_DATA;
+  const years = y.map((_,i)=>1980+i);
+  const refTrend = hpFilter(y, 100);
+  const refGap = y.map((v,i)=>(v-refTrend[i])*100);
+
+  function update(){
+    const t = +$('gapLam').value/100;      // 0..1
+    const lambda = t<=.29?6.25*Math.pow(10,(t-.29)/.29):t<=.65?6.25*Math.pow(16,(t-.29)/.36):100*Math.pow(16,(t-.65)/.35); // 0.63 .. 1585
+    const show = lambda < 10 ? lambda.toFixed(2) : lambda.toFixed(0);
+    $('gapLamVal').textContent = show;
+    const trend = hpFilter(y, lambda);
+    const gap = y.map((v,i)=>(v-trend[i])*100);
+    const sd = Math.sqrt(gap.reduce((s,v)=>s+v*v,0)/gap.length);
+
+    chart.setOption({
+      grid:{left:44,right:16,top:28,bottom:30},
+      legend:{top:0,itemWidth:11,itemHeight:2,textStyle:{color:'#4d5866',fontSize:11,fontFamily:FONT}},
+      tooltip:{trigger:'axis',valueFormatter:v=>v.toFixed(2)+'%'},
+      xAxis:{type:'category',data:years,...AXIS,splitLine:{show:false},
+             axisLabel:{color:'#828b96',fontSize:10,fontFamily:FONT,interval:6}},
+      yAxis:{type:'value',name:'产出缺口 %',nameLocation:'end',nameGap:12,
+             nameTextStyle:{color:'#828b96',fontSize:10,align:'left'},...AXIS},
+      series:[
+        {name:'λ = 100（参照）',type:'line',data:refGap.map(v=>+v.toFixed(2)),
+         showSymbol:false,lineStyle:{color:'#c9c2b2',width:1.4,type:'dashed'}},
+        {name:'当前 λ',type:'line',data:gap.map(v=>+v.toFixed(2)),
+         showSymbol:false,lineStyle:{color:'#9d3a24',width:2},
+         areaStyle:{color:'rgba(157,58,36,.07)'},
+         markLine:{silent:true,symbol:'none',data:[{yAxis:0}],
+                   lineStyle:{color:'#b8b0a0',width:1,type:'solid'},label:{show:false}}}
+      ],
+      animationDuration:240
+    });
+
+    const maxAbs = Math.max(...gap.map(Math.abs));
+    $('gapReadout').innerHTML =
+      `当前缺口的离散度（标准差）<b>${sd.toFixed(2)}</b> pp，最大绝对偏离 <b>${maxAbs.toFixed(2)}</b> pp。<br>
+       与 λ=100 相比，有 ${gap.filter((v,i)=>v*refGap[i]<0).length} 个年份缺口变号。统计趋势未必等于理论上的潜在产出。`;
+  }
+  $('gapLam').addEventListener('input', update);
+  update();
+  window.addEventListener('resize',()=>chart.resize());
+})();
+
+/* ============================================================
+   图 5b：杠杆率与外部融资溢价
+   ============================================================ */
+(function(){
+  const chart = echarts.init($('chartFF'));
+  const base = 45;                       // 基准溢价（bp，低杠杆情形）
+  const curve = (lev) => base * Math.pow(lev/30, 1.8);
+
+  function update(){
+    const lev = +$('ffLev').value;
+    $('ffLevVal').textContent = lev + '%';
+    const xs=[], ys=[];
+    for(let l=30;l<=90;l+=1){ xs.push(l); ys.push(+curve(l).toFixed(0)); }
+    const cur = curve(lev);
+
+    chart.setOption({
+      grid:{left:50,right:18,top:30,bottom:44},
+      tooltip:{trigger:'axis',valueFormatter:v=>v+' bp'},
+      xAxis:{type:'category',data:xs,...AXIS,splitLine:{show:false},
+             name:'杠杆率 %',nameLocation:'middle',nameGap:26,
+             nameTextStyle:{color:'#828b96',fontSize:10},
+             axisLabel:{color:'#828b96',fontSize:10,fontFamily:FONT,interval:9}},
+      yAxis:{type:'value',name:'外部融资溢价 bp',nameLocation:'end',nameGap:10,
+             nameTextStyle:{color:'#828b96',fontSize:10,align:'left'},...AXIS},
+      series:[{
+        type:'line',data:ys,showSymbol:false,smooth:true,
+        lineStyle:{color:'#9d3a24',width:2},
+        areaStyle:{color:'rgba(157,58,36,.06)'},
+        markPoint:{
+          symbolSize:9,
+          itemStyle:{color:'#1f2933'},
+          label:{show:true,position:'top',formatter:'当前 '+cur.toFixed(0)+'bp',
+                 color:'#1f2933',fontSize:10.5,fontFamily:FONT},
+          data:[{coord:[lev-30, +cur.toFixed(0)]}]
+        },
+        markLine:{silent:true,symbol:'none',
+          data:[{yAxis:base}],
+          lineStyle:{color:'#c9c2b2',type:'dashed',width:1},
+          label:{show:true,position:'insideEndTop',formatter:'低杠杆基准',
+                 color:'#828b96',fontSize:10,fontFamily:FONT}}
+      }],
+      animationDuration:240
+    });
+
+    const rise = cur - base;
+    $('ffReadout').innerHTML =
+      `当前溢价约 <b>${cur.toFixed(0)}</b> bp，比低杠杆基准高 <b>${rise.toFixed(0)}</b> bp。<br>
+       曲线是凸的：杠杆越高，同样一单位加杠杆带来的溢价上升越多。这个凸性就是金融加速器的微观基础——
+       净值下滑会让融资成本以递增的速度恶化，而不是线性地恶化。`;
+  }
+  $('ffLev').addEventListener('input', update);
+  update();
+  window.addEventListener('resize',()=>chart.resize());
+})();
+
+/* ============================================================
+   图 6：巴拉萨—萨缪尔森
+   ============================================================ */
+(function(){
+  const chart = echarts.init($('chartBS'));
+  function update(){
+    const diff=+$('bsDiff').value, w=+$('bsW').value;
+    $('bsDiffVal').textContent = diff.toFixed(1)+'%';
+    $('bsWVal').textContent = w.toFixed(2);
+    const app = w*diff;                     // 简化：权重 × 生产率差
+    $('bsNum').textContent = app.toFixed(1);
+    $('bsBar').style.width = Math.min(100, app/5.4*100).toFixed(1)+'%';
+
+    // 分部门价格路径
+    const years=[], pT=[], pN=[], pAll=[];
+    for(let t=0;t<=20;t++){
+      years.push(2000+t);
+      const rel = 100*Math.pow(1 + diff/100, t);   // 不可贸易品按生产率差累积
+      pT.push(100);                               // 可贸易品价格由世界市场给定
+      pN.push(+rel.toFixed(1));
+      pAll.push(+((1-w)*100 + w*rel).toFixed(1));
+    }
+    chart.setOption({
+      grid:{left:44,right:14,top:30,bottom:26},
+      legend:{top:0,itemWidth:11,itemHeight:2,textStyle:{color:'#4d5866',fontSize:10.5,fontFamily:FONT}},
+      tooltip:{trigger:'axis'},
+      xAxis:{type:'category',data:years,...AXIS,splitLine:{show:false},
+             axisLabel:{color:'#828b96',fontSize:10,fontFamily:FONT,interval:4}},
+      yAxis:{type:'value',...AXIS,min:96},
+      series:[
+        {name:'不可贸易品相对价格',type:'line',data:pN,showSymbol:false,lineStyle:{color:'#2f5d58',width:2}},
+        {name:'总体价格水平',type:'line',data:pAll,showSymbol:false,lineStyle:{color:'#9d3a24',width:2}},
+        {name:'可贸易品价格',type:'line',data:pT,showSymbol:false,
+         lineStyle:{color:'#b8b0a0',width:1.4,type:'dashed'}}
+      ],
+      animationDuration:240
+    });
+    $('bsReadout').innerHTML =
+      `按基期固定篮子，首年实际升值约 <b>${app.toFixed(2)}%</b>。<br>
+       不可贸易品按部门增速差累积，固定基期权重只在合成总体指数时使用一次。以后各年的涨幅可能不同。`;
+  }
+  ['bsDiff','bsW'].forEach(id=>$(id).addEventListener('input',update));
+  update();
+  window.addEventListener('resize',()=>chart.resize());
+})();
+
+if (window.__noEcharts) {
+  document.querySelectorAll('.chart').forEach(el => {
+    el.innerHTML = '<div style="height:100%;display:flex;align-items:center;justify-content:center;'
+      + 'color:#828b96;font-size:13px;border:1px dashed #ddd7ca;line-height:1.8;text-align:center;padding:0 16px">'
+      + '图表未加载（图表库无法访问）<br>下方数值与文字说明不受影响</div>';
+  });
+}
+
+/* ============================================================
+   导航高亮 + 淡入
+   ============================================================ */
+(function(){
+  const links = [...document.querySelectorAll('#navLinks a')];
+  const secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  function onScroll(){
+    const y = window.scrollY + 120;
+    let idx = 0;
+    // 留 100px 容差：平滑滚动尚未结束时也能正确高亮
+    secs.forEach((s,i)=>{ if(s.offsetTop - 100 <= y) idx = i; });
+    // 触底时强制高亮最后一项
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 8) {
+      idx = secs.length - 1;
+    }
+    links.forEach((a,i)=>a.classList.toggle('on', i===idx));
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+</script>
+<script>
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b))
+document.getElementById('vote').textContent=['这个推断隐含各地信贷变化和住房供给反应都相同。试想一座城市很容易扩建，另一座四面环山。','你保留了多种可能。再走一步，找一个能区分信贷扩张与人口流入的观察指标。','土地约束是一种解释。人口流入也能产生相似的价格差距。什么数据能区分两者？'][b.dataset.v]})
+document.querySelectorAll('.model').forEach(m=>{
+const inputs=[...m.querySelectorAll('input[type=range]')]
+inputs.forEach(i=>i.setAttribute('aria-label',i.previousElementSibling?.textContent||i.id))
+m.querySelectorAll('button[data-set],button[data-reset]').forEach(b=>b.onclick=()=>{
+inputs.forEach(i=>{i.value=i.id===b.dataset.set?b.dataset.num:i.defaultValue;i.dispatchEvent(new Event('input'))})
+m.querySelectorAll('button[data-set],button[data-reset]').forEach(x=>x.setAttribute('aria-pressed',x===b))
+m.querySelector('[role=status]').textContent=b.dataset.set?'已切换至'+b.textContent+' · '+inputs.find(x=>x.id===b.dataset.set).previousElementSibling.textContent:'已恢复初值'
+})
+inputs.forEach(i=>i.addEventListener('input',()=>{m.querySelector('[role=status]').textContent='';m.querySelectorAll('button').forEach(x=>x.removeAttribute('aria-pressed'))}))
+})
+</script><script>;(()=>{const a=document.querySelector('#exit textarea'),key='case6:'+location.pathname.replace(/models.html$/,'');try{a.value=localStorage.getItem(key)||''}catch{}document.getElementById('saveCase').onclick=()=>{try{localStorage.setItem(key,a.value);document.getElementById('msg6').textContent='已保存到本机'}catch{document.getElementById('msg6').textContent='无法保存，请复制文字'}}})();</script></body>
+</html>
+<!-- （注：内容由AI生成） -->

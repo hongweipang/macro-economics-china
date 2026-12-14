@@ -229,7 +229,7 @@ body.vShow .tool,body.vShow .v5,body.vShow .tool p,body.vShow .tool button,body.
 @media(max-width:720px){.v5{margin:14px 10px}.vBar{gap:3px}.vBar button,.vBar select{font-size:13px;padding:7px 6px}.vBar select{flex:1}.vBar a{font-size:12px}body .vBar+nav.nav{display:none}.v5 button{font-size:14px}body .hero-actions{flex-wrap:wrap}}
 @media print{.vBar,.v5 button,.v5 textarea,.v5 select{display:none}.v5{break-inside:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*:before,*:after{animation:none!important;transition:none!important}}
-</style></head>
+</style><link rel="stylesheet" href="../v6.css"></head>
 <body>
 
 <div class="site-topbar" role="region" aria-label="全站导航">
@@ -270,7 +270,7 @@ body.vShow .tool,body.vShow .v5,body.vShow .tool p,body.vShow .tool button,body.
 <div class="v5" id="vStart"><small>第 01 讲　 /　理论模型</small><h2>修复损失能增加本期产出，社会就更富了吗？</h2>
  <div id="vModes"><button aria-pressed="true">课堂 · 核心</button><button aria-pressed="false">自学 · 拓展</button><button aria-pressed="false">研究 · 探索</button></div>
  <div id="vRoute"><div><p>先预测，再操作以下三个工具。最后用案例检验判断。</p><a class="vBtn" href="#t2">2　两把尺子量中国</a><a class="vBtn" href="#t5">5　乘数效应模拟器</a><a class="vBtn" href="#t7">7　破窗辩论台</a></div><div hidden><p>完成核心工具后，选一个假设，比较调整前后的结果。</p><a class="vBtn" href="#t1">1　八问罗盘</a><a class="vBtn" href="#t4">4　反直觉实验室</a><a class="vBtn" href="#t6">6　价量神探</a><a class="vBtn" href="#t8">8　有效需求思想史</a></div><div hidden><p>从以下工具中选择一个，提出竞争解释并写出所需证据。</p><a class="vBtn" href="#t3">3　三重境界</a><a class="vBtn" href="#t9">9　讨论题抽题器</a></div></div><p><a href="#practice">两题自测</a>　 /　<a href="#vStudy">高原案例与错题本</a>　 /　<a href="../lab.html#policy">配套实验 →</a></p>
- <details><summary>分析五问与知识类型</summary>事实是什么？如何度量？机制是什么？还有什么解释？什么证据能改变判断？<p>概念定义划清口径。会计恒等式约束总量。理论模型依赖假设。经验规律需用样本检验。政策争议还涉及价值取舍。</p>原讲义中的历史数字与观点供讨论，引用前请查原始年份和统计口径。</details></div><section id="overview"><div class="wrap">
+ <div class="s-inline"><mark>进阶研习</mark><a href="../models.html#lab2">供需冲击与结构识别 ↗</a><a href="../notes.html?n=1">研究档案 →</a></div><details><summary>分析五问与知识类型</summary>事实是什么？如何度量？机制是什么？还有什么解释？什么证据能改变判断？<p>概念定义划清口径。会计恒等式约束总量。理论模型依赖假设。经验规律需用样本检验。政策争议还涉及价值取舍。</p>原讲义中的历史数字与观点供讨论，引用前请查原始年份和统计口径。</details></div><section id="overview"><div class="wrap">
   <div class="sec-head"><div class="sec-num">◎</div><div><h2>本讲定位与工具总览</h2><p>从经济学基础知识出发，进入中国经济问题，再学习解释现象、识别机制和评价政策的方法。</p><span class="tag">教学主线：问题意识 → 分析工具 → 理论脉络 → 独立判断</span></div></div>
   <div class="ov">
     <div class="c"><div class="k">第一部分 · 建立问题</div><h3>中国经济的关键问题</h3><p>从增长、波动、消费、债务、货币和金融市场等问题出发，建立整门课程的问题地图。</p></div>
@@ -420,7 +420,7 @@ body.vShow .tool,body.vShow .v5,body.vShow .tool p,body.vShow .tool button,body.
  <h3>检验你的判断</h3><div class="caseQ"><b>修复一扇被打碎的窗户会产生交易，因此打碎窗户一定增加社会财富。</b><br><button data-ok="0" aria-pressed="false">正确</button><button data-ok="1" aria-pressed="false">错误</button><p class="answerCase" aria-live="polite" hidden><strong></strong>还要扣除原有资产损失，并考虑修窗资金本来能做什么。</p></div><div class="caseQ"><b>收入从100增至120，消费从80增至92。边际消费倾向是多少？</b><br><button data-ok="1" aria-pressed="false">60%</button><button data-ok="0" aria-pressed="false">80%</button><p class="answerCase" aria-live="polite" hidden><strong></strong>12÷20衡量增量之比，80÷100是初始平均消费倾向。</p></div>
  <details><summary>课堂追问 · 若商店从县外进货，本地下一轮收入会怎样变化？</summary><p>追踪本地增加值。县外采购会使部分需求流向外地，本地乘数通常更小。</p></details><p>查证线索　国家统计局《国民经济核算》相关指标解释；区分政府购买和转移支付。</p>
  <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
- <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section><section id="vStudy"><div class="v5"><small>从西藏看中国　 /　假设情景 · 非统计观测</small><h2>把本讲方法用到一个新问题</h2><div id="vTask"><p class="vNote">山洪冲毁一座便桥，重建支出80万元。若无山洪，这笔钱可修建一间教室。</p><p><b>01　计算与解释　</b>比较两种情景的期末资产。</p><p><b>02　辨认证据　</b>比较有灾和无灾县的就业时，如何处理同期救援？</p><p><b>03　政策写作　</b>给县政府写一份复建优先次序说明。</p></div>
+ <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section><section id="vStudy"><div class="v5"><small>从西藏看中国　 /　假设情景 · 非统计观测</small><h2>把本讲方法用到一个新问题</h2><div id="vTask"><a href="../notes.html?n=1">记录四句话研究设计 →</a><p class="vNote">山洪冲毁一座便桥，重建支出80万元。若无山洪，这笔钱可修建一间教室。</p><p><b>01　计算与解释　</b>比较两种情景的期末资产。</p><p><b>02　辨认证据　</b>比较有灾和无灾县的就业时，如何处理同期救援？</p><p><b>03　政策写作　</b>给县政府写一份复建优先次序说明。</p></div>
  <label for="vNotes">研究笔记</label><textarea id="vNotes" rows="4" placeholder="写下估算、关键假设、另一种解释和政策代价。"></textarea>
  <details><summary>核对计算与评分标准</summary>无灾时多一间教室。重建计入当期生产，仍有机会成本；若工人原本闲置，挤出会较小。<p>自评 10 分。计算和口径 3 分，机制与假设 2 分，对照与反证 3 分，政策取舍 2 分。开放题由师生评议。</p></details>
  <h3>本讲自测记录</h3><div id="vRecord" role="status"></div><div id="vWrong"></div><p id="vStore">首次与最近结果仅存本机浏览器。重置题面保留历史。手动完成标记单独记录。研究笔记自动暂存，公用设备请导出后清除。</p><button id="vExport">下载研究笔记</button><button id="vClear">清除本讲笔记与自测记录</button>　<a href="#practice">返回自测 ↑</a></div></section>

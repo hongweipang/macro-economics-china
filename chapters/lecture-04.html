@@ -100,7 +100,7 @@ body.vShow .tool,body.vShow .v5,body.vShow .tool p,body.vShow .tool button,body.
 @media(max-width:720px){.v5{margin:14px 10px}.vBar{gap:3px}.vBar button,.vBar select{font-size:13px;padding:7px 6px}.vBar select{flex:1}.vBar a{font-size:12px}body .vBar+nav.nav{display:none}.v5 button{font-size:14px}body .hero-actions{flex-wrap:wrap}}
 @media print{.vBar,.v5 button,.v5 textarea,.v5 select{display:none}.v5{break-inside:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*:before,*:after{animation:none!important;transition:none!important}}
-</style></head>
+</style><link rel="stylesheet" href="../v6.css"></head>
 <body>
 
 <div class="site-topbar" role="region" aria-label="全站导航">
@@ -133,7 +133,7 @@ body.vShow .tool,body.vShow .v5,body.vShow .tool p,body.vShow .tool button,body.
 <div class="v5" id="vStart"><small>第 04 讲　 /　会计恒等式</small><h2>当期多赚一万元会花掉多少？</h2>
  <div id="vModes"><button aria-pressed="true">课堂 · 核心</button><button aria-pressed="false">自学 · 拓展</button><button aria-pressed="false">研究 · 探索</button></div>
  <div id="vRoute"><div><p>先预测，再操作以下三个工具。最后用案例检验判断。</p><a class="vBtn" href="#t5">5　储蓄恒等式推导器</a><a class="vBtn" href="#t7">7　消费平滑模拟器</a><a class="vBtn" href="#t10">10　企业面纱</a></div><div hidden><p>完成核心工具后，选一个假设，比较调整前后的结果。</p><a class="vBtn" href="#t1">1　供给面 vs 需求面</a><a class="vBtn" href="#t3">3　卢卡斯批评辨析台</a><a class="vBtn" href="#t8">8　利率与时间偏好匹配器</a><a class="vBtn" href="#t9">9　P点求解器</a></div><div hidden><p>从以下工具中选择一个，提出竞争解释并写出所需证据。</p><a class="vBtn" href="#t2">2　菲利普斯曲线消失</a><a class="vBtn" href="#t4">4　经济发展的三个条件</a><a class="vBtn" href="#t6">6　实然 vs 应然判断台</a><a class="vBtn" href="#t11">11　加工资悖论</a><a class="vBtn" href="#t12">12　改革方案思辨</a></div></div><p><a href="#practice">两题自测</a>　 /　<a href="#vStudy">高原案例与错题本</a>　 /　<a href="../lab.html#split">配套实验 →</a></p>
- <details><summary>分析五问与知识类型</summary>事实是什么？如何度量？机制是什么？还有什么解释？什么证据能改变判断？<p>概念定义划清口径。会计恒等式约束总量。理论模型依赖假设。经验规律需用样本检验。政策争议还涉及价值取舍。</p>原讲义中的历史数字与观点供讨论，引用前请查原始年份和统计口径。</details></div><section id="overview"><div class="wrap">
+ <div class="s-inline"><mark>进阶研习</mark><a href="../models.html#lab2">供需冲击与结构识别 ↗</a><a href="../models.html#lab3">跨期消费与欧拉方程 ↗</a><a href="../notes.html?n=4">研究档案 →</a></div><details><summary>分析五问与知识类型</summary>事实是什么？如何度量？机制是什么？还有什么解释？什么证据能改变判断？<p>概念定义划清口径。会计恒等式约束总量。理论模型依赖假设。经验规律需用样本检验。政策争议还涉及价值取舍。</p>原讲义中的历史数字与观点供讨论，引用前请查原始年份和统计口径。</details></div><section id="overview"><div class="wrap">
  <div class="sec-head"><div class="sec-num">◎</div><div><h2>本讲定位与互动工具总览</h2><p>课程换挡的一讲：从“能生产多少”转向“生产出来的东西凭什么卖得掉”，理论密度最高，落点却最具体。</p><span class="tag">教学主线：方法论转换 → 指标与判断 → 最优理论 → 中国证据与方案</span></div></div>
  <div class="ov">
   <div class="c"><div class="k">第一部分 · 换挡</div><h3>从供给面到需求面</h3><p>供给面是技术问题，需求面掺入人的主观意志；菲利普斯曲线消失与卢卡斯批评说明：宏观数量关系不稳固，必须有微观基础。</p></div>
@@ -261,7 +261,7 @@ body.vShow .tool,body.vShow .v5,body.vShow .tool p,body.vShow .tool button,body.
  <h3>检验你的判断</h3><div class="caseQ"><b>按本模型，两期收入各增加1万元，比仅今年增加1万元更能提高当期消费。</b><br><button data-ok="1" aria-pressed="false">正确</button><button data-ok="0" aria-pressed="false">错误</button><p class="answerCase" aria-live="polite" hidden><strong></strong>前者还增加了第二期收入的现值。</p></div><div class="caseQ"><b>利率为零，两期收入分别为10和6万元。今天储蓄多少？</b><br><button data-ok="0" aria-pressed="false">4万元</button><button data-ok="1" aria-pressed="false">2万元</button><p class="answerCase" aria-live="polite" hidden><strong></strong>两期消费各8万元，当期收入减当期消费为2万元。</p></div>
  <details><summary>课堂追问 · 假如不能借款且今年只有10万元，模型结果如何修正？</summary><p>当最优消费超过10万元时，上限是10万元。低于上限时仍可储蓄。</p></details><p>查证线索　国家统计局住户调查居民人均可支配收入与消费支出，留意家庭总量和人均指标。</p>
  <button id="labResetAll">重置本组练习</button><button id="lessonDone">标记本讲已完成</button><span id="lessonMsg" role="status"></span>
- <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section><section id="vStudy"><div class="v5"><small>从西藏看中国　 /　假设情景 · 非统计观测</small><h2>把本讲方法用到一个新问题</h2><div id="vTask"><p class="vNote">牧户两期收入原为各6万元。现第一期额外收入2万元，利率为零，无初始资产且无遗赠。</p><p><b>01　计算与解释　</b>若希望两期消费相等，求当期消费和储蓄。</p><p><b>02　辨认证据　</b>收入冲击能否预见？比较受借贷约束和不受约束的家庭。</p><p><b>03　政策写作　</b>比较一次性补贴与稳定收入支持。</p></div>
+ <p><small>进度仅保存在本机当前浏览器，离线打开时跨页记录可能受限。反思请自行下载保存。</small></p></div></div></section><section id="vStudy"><div class="v5"><small>从西藏看中国　 /　假设情景 · 非统计观测</small><h2>把本讲方法用到一个新问题</h2><div id="vTask"><a href="../notes.html?n=4">记录四句话研究设计 →</a><p class="vNote">牧户两期收入原为各6万元。现第一期额外收入2万元，利率为零，无初始资产且无遗赠。</p><p><b>01　计算与解释　</b>若希望两期消费相等，求当期消费和储蓄。</p><p><b>02　辨认证据　</b>收入冲击能否预见？比较受借贷约束和不受约束的家庭。</p><p><b>03　政策写作　</b>比较一次性补贴与稳定收入支持。</p></div>
  <label for="vNotes">研究笔记</label><textarea id="vNotes" rows="4" placeholder="写下估算、关键假设、另一种解释和政策代价。"></textarea>
  <details><summary>核对计算与评分标准</summary>两期各消费7万元，第一期储蓄1万元。若收入永久提高，两期各多2万元，当期消费可达8万元。<p>自评 10 分。计算和口径 3 分，机制与假设 2 分，对照与反证 3 分，政策取舍 2 分。开放题由师生评议。</p></details>
  <h3>本讲自测记录</h3><div id="vRecord" role="status"></div><div id="vWrong"></div><p id="vStore">首次与最近结果仅存本机浏览器。重置题面保留历史。手动完成标记单独记录。研究笔记自动暂存，公用设备请导出后清除。</p><button id="vExport">下载研究笔记</button><button id="vClear">清除本讲笔记与自测记录</button>　<a href="#practice">返回自测 ↑</a></div></section>
